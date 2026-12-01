@@ -15,10 +15,10 @@ The symbol \* represents the equal contribution.
 ## **Selected machine learning work**
 My machine-learning work follows a connected line on the stochastic dynamics of SGD: from finite-learning-rate fluctuations, minibatch noise, and escape from local minima to finite-step symmetry breaking, multi-time response, and feedback control.
 
-1. **Kangqiao Liu**\*, Liu Ziyin\*, and Masahito Ueda, *Noise and Fluctuation of Finite Learning Rate Stochastic Gradient Descent,*&nbsp;**ICML 2021**. [[paper]](http://proceedings.mlr.press/v139/liu21ad.html)
-2. Liu Ziyin\*, **Kangqiao Liu**\*, Takashi Mori, and Masahito Ueda, *Strength of Minibatch Noise in SGD,*&nbsp;**ICLR 2022 Spotlight**. [[paper]](https://openreview.net/forum?id=uorVGbWV5sw)
-3. Takashi Mori, Liu Ziyin, **Kangqiao Liu**, and Masahito Ueda, *Power-law escape rate of SGD,*&nbsp;**ICML 2022 Spotlight**. [[paper]](https://proceedings.mlr.press/v162/mori22a.html)
-4. **Kangqiao Liu**, *The One-Step Symmetry Defect of Stochastic Gradient Descent: Where Noise-Only Diffusion Misleads,*&nbsp;**AAAI-27 (accepted)**.
+1. **Kangqiao Liu** *The One-Step Symmetry Defect of Stochastic Gradient Descent: Where Noise-Only Diffusion Misleads*&nbsp;**AAAI-27 (accepted)**.
+2. Takashi Mori, Liu Ziyin, **Kangqiao Liu**, and Masahito Ueda *Power-law escape rate of SGD*&nbsp;**ICML 2022 Spotlight**. [[paper]](https://proceedings.mlr.press/v162/mori22a.html)
+3. Liu Ziyin\*, **Kangqiao Liu**\*, Takashi Mori, and Masahito Ueda *Strength of Minibatch Noise in SGD*&nbsp;**ICLR 2022 Spotlight**. [[paper]](https://openreview.net/forum?id=uorVGbWV5sw)
+4. **Kangqiao Liu**\*, Liu Ziyin\*, and Masahito Ueda *Noise and Fluctuation of Finite Learning Rate Stochastic Gradient Descent*&nbsp;**ICML 2021**. [[paper]](http://proceedings.mlr.press/v139/liu21ad.html)
 
 ## **Preprints**
 1. **Kangqiao Liu**, Jie Gu, and Deyou Chen<br />
