@@ -104,11 +104,14 @@
     var publicationItems = archive.querySelectorAll(":scope > ol > li");
     publicationItems.forEach(addYearBadge);
 
-    var preprints = publicationLists.length > 0 ? publicationLists[0].children.length : 0;
-    var peerReviewed = publicationLists.length > 1 ? publicationLists[1].children.length : 0;
-    var files = archive.querySelectorAll("a.btn").length;
+    // The first list is a selection of works already present in the full bibliography.
+    var preprints = publicationLists.length > 1 ? publicationLists[1].children.length : 0;
+    var peerReviewed = publicationLists.length > 2 ? publicationLists[2].children.length : 0;
+    var files = Array.prototype.filter.call(archive.querySelectorAll("a.btn"), function (link) {
+      return /\.pdf(?:[?#]|$)/i.test(link.getAttribute("href") || "");
+    }).length;
 
-    addMetric(publicationItems.length, label("works", "成果"));
+    addMetric(preprints + peerReviewed, label("works", "成果"));
     addMetric(peerReviewed, label("peer-reviewed", "同行评审"));
     addMetric(preprints, label("preprints", "预印本"));
     addMetric(files, label("PDF links", "PDF 链接"));
