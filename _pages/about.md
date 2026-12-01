@@ -80,7 +80,7 @@ redirect_from:
         <a class="ai-research-card ai-reveal" href="{{ '/research/' | relative_url }}">
           <span class="ai-card__index">01 / LEARNING</span>
           <span class="ai-card__title">Stochastic learning and optimization</span>
-          <span class="ai-card__text">Finite-learning-rate SGD, minibatch noise, escape dynamics, and the stochastic structure of learning.</span>
+          <span class="ai-card__text">Finite-learning-rate SGD, minibatch noise, escape dynamics, symmetry breaking, and the stochastic structure of learning.</span>
           <span class="ai-card__arrow" aria-hidden="true">→</span>
         </a>
 
@@ -109,12 +109,18 @@ redirect_from:
           <h2 class="ai-section__title">A few points along the research trajectory.</h2>
         </div>
         <p class="ai-section__summary">
-          These papers show the thread from learning dynamics to nonequilibrium response and
-          quantum transport. The publications page contains the complete record.
+          These papers trace a path from finite-learning-rate SGD to nonequilibrium response,
+          quantum transport, and finite-step symmetry breaking in learning. The publications page contains the complete record.
         </p>
       </div>
 
-      <div class="ai-work-grid">
+      <div class="ai-work-grid ai-work-grid--four">
+        <a class="ai-work-card ai-reveal" href="{{ '/publications/' | relative_url }}#aaai-27-sgd">
+          <span class="ai-card__index">2027 · MACHINE LEARNING · AAAI-27 (ACCEPTED)</span>
+          <span class="ai-card__title">The One-Step Symmetry Defect of Stochastic Gradient Descent: Where Noise-Only Diffusion Misleads</span>
+          <span class="ai-card__arrow" aria-hidden="true">→</span>
+        </a>
+
         <a class="ai-work-card ai-reveal" href="http://proceedings.mlr.press/v139/liu21ad.html" target="_blank" rel="noopener">
           <span class="ai-card__index">2021 · MACHINE LEARNING</span>
           <span class="ai-card__title">Noise and Fluctuation of Finite Learning Rate Stochastic Gradient Descent</span>

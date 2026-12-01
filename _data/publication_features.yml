@@ -1,3 +1,13 @@
+ml_symmetry_defect:
+  tags: ["ml"]
+  image: "/assets/images/publications/ml-symmetry-defect.svg"
+  alt_en: "Fashion-MNIST: time-averaged paired orbit excursion relative to SGD, comparing noise-only and observed-drift feedback"
+  alt_zh: "Fashion-MNIST：相对普通 SGD 的时间平均配对轨道偏移，比较仅噪声反馈与观测漂移反馈"
+  summary_en: >-
+    The exact one-step symmetry defect of SGD combines noise and squared-gradient contributions to symmetry drift and generates a multi-time response hierarchy. Near cancellation on Fashion-MNIST, noise-only feedback amplifies orbit wandering to 1.48 times that of SGD, whereas feedback on the observed drift reduces it to 0.061 times the SGD baseline.
+  summary_zh: >-
+    SGD 的精确单步对称性缺陷统一了对称性漂移中的噪声项与平方梯度项，并导出多时刻响应关系。在 Fashion-MNIST 的两项近抵消区域，仅依赖噪声的反馈使对称轨道偏移增至普通 SGD 的 1.48 倍，而基于观测漂移的反馈将其降至 0.061 倍。
+
 collective_engine:
   tags: ["quan.info", "stoch.therm"]
   image: "/assets/images/publications/collective-engine.jpg"

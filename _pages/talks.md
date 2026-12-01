@@ -6,6 +6,12 @@ author_profile: true
 redirect_from:
   - /resume
 ---
+## **Upcoming presentations (tentative)**
+1. **Kangqiao Liu**<br />
+   *The One-Step Symmetry Defect of Stochastic Gradient Descent: Where Noise-Only Diffusion Misleads*<br />
+   [The 41st Annual AAAI Conference on Artificial Intelligence (AAAI-27)](https://aaai.org/conference/aaai/aaai-27/) (tentative),<br />
+   Palais des congrès de Montréal, Montréal, Canada, 2027.02.16 - 2027.02.23.
+
 ## **Oral**
 1. **Kangqiao Liu**<br />
    *Response kinetic uncertainty relations for classical and quantum Markovian processes*<br />

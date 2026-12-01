@@ -14,15 +14,20 @@ author_profile: true
 
 ## Research profile
 
-I study stochastic learning dynamics and theoretical models of complex systems. My earlier machine-learning work developed finite-learning-rate theories of SGD noise, minibatch fluctuations, and escape dynamics; my recent work has focused on nonequilibrium response, quantum information, and mathematically controlled dynamical problems. I am now bringing these lines back together around reasoning dynamics, scientific AI, and verifiable autonomous discovery.
+I study stochastic learning dynamics and theoretical models of complex systems. My machine-learning research spans finite-learning-rate SGD noise, minibatch fluctuations, escape dynamics, and finite-step symmetry breaking. Alongside my work on nonequilibrium response and quantum information, I am extending this perspective toward reasoning dynamics, scientific AI, and verifiable autonomous discovery.
 
 ## Research focus
 
-- **Stochastic optimization and training dynamics:** finite-learning-rate SGD, minibatch noise, escape and rare-event dynamics.
+- **Stochastic optimization and training dynamics:** finite-learning-rate SGD, minibatch noise, escape and rare-event dynamics, symmetry breaking and response.
 - **Reasoning and scientific AI:** dynamics of search and reasoning, verifiable scientific agents, research-grade evaluation environments.
 - **Theoretical modeling:** stochastic processes, nonequilibrium response, information-theoretic bounds, quantum and complex dynamics.
 
 ## Selected machine learning research
+
+**The One-Step Symmetry Defect of Stochastic Gradient Descent: Where Noise-Only Diffusion Misleads** · **AAAI-27 (accepted)**  
+**Kangqiao Liu** (sole author)  
+Derived an exact per-mini-batch symmetry-defect law and a multi-time Markov response hierarchy for finite-step SGD. Demonstrated how cancellation between noise and squared-gradient contributions makes noise-only diffusion misleading near balance, and validated drift-feedback orbit control on Fashion-MNIST and CIFAR-10.  
+To be presented at the 41st Annual AAAI Conference on Artificial Intelligence; acceptance rate: 13.2%.
 
 **Noise and Fluctuation of Finite Learning Rate Stochastic Gradient Descent** — **ICML 2021**  
 **Kangqiao Liu**\*, Liu Ziyin\*, and Masahito Ueda (\*equal contribution)  

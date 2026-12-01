@@ -136,3 +136,10 @@
     background: #f7f8fc;
   }
 }
+
+/* Accepted papers can show a representative figure without a public paper link. */
+.is-publications .pub-figure-static:hover {
+  transform: none;
+  box-shadow: 0 8px 24px rgba(25, 40, 72, 0.07);
+  border-color: rgba(49, 87, 213, 0.12);
+}
