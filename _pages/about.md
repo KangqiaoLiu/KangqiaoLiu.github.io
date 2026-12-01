@@ -146,11 +146,11 @@ redirect_from:
     <div class="ai-container">
       <div class="ai-section__head ai-reveal">
         <div>
-          <p class="ai-section__kicker">Research tooling</p>
-          <h2 class="ai-section__title">Tools for examining and testing ideas.</h2>
+          <p class="ai-section__kicker">Research projects</p>
+          <h2 class="ai-section__title">Research beyond publications.</h2>
         </div>
         <p class="ai-section__summary">
-          Scientific benchmarks, research workflows, and interactive resources, with methods and examples available for inspection and independent study.
+          Open scientific benchmarks, research workflows, and interactive learning resources that I develop or contribute to.
         </p>
       </div>
 
