@@ -5,9 +5,50 @@ permalink: /projects_zh/
 author_profile: true
 ---
 
-这里收录的是从实际科研流程中逐渐长出来、并且值得在单篇论文之外继续复用的研究系统与工具。只有当假设、测试和使用流程足够清楚时，我才会把它们公开出来。
+这里收录我开发或参与的公开科研项目、科学工作流与交互式资源，注重明确的研究假设、可复现的检验和科学判断。
 
 <ol class="project-list" aria-label="开放项目">
+  <li class="project-card" id="openphysics-bench">
+    <div class="project-card__header">
+      <div class="project-card__meta">
+        <span class="project-card__category">科学智能 · 基准评测 · 审核专家</span>
+      </div>
+      <h2 class="project-card__title">OpenPhysics-Bench</h2>
+      <p class="project-card__lede">
+        OpenRSI Foundation 发起的物理科研能力评测项目，通过可复现的计算检验和机器验证的形式化证明，
+        评估 AI 智能体解决研究级物理问题的能力。
+      </p>
+    </div>
+
+    <div class="project-card__content">
+      <p>
+        项目从物理学文献中选取研究问题，以已发表的最佳结果为参照，使用可执行的验证程序评估 AI 提交的解答。
+        评测涵盖科学推理、数值计算与形式化证明，并由领域专家审核问题设定及相关结果。
+      </p>
+      <p class="project-card__scope">
+        <strong>我的贡献（审核专家）：</strong> 我负责审核
+        <a href="https://openrsi.foundation/openrsi-physics/#task-lean-adiabatic-theorem" target="_blank" rel="noopener">定量量子绝热定理（第 47 题）</a>及
+        <a href="https://openrsi.foundation/openrsi-physics/#task-lean-tur-steady-state" target="_blank" rel="noopener">稳态热力学不确定性关系（第 48 题）</a>的 Lean 4 形式化任务设定，
+        核查物理假设、数学定义、定理陈述和相关文献。
+        项目方根据我的审核意见，补充了对 Qatlib 已有 Kato 输运形式化成果的说明，以及
+        Maes 与 Netočný (2008) 关于有限状态大偏差理论的文献。
+        两份署名审核报告及项目方的处理结果均已在相应题目页面公开。
+      </p>
+    </div>
+
+    <div class="project-card__actions">
+      <a class="ai-button ai-button--primary" href="https://openrsi.foundation/openrsi-physics/" target="_blank" rel="noopener">
+        项目官网 <span aria-hidden="true">↗</span>
+      </a>
+      <a class="ai-button" href="https://github.com/OpenRSI-Foundation/openphysics-bench" target="_blank" rel="noopener">
+        GitHub 仓库 <span aria-hidden="true">↗</span>
+      </a>
+      <a class="ai-button" href="https://huggingface.co/datasets/OpenPhysics-Bench/openphysics-bench" target="_blank" rel="noopener">
+        Hugging Face <span aria-hidden="true">↗</span>
+      </a>
+    </div>
+  </li>
+
   <li class="project-card">
     <div class="project-card__header">
       <div class="project-card__meta">

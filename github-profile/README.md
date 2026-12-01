@@ -28,7 +28,9 @@ The next part of my research is about bringing a dynamical-systems viewpoint to 
 
 I am especially interested in work where the central result is a mechanism or a reusable scientific object, rather than an application built around a particular model generation.
 
-## Research software and reproducibility
+## Research projects, software, and reproducibility
+
+- **[OpenPhysics-Bench](https://openrsi.foundation/openrsi-physics/)** (reviewing expert) — reviewed the Lean 4 formulations of the quantum adiabatic theorem and steady-state thermodynamic uncertainty relation; both signed reports and the project's responses are public.
 
 - **[Scientific Manuscript Audit](https://github.com/KangqiaoLiu/scientific-manuscript-audit)** — a claim-centered audit workflow for Codex and Claude Code, with synthetic evaluation cases and automated validation.
 - **[Two-Qubit Daemonic Ergotropy](https://github.com/KangqiaoLiu/Daemonic_ergotropy_twoqubit)** — code and numerical outputs for reproducing analytical and numerical results in quantum-information thermodynamics.

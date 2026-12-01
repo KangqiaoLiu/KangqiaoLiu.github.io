@@ -150,11 +150,26 @@ redirect_from:
           <h2 class="ai-section__title">Tools for examining and testing ideas.</h2>
         </div>
         <p class="ai-section__summary">
-          Research workflows and interactive scientific resources, with methods and examples available for inspection and independent study.
+          Scientific benchmarks, research workflows, and interactive resources, with methods and examples available for inspection and independent study.
         </p>
       </div>
 
       <div class="ai-projects-grid">
+        <article class="ai-project-feature ai-reveal">
+          <span class="ai-card__index">SCIENTIFIC AI · REVIEWING EXPERT</span>
+          <h3>OpenPhysics-Bench</h3>
+          <p>
+            A benchmark for AI agents on research-level physics problems, with executable checkers
+            and formal proofs. Reviewed the quantum adiabatic theorem and steady-state
+            thermodynamic uncertainty relation tasks; both signed reports are public.
+          </p>
+
+          <div class="ai-project-feature__actions">
+            <a class="ai-button ai-button--primary" href="{{ '/projects/' | relative_url }}#openphysics-bench">Project and contributions →</a>
+            <a class="ai-button" href="https://openrsi.foundation/openrsi-physics/" target="_blank" rel="noopener">Project website ↗</a>
+          </div>
+        </article>
+
         <article class="ai-project-feature ai-reveal">
           <span class="ai-card__index">OPEN SOURCE · RESEARCH WORKFLOW</span>
           <h3>Scientific Manuscript Audit</h3>

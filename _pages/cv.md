@@ -69,5 +69,8 @@ For machine-learning and AI research roles, see the [AI Research CV]({{ '/ai-cv/
   * **Journal**: Physical Review Letters, Physical Review Research, Physical Review A, Physical Review E, Communications Physics, IEEE Transactions on Information Theory
   * **Conference**: NeurIPS, ICLR, ICML, AISTATS
 
+* Reviewing expert, [OpenPhysics-Bench](https://openrsi.foundation/openrsi-physics/) (2026)
+  * Public setup reviews: [quantum adiabatic theorem](https://openrsi.foundation/openrsi-physics/#task-lean-adiabatic-theorem) and [steady-state thermodynamic uncertainty relation](https://openrsi.foundation/openrsi-physics/#task-lean-tur-steady-state).
+
 ## **Awards**
 * 2018.09, **Global Science Graduate Course (GSGC)**, The University of Tokyo, Japan

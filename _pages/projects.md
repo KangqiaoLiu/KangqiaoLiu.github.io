@@ -5,9 +5,52 @@ permalink: /projects/
 author_profile: true
 ---
 
-I use this page for research systems and tools that became useful beyond a single paper. I keep them public when the assumptions, tests, and workflow are clear enough to be reused.
+This page brings together public research projects, scientific workflows, and interactive resources that I develop or contribute to. They share an emphasis on clear assumptions, reproducible tests, and scientific judgment.
 
 <ol class="project-list" aria-label="Open projects">
+  <li class="project-card" id="openphysics-bench">
+    <div class="project-card__header">
+      <div class="project-card__meta">
+        <span class="project-card__category">Scientific AI · Benchmark · Reviewing expert</span>
+      </div>
+      <h2 class="project-card__title">OpenPhysics-Bench</h2>
+      <p class="project-card__lede">
+        An OpenRSI Foundation benchmark for evaluating AI agents on research-level physics problems
+        through reproducible computational checks and machine-checked proofs.
+      </p>
+    </div>
+
+    <div class="project-card__content">
+      <p>
+        The benchmark compares AI agents across problems drawn from the physics literature,
+        using the best published results as reference points and executable checkers to assess
+        the submitted solutions. It combines scientific reasoning, numerical computation, and
+        formal verification with expert review of problem formulations and results.
+      </p>
+      <p class="project-card__scope">
+        <strong>My contribution (reviewing expert):</strong> I reviewed the Lean 4 task formulations for
+        the <a href="https://openrsi.foundation/openrsi-physics/#task-lean-adiabatic-theorem" target="_blank" rel="noopener">quantitative quantum adiabatic theorem (Problem 47)</a>
+        and the <a href="https://openrsi.foundation/openrsi-physics/#task-lean-tur-steady-state" target="_blank" rel="noopener">steady-state thermodynamic uncertainty relation (Problem 48)</a>,
+        checking the physical assumptions, mathematical definitions, theorem statements, and prior literature.
+        My reviews led to clarification of Qatlib's existing Kato transport formalization and the addition of
+        Maes and Netočný (2008) as a reference for finite-state large deviations. Both signed reports
+        and the project's responses are publicly available on the respective problem pages.
+      </p>
+    </div>
+
+    <div class="project-card__actions">
+      <a class="ai-button ai-button--primary" href="https://openrsi.foundation/openrsi-physics/" target="_blank" rel="noopener">
+        Project website <span aria-hidden="true">↗</span>
+      </a>
+      <a class="ai-button" href="https://github.com/OpenRSI-Foundation/openphysics-bench" target="_blank" rel="noopener">
+        GitHub repository <span aria-hidden="true">↗</span>
+      </a>
+      <a class="ai-button" href="https://huggingface.co/datasets/OpenPhysics-Bench/openphysics-bench" target="_blank" rel="noopener">
+        Hugging Face <span aria-hidden="true">↗</span>
+      </a>
+    </div>
+  </li>
+
   <li class="project-card">
     <div class="project-card__header">
       <div class="project-card__meta">

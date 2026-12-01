@@ -60,7 +60,7 @@
   }
 }
 
-/* Research-tooling homepage: two equally weighted, compact work samples. */
+/* Research-tooling homepage: compact project samples. */
 .ai-projects-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -92,6 +92,16 @@
 .ai-projects-more a:hover,
 .ai-projects-more a:focus-visible {
   text-decoration: underline;
+}
+@media (min-width: 1050px) {
+  .ai-projects-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+@media (min-width: 761px) and (max-width: 1049px) {
+  .ai-projects-grid .ai-project-feature:last-child {
+    grid-column: 1 / -1;
+  }
 }
 @media (max-width: 760px) {
   .ai-projects-grid {

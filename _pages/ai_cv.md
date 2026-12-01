@@ -47,7 +47,7 @@ Derived the stationary distribution around local minima and identified power-law
 ## Current direction and research tooling
 
 - Developing a research program that connects stochastic-process methods with modern reasoning and agent systems: trajectory ensembles, search dynamics, verification, failure recovery, and compute allocation.
-- Exploring verifiable scientific-agent environments built from genuine mathematical and physical research tasks, with emphasis on mechanisms and evaluation signals that remain meaningful beyond a single model generation.
+- **OpenPhysics-Bench (reviewing expert, 2026):** Reviewed the Lean 4 formulations of the quantum adiabatic theorem and steady-state thermodynamic uncertainty relation, checking physical assumptions, theorem statements, and prior work. Both signed reviews are public, and literature corrections were incorporated. [[project]](https://openrsi.foundation/openrsi-physics/) [[Problem 47]](https://openrsi.foundation/openrsi-physics/#task-lean-adiabatic-theorem) [[Problem 48]](https://openrsi.foundation/openrsi-physics/#task-lean-tur-steady-state)
 - Built **Scientific Manuscript Audit**, an open-source research workflow for Codex and Claude Code with claim-to-evidence tracing, synthetic evaluation cases, automated validation, and reproducible distribution packages. [[GitHub]](https://github.com/KangqiaoLiu/scientific-manuscript-audit)
 
 ## Experience

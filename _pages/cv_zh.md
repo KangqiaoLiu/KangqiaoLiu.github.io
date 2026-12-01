@@ -68,5 +68,8 @@ redirect_from:
   * **期刊**: Physical Review Letters, Physical Review Research, Physical Review A, Physical Review E, Communications Physics, IEEE Transactions on Information Theory
   * **会议**: NeurIPS, ICLR, ICML, AISTATS
 
+* [OpenPhysics-Bench](https://openrsi.foundation/openrsi-physics/) 审核专家（2026 年）
+  * 公开审核：[量子绝热定理](https://openrsi.foundation/openrsi-physics/#task-lean-adiabatic-theorem)、[稳态热力学不确定性关系](https://openrsi.foundation/openrsi-physics/#task-lean-tur-steady-state)的形式化任务设定。
+
 ## **获奖经历**
 * 2018.09, **Global Science Graduate Course (GSGC)**, 东京大学
