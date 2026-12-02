@@ -71,23 +71,43 @@ jobs:
           pdflatex -interaction=nonstopmode -halt-on-error -output-directory=/tmp/ai-cv-build files/Kangqiao_Liu_AI_Research_CV.tex
           cp /tmp/ai-cv-build/Kangqiao_Liu_AI_Research_CV.pdf files/Kangqiao_Liu_AI_Research_CV.pdf
 
-      # Keep the PDF in the source branch too, so branch-based Pages builds retain it.
-      - name: Synchronize generated AI Research CV PDF
+      # Both the branch-based Pages build and this workflow must serve the
+      # same generated resources, at the original direct URLs.
+      - name: Synchronize generated CV and course resources
         if: github.ref == 'refs/heads/master'
         run: |
+          python - <<'PY'
+          from pathlib import Path
+          from shutil import copy2, copytree, rmtree
+
+          source = Path("course-source")
+          target = Path("courses/advanced-quantum-mechanics")
+          pdf = source / "pdf/advanced-quantum-mechanics.pdf"
+          assert pdf.is_file() and pdf.stat().st_size > 500_000
+          with pdf.open("rb") as f:
+              assert f.read(5) == b"%PDF-"
+          (target / "pdf").mkdir(parents=True, exist_ok=True)
+          copy2(pdf, target / "pdf/advanced-quantum-mechanics.pdf")
+          companion = target / "companion"
+          if companion.exists():
+              rmtree(companion)
+          copytree(source / "companion", companion,
+                   ignore=lambda folder, names: {"notebooks"}.intersection(names))
+          assert (companion / "index.html").is_file()
+          assert (companion / "catalog.json").is_file()
+          PY
+
+          git add -f -A -- courses/advanced-quantum-mechanics
           pdf=files/Kangqiao_Liu_AI_Research_CV.pdf
           tex=files/Kangqiao_Liu_AI_Research_CV.tex
-          if git ls-files --error-unmatch "$pdf" >/dev/null 2>&1; then
-            last_pdf_commit=$(git log -1 --format=%H -- "$pdf")
-            if git diff --quiet "$last_pdf_commit" HEAD -- "$tex"; then
-              exit 0
-            fi
+          last_pdf_commit=$(git log -1 --format=%H -- "$pdf")
+          if [ -z "$last_pdf_commit" ] || ! git diff --quiet "$last_pdf_commit" HEAD -- "$tex"; then
+            git add -f -- "$pdf"
           fi
-          git config user.name 'github-actions[bot]'
-          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add -f "$pdf"
-          if ! git diff --cached --quiet -- "$pdf"; then
-            git commit -m "Update generated AI Research CV PDF" -- "$pdf"
+          if ! git diff --cached --quiet; then
+            git config user.name 'github-actions[bot]'
+            git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+            git commit -m "Synchronize generated CV and public course resources"
             git push origin HEAD:master
           fi
 
