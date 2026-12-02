@@ -1,0 +1,798 @@
+{
+  "title": "Advanced Quantum Mechanics — Interactive Companion",
+  "chapters": [
+    {
+      "number": 1,
+      "name": "Basic Concepts"
+    },
+    {
+      "number": 2,
+      "name": "Quantum Dynamics"
+    },
+    {
+      "number": 3,
+      "name": "Angular Momentum Theory"
+    },
+    {
+      "number": 4,
+      "name": "Approximation Methods"
+    },
+    {
+      "number": 5,
+      "name": "Scattering Theory"
+    },
+    {
+      "number": 6,
+      "name": "Quantum Many-Body Systems"
+    },
+    {
+      "number": 7,
+      "name": "Relativistic Quantum Mechanics"
+    },
+    {
+      "number": 8,
+      "name": "Topological Condensed Matter Physics"
+    },
+    {
+      "number": 9,
+      "name": "Quantum Neural Networks and Machine Learning"
+    }
+  ],
+  "labs": [
+    {
+      "id": "IC-01-01",
+      "chapter": 1,
+      "title": "Complex amplitude and phase",
+      "question": "How do complex amplitudes combine before probabilities are formed?",
+      "observable": "Complex-plane arrows, phase interference, normalization",
+      "category": "foundation",
+      "minutes": "5–10",
+      "page": "labs/IC-01-01/index.html"
+    },
+    {
+      "id": "IC-01-02",
+      "chapter": 1,
+      "title": "Two-by-two eigenproblem",
+      "question": "How do the eigenvectors of a Hermitian matrix depend on its entries?",
+      "observable": "Matrix, eigenvalues, normalized eigenvectors, degeneracy",
+      "category": "foundation",
+      "minutes": "5–10",
+      "page": "labs/IC-01-02/index.html"
+    },
+    {
+      "id": "IC-01-03",
+      "chapter": 1,
+      "title": "Cascaded Stern–Gerlach",
+      "question": "Why can an intermediate spin measurement change the final statistics?",
+      "observable": "Three analyzers, postselection, conditional and joint probabilities",
+      "category": "featured",
+      "minutes": "15–30",
+      "page": "labs/IC-01-03/index.html"
+    },
+    {
+      "id": "IC-01-04",
+      "chapter": 1,
+      "title": "Born rule and projectors",
+      "question": "How are probabilities and state updates computed from projectors?",
+      "observable": "Outcome probabilities, normalized selected states, repeatability",
+      "category": "foundation",
+      "minutes": "5–10",
+      "page": "labs/IC-01-04/index.html"
+    },
+    {
+      "id": "IC-01-05",
+      "chapter": 1,
+      "title": "Measurement axes and basis changes",
+      "question": "Why do matrix components change while physical predictions remain invariant?",
+      "observable": "Spin bases, Pauli matrices, transformed amplitudes",
+      "category": "foundation",
+      "minutes": "5–10",
+      "page": "labs/IC-01-05/index.html"
+    },
+    {
+      "id": "IC-01-06",
+      "chapter": 1,
+      "title": "Commutators and uncertainty",
+      "question": "How do incompatible observables affect measurable variances?",
+      "observable": "Commutator, standard deviations, uncertainty bound",
+      "category": "reading",
+      "minutes": "15–30",
+      "reading": {
+        "title": "IBM Quantum Learning · Exploring uncertainty",
+        "url": "https://quantum.cloud.ibm.com/learning/en/modules/quantum-mechanics/exploring-uncertainty-with-qiskit",
+        "task": "Derive the Robertson inequality for Pauli X and Z and test states with zero variance in one observable.",
+        "related": "IC-01-03"
+      }
+    },
+    {
+      "id": "IC-01-07",
+      "chapter": 1,
+      "title": "Fourier width and momentum",
+      "question": "What happens to momentum spread when a wave packet is narrowed?",
+      "observable": "Normalized Gaussian, Fourier width, uncertainty product",
+      "category": "reading",
+      "minutes": "15–30",
+      "reading": {
+        "title": "QuVis · interactive quantum mechanics simulations",
+        "url": "https://www.st-andrews.ac.uk/physics/quvis/",
+        "task": "Fourier transform two normalized Gaussians of different width and confirm ΔxΔp=ℏ/2.",
+        "related": "IC-02-03"
+      }
+    },
+    {
+      "id": "IC-01-08",
+      "chapter": 1,
+      "title": "Tensor-product index laboratory",
+      "question": "How are two small Hilbert spaces combined without losing track of indices?",
+      "observable": "Basis mapping, Kronecker products, dimensions",
+      "category": "foundation",
+      "minutes": "5–10",
+      "page": "labs/IC-01-08/index.html"
+    },
+    {
+      "id": "IC-01-09",
+      "chapter": 1,
+      "title": "Elementary non-Hermitian eigenvalues",
+      "question": "How can a simple non-Hermitian matrix have complex eigenvalues?",
+      "observable": "Complex spectrum, eigenvectors, normalization cautions",
+      "category": "reading",
+      "minutes": "30–60+",
+      "reading": {
+        "title": "Ashida, Gong & Ueda · Non-Hermitian Physics (review)",
+        "url": "https://arxiv.org/abs/2006.01837",
+        "task": "Diagonalize a 2×2 non-Hermitian matrix, identify eigenvalue coalescence and compare with Hermitian spectral reality.",
+        "related": "IC-01-02"
+      }
+    },
+    {
+      "id": "IC-02-01",
+      "chapter": 2,
+      "title": "Spin precession in a field",
+      "question": "How does a two-level state evolve in a constant magnetic field?",
+      "observable": "Bloch vector, probabilities, expectation values",
+      "category": "featured",
+      "minutes": "15–30",
+      "page": "labs/IC-02-01/index.html"
+    },
+    {
+      "id": "IC-02-02",
+      "chapter": 2,
+      "title": "Schrödinger and Heisenberg pictures",
+      "question": "Why do different pictures give identical observable averages?",
+      "observable": "Time-evolved states and operators, expectation values",
+      "category": "reading",
+      "minutes": "15–30",
+      "reading": {
+        "title": "QuTiP · quantum dynamics and time-dependent Hamiltonians",
+        "url": "https://qutip.readthedocs.io/en/stable/guide/guide-dynamics.html",
+        "task": "For a constant qubit Hamiltonian, compute 〈σx(t)〉 once from ψ(t) and once from σx(t).",
+        "related": "IC-02-01"
+      }
+    },
+    {
+      "id": "IC-02-03",
+      "chapter": 2,
+      "title": "Harmonic oscillator and coherent states",
+      "question": "Why does a coherent-state wave packet move without spreading?",
+      "observable": "Fock coefficients, position density, phase-space orbit",
+      "category": "featured",
+      "minutes": "15–30",
+      "page": "labs/IC-02-03/index.html"
+    },
+    {
+      "id": "IC-02-04",
+      "chapter": 2,
+      "title": "Squeezed-state uncertainty",
+      "question": "How can one quadrature become more precise at the expense of another?",
+      "observable": "Quadrature variances, uncertainty ellipse, oscillation",
+      "category": "reading",
+      "minutes": "15–30",
+      "reading": {
+        "title": "QuVis · interactive quantum mechanics simulations",
+        "url": "https://www.st-andrews.ac.uk/physics/quvis/",
+        "task": "Compute the product and covariance determinant of squeezed-state quadrature variances in the existing oscillator experiment.",
+        "related": "IC-02-03"
+      }
+    },
+    {
+      "id": "IC-02-05",
+      "chapter": 2,
+      "title": "WKB near a turning point",
+      "question": "Where does WKB reproduce an exact solution, and where does it fail?",
+      "observable": "Turning points, exact and approximate profiles, error",
+      "category": "featured",
+      "minutes": "30–60+",
+      "page": "labs/IC-02-05/index.html"
+    },
+    {
+      "id": "IC-02-06",
+      "chapter": 2,
+      "title": "Path phases and stationary action",
+      "question": "How do nearby paths interfere around a stationary-action path?",
+      "observable": "Path family, actions, complex phase and cancellation",
+      "category": "featured",
+      "minutes": "30–60+",
+      "page": "labs/IC-02-06/index.html"
+    },
+    {
+      "id": "IC-02-07",
+      "chapter": 2,
+      "title": "Aharonov–Bohm interference",
+      "question": "How can enclosed magnetic flux shift an interference pattern?",
+      "observable": "Relative phase and fringes, flux periodicity",
+      "category": "reading",
+      "minutes": "15–30",
+      "reading": {
+        "title": "MIT OCW · Quantum Physics III (2018) lecture notes",
+        "url": "https://ocw.mit.edu/courses/8-06-quantum-physics-iii-spring-2018/resources/lecture-notes/",
+        "task": "Derive the relative two-path Aharonov–Bohm phase qΦ/ℏ and specify the closed path that makes it gauge invariant.",
+        "related": "IC-02-08"
+      }
+    },
+    {
+      "id": "IC-02-08",
+      "chapter": 2,
+      "title": "Berry phase on the Bloch sphere",
+      "question": "How does a cyclic adiabatic path accumulate a geometric phase?",
+      "observable": "Solid angle, geometric and dynamical phase",
+      "category": "featured",
+      "minutes": "15–30",
+      "page": "labs/IC-02-08/index.html"
+    },
+    {
+      "id": "IC-02-09",
+      "chapter": 2,
+      "title": "Monopole patches and gauge potentials",
+      "question": "How can different gauge patches describe the same magnetic geometry?",
+      "observable": "Patch potentials, overlap gauge transformation, flux",
+      "category": "reading",
+      "minutes": "30–60+",
+      "reading": {
+        "title": "Topology in Condensed Matter · Berry curvature, gauge and Chern number",
+        "url": "https://topocondmat.org/w4-haldane/haldane-model/",
+        "task": "Compare north- and south-patch Berry connections and their integer transition winding.",
+        "related": "IC-02-08"
+      }
+    },
+    {
+      "id": "IC-02-10",
+      "chapter": 2,
+      "title": "Local gauge transformation",
+      "question": "Which phase-dependent quantities change under a gauge choice?",
+      "observable": "Potentials, wavefunction phase, observable invariants",
+      "category": "reading",
+      "minutes": "15–30",
+      "reading": {
+        "title": "Topology in Condensed Matter · Berry curvature, gauge and Chern number",
+        "url": "https://topocondmat.org/w4-haldane/haldane-model/",
+        "task": "Apply a local eigenket rephasing and show explicitly which Berry-connection terms change.",
+        "related": "IC-02-08"
+      }
+    },
+    {
+      "id": "IC-02-11",
+      "chapter": 2,
+      "title": "Time ordering for sequential drives",
+      "question": "Why can reversing two noncommuting pulses change a qubit state?",
+      "observable": "Propagator products, pulse order, final occupation",
+      "category": "reading",
+      "minutes": "30–60+",
+      "reading": {
+        "title": "QuTiP · quantum dynamics and time-dependent Hamiltonians",
+        "url": "https://qutip.readthedocs.io/en/stable/guide/guide-dynamics.html",
+        "task": "Multiply two noncommuting SU(2) pulse unitaries in both orders and compare their final Z probabilities.",
+        "related": "IC-02-01"
+      }
+    },
+    {
+      "id": "IC-03-01",
+      "chapter": 3,
+      "title": "Spin rotations and the 4π return",
+      "question": "What changes under 2π and 4π rotations of a spinor?",
+      "observable": "State phase, Bloch direction, interference reference",
+      "category": "reading",
+      "minutes": "15–30",
+      "reading": {
+        "title": "IBM Quantum Learning · Basics of quantum information",
+        "url": "https://quantum.cloud.ibm.com/learning/en/courses/basics-of-quantum-information",
+        "task": "Explain why a spinor changes sign after 2π while its Bloch vector and Pauli averages return.",
+        "related": "IC-02-01"
+      }
+    },
+    {
+      "id": "IC-03-02",
+      "chapter": 3,
+      "title": "Adding two angular momenta",
+      "question": "How does the coupled basis reorganize two-spin states?",
+      "observable": "Product and coupled bases, Clebsch–Gordan weights",
+      "category": "featured",
+      "minutes": "30–60+",
+      "page": "labs/IC-03-02/index.html"
+    },
+    {
+      "id": "IC-03-03",
+      "chapter": 3,
+      "title": "Pure states and statistical mixtures",
+      "question": "Can two different ensembles represent the same density operator?",
+      "observable": "Bloch ball, density matrices, purity",
+      "category": "foundation",
+      "minutes": "5–10",
+      "page": "labs/IC-03-03/index.html"
+    },
+    {
+      "id": "IC-03-04",
+      "chapter": 3,
+      "title": "Entanglement and partial trace",
+      "question": "Why can a pure composite state have a mixed subsystem?",
+      "observable": "Two-qubit state, reduced matrices, entropy and purity",
+      "category": "featured",
+      "minutes": "5–10",
+      "page": "labs/IC-03-04/index.html"
+    },
+    {
+      "id": "IC-03-05",
+      "chapter": 3,
+      "title": "POVM effects versus instruments",
+      "question": "What additional information specifies the postmeasurement state?",
+      "observable": "Effects, Kraus operators, conditioned and average updates",
+      "category": "featured",
+      "minutes": "15–30",
+      "page": "labs/IC-03-05/index.html"
+    },
+    {
+      "id": "IC-03-06",
+      "chapter": 3,
+      "title": "Bell correlations and CHSH",
+      "question": "How does the CHSH value vary with four measurement directions?",
+      "observable": "Correlators, CHSH expression, quantum/classical limits",
+      "category": "featured",
+      "minutes": "15–30",
+      "page": "labs/IC-03-06/index.html"
+    },
+    {
+      "id": "IC-03-07",
+      "chapter": 3,
+      "title": "Teleportation with classical outcomes",
+      "question": "Which conditional correction recovers the unknown input qubit?",
+      "observable": "Bell measurement, outcome, corrected state fidelity",
+      "category": "reading",
+      "minutes": "30–60+",
+      "reading": {
+        "title": "IBM Quantum Learning · quantum teleportation",
+        "url": "https://quantum.cloud.ibm.com/learning/en/courses/basics-of-quantum-information/entanglement-in-action/quantum-teleportation",
+        "task": "Track the four classical measurement outcomes and the corresponding corrective Pauli operator.",
+        "related": "IC-03-04"
+      }
+    },
+    {
+      "id": "IC-03-08",
+      "chapter": 3,
+      "title": "Orbital angular momentum patterns",
+      "question": "What do angular-momentum quantum numbers imply for spatial amplitudes?",
+      "observable": "Spherical-harmonic densities and nodes",
+      "category": "reading",
+      "minutes": "30–60+",
+      "reading": {
+        "title": "Physics LibreTexts · Spherical harmonics",
+        "url": "https://phys.libretexts.org/Bookshelves/Quantum_Mechanics/Introductory_Quantum_Mechanics_%28Fitzpatrick%29/07%3A_Orbital_Angular_Momentum/7.06%3A_Spherical_Harmonics",
+        "task": "Plot angular probability patterns of a small set of spherical harmonics and relate nodes to (ℓ,m).",
+        "related": "IC-03-04"
+      }
+    },
+    {
+      "id": "IC-04-01",
+      "chapter": 4,
+      "title": "Avoided crossings and perturbation theory",
+      "question": "When does ordinary perturbation theory cease to be accurate?",
+      "observable": "Two-level exact eigenvalues and perturbative expansions",
+      "category": "featured",
+      "minutes": "15–30",
+      "page": "labs/IC-04-01/index.html"
+    },
+    {
+      "id": "IC-04-02",
+      "chapter": 4,
+      "title": "Variational energy landscape",
+      "question": "How does a trial wavefunction constrain the ground-state energy?",
+      "observable": "Rayleigh quotient, trial parameters, exact reference",
+      "category": "featured",
+      "minutes": "15–30",
+      "page": "labs/IC-04-02/index.html"
+    },
+    {
+      "id": "IC-04-03",
+      "chapter": 4,
+      "title": "Driven two-level resonance",
+      "question": "How do transition probabilities depend on drive frequency and duration?",
+      "observable": "Transition curve, resonance width, finite-time oscillation",
+      "category": "featured",
+      "minutes": "15–30",
+      "page": "labs/IC-04-03/index.html"
+    },
+    {
+      "id": "IC-04-04",
+      "chapter": 4,
+      "title": "Strong-coupling versus weak-coupling views",
+      "question": "Which description is reliable as a coupling parameter changes?",
+      "observable": "Exact spectrum and approximation error",
+      "category": "reading",
+      "minutes": "30–60+",
+      "reading": {
+        "title": "MIT OCW · Quantum Physics III (2018) lecture notes",
+        "url": "https://ocw.mit.edu/courses/8-06-quantum-physics-iii-spring-2018/resources/lecture-notes/",
+        "task": "Compare the expansion parameter of a two-level Hamiltonian about weak and strong coupling limits.",
+        "related": "IC-04-01"
+      }
+    },
+    {
+      "id": "IC-04-05",
+      "chapter": 4,
+      "title": "Interaction-picture ordering",
+      "question": "How does the interaction picture reorganize the same dynamics?",
+      "observable": "Operators, Dyson terms, expectation consistency",
+      "category": "reading",
+      "minutes": "30–60+",
+      "reading": {
+        "title": "QuTiP · quantum dynamics and time-dependent Hamiltonians",
+        "url": "https://qutip.readthedocs.io/en/stable/guide/guide-dynamics.html",
+        "task": "Move a time-dependent drive into the interaction picture and verify the same final transition probability.",
+        "related": "IC-04-01"
+      }
+    },
+    {
+      "id": "IC-05-01",
+      "chapter": 5,
+      "title": "Scattering geometry and momentum transfer",
+      "question": "How does scattering angle determine transferred momentum?",
+      "observable": "Wave vectors, momentum transfer, differential cross section",
+      "category": "reading",
+      "minutes": "5–10",
+      "reading": {
+        "title": "MIT OCW · Quantum Physics III (2018) lecture notes",
+        "url": "https://ocw.mit.edu/courses/8-06-quantum-physics-iii-spring-2018/resources/lecture-notes/",
+        "task": "Derive q=2k sin(θ/2) for elastic scattering and connect it to angular cross-section features.",
+        "related": "IC-05-05"
+      }
+    },
+    {
+      "id": "IC-05-02",
+      "chapter": 5,
+      "title": "Green-function outgoing boundary conditions",
+      "question": "How do outgoing and incoming Green functions differ physically?",
+      "observable": "Radial waves, asymptotic sign and boundary condition",
+      "category": "reading",
+      "minutes": "30–60+",
+      "reading": {
+        "title": "MIT OCW · Quantum Physics III (2018) lecture notes",
+        "url": "https://ocw.mit.edu/courses/8-06-quantum-physics-iii-spring-2018/resources/lecture-notes/",
+        "task": "Show why the outgoing Green function uses an outgoing radiation condition and derive its far-field behavior.",
+        "related": "IC-05-05"
+      }
+    },
+    {
+      "id": "IC-05-03",
+      "chapter": 5,
+      "title": "Lippmann–Schwinger, T matrix and Born regime",
+      "question": "How do multiple-scattering corrections determine the reliability of the Born approximation?",
+      "observable": "Scattering-series iteration, exact amplitude, first Born error and convergence",
+      "category": "featured",
+      "minutes": "30–60+",
+      "page": "labs/IC-05-03/index.html"
+    },
+    {
+      "id": "IC-05-04",
+      "chapter": 5,
+      "title": "Born approximation range",
+      "question": "When does the first Born approximation describe scattering accurately?",
+      "observable": "Potential strength, exact/numerical and Born amplitudes",
+      "category": "reading",
+      "minutes": "15–30",
+      "reading": {
+        "title": "MIT OCW · Quantum Physics III (2018) lecture notes",
+        "url": "https://ocw.mit.edu/courses/8-06-quantum-physics-iii-spring-2018/resources/lecture-notes/",
+        "task": "Derive the first Born term from the Lippmann–Schwinger equation; compare a weak-potential condition with higher orders.",
+        "related": "IC-05-05"
+      }
+    },
+    {
+      "id": "IC-05-05",
+      "chapter": 5,
+      "title": "Partial-wave interference and unitarity",
+      "question": "How do individual phase shifts combine into the total cross section?",
+      "observable": "Phase shifts, angular interference, optical theorem checks",
+      "category": "featured",
+      "minutes": "15–30",
+      "page": "labs/IC-05-05/index.html"
+    },
+    {
+      "id": "IC-06-01",
+      "chapter": 6,
+      "title": "Permutation and exchange",
+      "question": "What changes when two indistinguishable particles are exchanged?",
+      "observable": "Permutation action, eigenvalues, symmetric subspaces",
+      "category": "featured",
+      "minutes": "5–10",
+      "page": "labs/IC-06-01/index.html"
+    },
+    {
+      "id": "IC-06-02",
+      "chapter": 6,
+      "title": "Symmetric and antisymmetric states",
+      "question": "How does exchange symmetry shape the two-particle probability density?",
+      "observable": "Normalized two-body amplitudes and exchange terms",
+      "category": "reading",
+      "minutes": "15–30",
+      "reading": {
+        "title": "MIT OCW · Quantum Physics III (2016) lecture notes",
+        "url": "https://ocw.mit.edu/courses/8-06-quantum-physics-iii-spring-2016/resources/lecture-notes/",
+        "task": "Normalize symmetric/antisymmetric two-orbital states with nonzero overlap and inspect their coincidence node.",
+        "related": "IC-06-01"
+      }
+    },
+    {
+      "id": "IC-06-03",
+      "chapter": 6,
+      "title": "Bosonic Fock occupation rules",
+      "question": "Why does bosonic creation produce a square-root occupation factor?",
+      "observable": "Occupation ladder, commutators, normalization",
+      "category": "foundation",
+      "minutes": "5–10",
+      "page": "labs/IC-06-03/index.html"
+    },
+    {
+      "id": "IC-06-04",
+      "chapter": 6,
+      "title": "Fermionic creation and ordering signs",
+      "question": "Why does exchanging two fermionic creation operators change a sign?",
+      "observable": "Bit occupations, parity count, anticommutator identities",
+      "category": "featured",
+      "minutes": "5–10",
+      "page": "labs/IC-06-04/index.html"
+    },
+    {
+      "id": "IC-06-05",
+      "chapter": 6,
+      "title": "One-body operators in Fock space",
+      "question": "How does a single-particle matrix become a many-particle operator?",
+      "observable": "Matrix elements, occupation transitions, number conservation",
+      "category": "reading",
+      "minutes": "15–30",
+      "reading": {
+        "title": "MIT OCW · Quantum Physics III (2016) lecture notes",
+        "url": "https://ocw.mit.edu/courses/8-06-quantum-physics-iii-spring-2016/resources/lecture-notes/",
+        "task": "Apply Σij hij a†i aj to one- and two-particle Fock basis vectors and track statistics.",
+        "related": "IC-06-04"
+      }
+    },
+    {
+      "id": "IC-06-06",
+      "chapter": 6,
+      "title": "Two-body interactions and prefactors",
+      "question": "Why does an interacting Hamiltonian contain a factor of one half?",
+      "observable": "Four-index matrix elements, exchange, state transitions",
+      "category": "reading",
+      "minutes": "30–60+",
+      "reading": {
+        "title": "MIT OCW · Quantum Physics III (2016) lecture notes",
+        "url": "https://ocw.mit.edu/courses/8-06-quantum-physics-iii-spring-2016/resources/lecture-notes/",
+        "task": "Count ordered pair indices in a two-body Hamiltonian and explain its factor of one half.",
+        "related": "IC-06-04"
+      }
+    },
+    {
+      "id": "IC-07-01",
+      "chapter": 7,
+      "title": "From Schrödinger to Pauli",
+      "question": "Where does spin enter the Pauli Hamiltonian with electromagnetic coupling?",
+      "observable": "Spin magnetic term, operator products, sign checks",
+      "category": "featured",
+      "minutes": "15–30",
+      "page": "labs/IC-07-01/index.html"
+    },
+    {
+      "id": "IC-07-02",
+      "chapter": 7,
+      "title": "Klein–Gordon versus Dirac",
+      "question": "Why does linearizing relativistic dispersion require matrix algebra?",
+      "observable": "Dispersion, Clifford anticommutators, spinor dimension",
+      "category": "featured",
+      "minutes": "15–30",
+      "page": "labs/IC-07-02/index.html"
+    },
+    {
+      "id": "IC-07-03",
+      "chapter": 7,
+      "title": "Dirac spinor components",
+      "question": "How do the components of a free Dirac spinor depend on momentum?",
+      "observable": "Positive-energy spinors, component weights, limit",
+      "category": "reading",
+      "minutes": "15–30",
+      "reading": {
+        "title": "MIT OCW · Quantum Physics III (2016) lecture notes",
+        "url": "https://ocw.mit.edu/courses/8-06-quantum-physics-iii-spring-2016/resources/lecture-notes/",
+        "task": "Normalize a positive-energy Dirac spinor and determine the small component's size at p≪mc.",
+        "related": "IC-07-02"
+      }
+    },
+    {
+      "id": "IC-07-04",
+      "chapter": 7,
+      "title": "Nonrelativistic Dirac limit",
+      "question": "How does the Dirac equation recover a two-component low-energy theory?",
+      "observable": "Large/small spinors, Pauli limit, relativistic correction",
+      "category": "reading",
+      "minutes": "30–60+",
+      "reading": {
+        "title": "MIT OCW · Quantum Physics III (2018) lecture notes",
+        "url": "https://ocw.mit.edu/courses/8-06-quantum-physics-iii-spring-2018/resources/lecture-notes/",
+        "task": "Expand the Dirac equation at low momentum and recover the leading Pauli term and relativistic corrections.",
+        "related": "IC-07-01"
+      }
+    },
+    {
+      "id": "IC-08-01",
+      "chapter": 8,
+      "title": "Bloch bands from a real-space chain",
+      "question": "How does translation symmetry turn a lattice model into bands?",
+      "observable": "Unit cells, Bloch states, dispersion",
+      "category": "reading",
+      "minutes": "5–10",
+      "reading": {
+        "title": "Topology in Condensed Matter · SSH interactive assignments",
+        "url": "https://topocondmat.org/w1_topointro/w1_assignments.html",
+        "task": "Fourier-transform a nearest-neighbor two-site chain into its 2×2 Bloch Hamiltonian.",
+        "related": "IC-08-02"
+      }
+    },
+    {
+      "id": "IC-08-02",
+      "chapter": 8,
+      "title": "SSH bulk, winding and edges",
+      "question": "How do hopping amplitudes govern gap closure and topological winding?",
+      "observable": "Chain, complex loop, bands, open-boundary eigenstates",
+      "category": "featured",
+      "minutes": "15–30",
+      "page": "labs/IC-08-02/index.html"
+    },
+    {
+      "id": "IC-08-03",
+      "chapter": 8,
+      "title": "SSH boundary termination and symmetry",
+      "question": "When do edge states survive a boundary or symmetry perturbation?",
+      "observable": "Localization length, edge splitting, boundary spectrum",
+      "category": "featured",
+      "minutes": "30–60+",
+      "page": "labs/IC-08-03/index.html"
+    },
+    {
+      "id": "IC-08-04",
+      "chapter": 8,
+      "title": "Zak phase and Berry gauge",
+      "question": "Which aspects of the Zak phase depend on gauge and unit cell?",
+      "observable": "Bloch eigenvectors, discrete overlaps, phase",
+      "category": "featured",
+      "minutes": "15–30",
+      "page": "labs/IC-08-04/index.html"
+    },
+    {
+      "id": "IC-08-05",
+      "chapter": 8,
+      "title": "Two-dimensional Berry curvature",
+      "question": "What is the momentum-space distribution of Berry curvature?",
+      "observable": "Band eigenvectors, curvature map, surface integral",
+      "category": "reading",
+      "minutes": "15–30",
+      "reading": {
+        "title": "Topology in Condensed Matter · Berry curvature, gauge and Chern number",
+        "url": "https://topocondmat.org/w4-haldane/haldane-model/",
+        "task": "Relate local Berry curvature to a discretized Wilson-loop flux and the integrated Chern number.",
+        "related": "IC-08-06"
+      }
+    },
+    {
+      "id": "IC-08-06",
+      "chapter": 8,
+      "title": "Chern insulator phase diagram",
+      "question": "How does a gap-closing point change a Chern number?",
+      "observable": "Qi–Wu–Zhang spectrum, mass tuning, integer phases",
+      "category": "featured",
+      "minutes": "30–60+",
+      "page": "labs/IC-08-06/index.html"
+    },
+    {
+      "id": "IC-08-07",
+      "chapter": 8,
+      "title": "Thouless pumping over a cycle",
+      "question": "How does a closed adiabatic cycle transport quantized charge?",
+      "observable": "Pump path, polarization, integrated Berry curvature",
+      "category": "featured",
+      "minutes": "30–60+",
+      "page": "labs/IC-08-07/index.html"
+    },
+    {
+      "id": "IC-09-01",
+      "chapter": 9,
+      "title": "Parameterized quantum circuit output",
+      "question": "How do rotation parameters turn measurements into model predictions?",
+      "observable": "Circuit, Bloch vector, expectation value",
+      "category": "foundation",
+      "minutes": "5–10",
+      "page": "labs/IC-09-01/index.html"
+    },
+    {
+      "id": "IC-09-02",
+      "chapter": 9,
+      "title": "Data encoding and decision boundaries",
+      "question": "How does the input encoding determine the functions a circuit can express?",
+      "observable": "Encoded input, feature curves, classifier response",
+      "category": "reading",
+      "minutes": "15–30",
+      "reading": {
+        "title": "IBM Quantum Learning · optimization loops and barren plateaus",
+        "url": "https://quantum.cloud.ibm.com/learning/en/courses/variational-algorithm-design/optimization-loops",
+        "task": "For one-qubit Ry data encoding derive the frequency content of a measured expectation and compare with repeated encoding.",
+        "related": "IC-09-01"
+      }
+    },
+    {
+      "id": "IC-09-03",
+      "chapter": 9,
+      "title": "Parameter-shift training",
+      "question": "Can a quantum circuit be trained using shifted expectation values?",
+      "observable": "Gradient identity, measured outputs, loss and updates",
+      "category": "featured",
+      "minutes": "15–30",
+      "page": "labs/IC-09-03/index.html"
+    },
+    {
+      "id": "IC-09-04",
+      "chapter": 9,
+      "title": "Finite shots and training noise",
+      "question": "How do shot counts affect gradient uncertainty and training?",
+      "observable": "Sample statistics, loss trajectories, confidence range",
+      "category": "reading",
+      "minutes": "15–30",
+      "reading": {
+        "title": "IBM Quantum Learning · optimization loops and barren plateaus",
+        "url": "https://quantum.cloud.ibm.com/learning/en/courses/variational-algorithm-design/optimization-loops",
+        "task": "Use the Bernoulli variance of a parameter-shift gradient to predict how many shots are needed for a chosen precision.",
+        "related": "IC-09-03"
+      }
+    },
+    {
+      "id": "IC-09-05",
+      "chapter": 9,
+      "title": "Quantum kernel geometry",
+      "question": "How do quantum feature states define a kernel matrix?",
+      "observable": "State overlaps, Gram matrix, eigenvalues",
+      "category": "featured",
+      "minutes": "15–30",
+      "page": "labs/IC-09-05/index.html"
+    },
+    {
+      "id": "IC-09-06",
+      "chapter": 9,
+      "title": "Trainability and gradient concentration",
+      "question": "How does training difficulty change with a circuit's structure and size?",
+      "observable": "Gradient variance, cost locality, system size",
+      "category": "featured",
+      "minutes": "30–60+",
+      "page": "labs/IC-09-06/index.html"
+    },
+    {
+      "id": "IC-09-07",
+      "chapter": 9,
+      "title": "One- and two-qubit worked learning models",
+      "question": "What actually changes when entangling gates are added to a trainable model?",
+      "observable": "Decision surface, loss landscape, matched baseline",
+      "category": "reading",
+      "minutes": "30–60+",
+      "reading": {
+        "title": "IBM Quantum Learning · optimization loops and barren plateaus",
+        "url": "https://quantum.cloud.ibm.com/learning/en/courses/variational-algorithm-design/optimization-loops",
+        "task": "Compare a separable ansatz and an entangling ansatz on one precisely defined two-qubit training target.",
+        "related": "IC-09-03"
+      }
+    }
+  ]
+}

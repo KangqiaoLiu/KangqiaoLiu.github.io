@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Interactive companion catalog for graduate Advanced Quantum Mechanics lecture notes.">
+  <title>Interactive Companion | Advanced Quantum Mechanics</title>
+  <link rel="stylesheet" href="assets/site.css">
+  <script src="assets/site.js" defer></script>
+</head>
+<body>
+  <header class="masthead">
+    <div class="wrap">
+      <p class="eyebrow">Kangqiao LIU · Graduate lecture companion</p>
+      <h1>Advanced Quantum Mechanics</h1>
+      <p class="subtitle">An interactive path from quantum states to topology and quantum machine learning.</p>
+      <p class="status" id="catalog-status" role="status">Interactive investigations · Nine chapters</p>
+      <nav aria-label="Resource links">
+        <a href="../pdf/advanced-quantum-mechanics.pdf">Complete lecture notes ↗</a>
+        <a href="README.md">Companion guide ↗</a>
+        <a href="LEARNING_PATHS.md">Independent study routes ↗</a>
+        <a href="reading.html">Curated external readings ↗</a>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap" id="main">
+    <section class="intro" aria-label="Learning routes">
+      <div><h2>Catch up</h2><p>Make amplitudes, matrices and measurements intuitive with short experiments.</p></div>
+      <div><h2>Reconstruct</h2><p>Connect classroom derivations to predictions and measurable quantities.</p></div>
+      <div><h2>Explore further</h2><p>Inspect limits, approximations, topology and trainable quantum models.</p></div>
+    </section>
+    <section aria-labelledby="featured-heading" class="directory">
+  <p class="eyebrow">Nine chapters · Physical investigations</p>
+  <h2 id="featured-heading">Choose a physical experiment</h2>
+  <p class="minor">Explore a physical question, make a prediction, and test it against quantitative results. Each experiment includes derivations, model assumptions and questions for independent study.</p>
+  <div class="featured">
+    <a href="labs/IC-01-03/index.html"><span>01 · Basic Concepts</span><strong>Sequential Stern–Gerlach</strong><small>Postselection · Density operators · Exact and finite-shot probabilities</small><em>Open interactive experiment ↗</em></a>
+    <a href="labs/IC-02-03/index.html"><span>02 · Quantum Dynamics</span><strong>Harmonic oscillator</strong><small>Coherent and squeezed states · Wave packets · Wigner phase space</small><em>Open interactive experiment ↗</em></a>
+    <a href="labs/IC-03-04/index.html"><span>03 · Angular Momentum / Composites</span><strong>Entanglement and partial trace</strong><small>Schmidt probabilities · Reduced entropy · Joint correlations</small><em>Open interactive experiment ↗</em></a>
+    <a href="labs/IC-04-01/index.html"><span>04 · Approximation Methods</span><strong>Avoided crossings</strong><small>Perturbation breakdown · Exact energies · Eigenvector mixing</small><em>Open interactive experiment ↗</em></a>
+    <a href="labs/IC-05-05/index.html"><span>05 · Scattering Theory</span><strong>Partial-wave scattering</strong><small>Angular interference · Cross sections · Optical theorem</small><em>Open interactive experiment ↗</em></a>
+    <a href="labs/IC-06-04/index.html"><span>06 · Many-Body Systems</span><strong>Fermion ordering signs</strong><small>Fock occupations · Parity factors · Anticommutators</small><em>Open interactive experiment ↗</em></a>
+    <a href="labs/IC-07-02/index.html"><span>07 · Relativistic QM</span><strong>Klein–Gordon and Dirac</strong><small>Relativistic spectra · Probability current · Low-energy limit</small><em>Open interactive experiment ↗</em></a>
+    <a href="labs/IC-08-02/index.html"><span>08 · Topological Matter</span><strong>SSH bulk and boundaries</strong><small>Winding · Gaps · Exact finite-chain edge eigenstates</small><em>Open interactive experiment ↗</em></a>
+    <a href="labs/IC-09-03/index.html"><span>09 · Quantum ML</span><strong>Training quantum circuits</strong><small>Parameter shift · Loss optimization · Measurement noise</small><em>Open interactive experiment ↗</em></a>
+  </div>
+</section>
+<section aria-labelledby="catalog-title" class="directory">
+      <div class="directory-heading">
+        <div>
+          <p class="eyebrow">Explore by chapter or concept</p>
+          <h2 id="catalog-title">Choose an investigation or reading topic</h2>
+          <p id="count" class="minor" aria-live="polite">Loading the nine-chapter inventory…</p>
+        </div>
+        <div class="filters">
+          <label for="chapter">Chapter</label>
+          <select id="chapter"><option value="all">All nine chapters</option></select>
+          <label for="search">Find a physical question</label>
+          <input id="search" type="search" placeholder="Search: Berry, spin, SSH, gradient…" autocomplete="off">
+          <label for="track">Collection</label>
+          <select id="track">
+            <option value="featured">Featured investigations</option>
+            <option value="all-experiments">All interactive experiments</option>
+            <option value="foundation">Foundational references</option>
+            <option value="reading">Guided further reading</option>
+</select>
+        </div>
+      </div>
+      <p class="minor" id="explanation">Featured investigations are shown first. Use the collection filter to find introductory exercises, all interactive experiments or guided reading.</p>
+      <div id="labs" class="labs" aria-live="polite"></div>
+      <p id="message" class="error" role="alert" hidden></p>
+    </section>
+  </main>
+  <footer class="wrap footer">
+    <p>© 2026 Kangqiao LIU · <a href="mailto:kqliu@xhu.edu.cn">kqliu@xhu.edu.cn</a> · <a href="https://kangqiaoliu.github.io/">Personal page</a> · <a href="https://github.com/KangqiaoLiu/advanced-quantum-mechanics-lecture-note/blob/main/COPYRIGHT.md">Licenses</a> · <a href="https://github.com/KangqiaoLiu/advanced-quantum-mechanics-lecture-note/blob/main/CONTRIBUTING.md">Contribute</a></p>
+    
+  </footer>
+</body>
+</html>
