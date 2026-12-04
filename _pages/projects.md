@@ -120,6 +120,9 @@ This page brings together public research projects, scientific workflows, and in
       <a class="ai-button" href="https://www.nemar.org/dataset/on008465" target="_blank" rel="noopener">
         NEMAR mirror <span aria-hidden="true">↗</span>
       </a>
+      <a class="ai-button" href="https://www.neuralecho.cn/data.html" target="_blank" rel="noopener">
+        NeuralEcho Open Data <span aria-hidden="true">↗</span>
+      </a>
     </div>
   </li>
 

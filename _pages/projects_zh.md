@@ -114,6 +114,9 @@ author_profile: true
       <a class="ai-button" href="https://www.nemar.org/dataset/on008465" target="_blank" rel="noopener">
         NEMAR 镜像 <span aria-hidden="true">↗</span>
       </a>
+      <a class="ai-button" href="https://www.neuralecho.cn/data.html" target="_blank" rel="noopener">
+        NeuralEcho 开放数据平台 <span aria-hidden="true">↗</span>
+      </a>
     </div>
   </li>
 
