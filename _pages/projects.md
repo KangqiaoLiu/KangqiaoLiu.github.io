@@ -123,6 +123,9 @@ This page brings together public research projects, scientific workflows, and in
       <a class="ai-button" href="https://www.neuralecho.cn/data.html" target="_blank" rel="noopener">
         NeuralEcho Open Data <span aria-hidden="true">↗</span>
       </a>
+      <a class="ai-button" href="https://github.com/OpenNeuroDatasets/ds008465" target="_blank" rel="noopener">
+        GitHub repository <span aria-hidden="true">↗</span>
+      </a>
     </div>
   </li>
 

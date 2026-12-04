@@ -117,6 +117,9 @@ author_profile: true
       <a class="ai-button" href="https://www.neuralecho.cn/data.html" target="_blank" rel="noopener">
         NeuralEcho 开放数据平台 <span aria-hidden="true">↗</span>
       </a>
+      <a class="ai-button" href="https://github.com/OpenNeuroDatasets/ds008465" target="_blank" rel="noopener">
+        GitHub 仓库 <span aria-hidden="true">↗</span>
+      </a>
     </div>
   </li>
 
