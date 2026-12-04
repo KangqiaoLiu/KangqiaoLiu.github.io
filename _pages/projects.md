@@ -115,10 +115,10 @@ This page brings together public research projects, scientific workflows, and in
 
     <div class="project-card__actions">
       <a class="ai-button ai-button--primary" href="https://doi.org/10.18112/openneuro.ds008465.v1.0.0" target="_blank" rel="noopener">
-        DOI: 10.18112/openneuro.ds008465.v1.0.0 <span aria-hidden="true">↗</span>
+        OpenNeuro (DOI) <span aria-hidden="true">↗</span>
       </a>
-      <a class="ai-button" href="https://openneuro.org/datasets/ds008465/versions/1.0.0" target="_blank" rel="noopener">
-        OpenNeuro <span aria-hidden="true">↗</span>
+      <a class="ai-button" href="https://www.nemar.org/dataset/on008465" target="_blank" rel="noopener">
+        NEMAR mirror <span aria-hidden="true">↗</span>
       </a>
     </div>
   </li>
