@@ -44,9 +44,10 @@ Takashi Mori, Liu Ziyin, **Kangqiao Liu**, and Masahito Ueda
 Derived the stationary distribution around local minima and identified power-law escape dynamics for minibatch SGD, linking optimization escape to the loss-dependent structure of stochastic noise.  
 [[paper]](https://proceedings.mlr.press/v162/mori22a.html) [[arXiv]](https://arxiv.org/abs/2105.09557)
 
-## Scientific AI projects
+## Scientific AI and open data projects
 
 - **OpenPhysics-Bench (reviewing expert, 2026):** Reviewed the Lean 4 formulations of the quantum adiabatic theorem and steady-state thermodynamic uncertainty relation, checking physical assumptions, theorem statements, and prior work. Both signed reviews are public, and literature corrections were incorporated. [[project]](https://openrsi.foundation/openrsi-physics/) [[Problem 47]](https://openrsi.foundation/openrsi-physics/#task-lean-adiabatic-theorem) [[Problem 48]](https://openrsi.foundation/openrsi-physics/#task-lean-tur-steady-state)
+- **NeuralEcho MACS high-density communication-related EEG dataset (co-author, 2026.08.07):** Co-author of a CC0, BIDS-formatted dataset of 127-channel EEG from 30 participants (32 conditions; 15,360 task events). Conducted technical validation through classification experiments and confusion-matrix analysis. [[DOI]](https://doi.org/10.18112/openneuro.ds008465.v1.0.0)
 - Built **Scientific Manuscript Audit**, an open-source research workflow for Codex and Claude Code with claim-to-evidence tracing, synthetic evaluation cases, automated validation, and reproducible distribution packages. [[GitHub]](https://github.com/KangqiaoLiu/scientific-manuscript-audit)
 
 ## Experience

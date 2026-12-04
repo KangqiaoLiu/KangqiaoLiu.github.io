@@ -11,7 +11,7 @@ This page brings together public research projects, scientific workflows, and in
   <li class="project-card" id="openphysics-bench">
     <div class="project-card__header">
       <div class="project-card__meta">
-        <span class="project-card__category">Scientific AI · Benchmark · Reviewing expert</span>
+        <span class="project-card__category">Scientific AI · Benchmark · Reviewing expert · 2026.12</span>
       </div>
       <h2 class="project-card__title">OpenPhysics-Bench</h2>
       <p class="project-card__lede">
@@ -54,7 +54,79 @@ This page brings together public research projects, scientific workflows, and in
   <li class="project-card">
     <div class="project-card__header">
       <div class="project-card__meta">
-        <span class="project-card__category">Research tool · Scientific workflow</span>
+        <span class="project-card__category">Open course materials · Interactive physics · 2026.10</span>
+      </div>
+      <h2 class="project-card__title">Advanced Quantum Mechanics</h2>
+      <p class="project-card__lede">
+        English graduate lecture notes paired with a browser-based companion for independent,
+        quantitative exploration of quantum physics.
+      </p>
+    </div>
+
+    <div class="project-card__content">
+      <p>
+        The nine-chapter course develops its mathematical foundations through fully worked
+        derivations and concrete physical examples. A complementary collection of 35
+        interactive investigations connects equations to spectra, dynamics, measurement
+        probabilities, scattering, topology, and quantum learning. Each activity offers
+        explicit model assumptions, independent numerical checks, and questions that
+        students can examine further with computational tools or AI-assisted study.
+        The lecture PDF also links each experiment at the relevant derivation, with a focused task for independent verification.
+      </p>
+      <p class="project-card__scope">
+        The lecture notes and interactive materials are freely accessible in a browser.
+        The public repository provides the underlying models and course materials for
+        readers interested in inspecting the calculations or extending the exercises. See <a href="https://github.com/KangqiaoLiu/advanced-quantum-mechanics-lecture-note/blob/main/COPYRIGHT.md" target="_blank" rel="noopener">licenses and attribution</a>.
+      </p>
+    </div>
+
+    <div class="project-card__actions">
+      <a class="ai-button ai-button--primary" href="/courses/advanced-quantum-mechanics/companion/">
+        Explore the interactive course <span aria-hidden="true">↗</span>
+      </a>
+      <a class="ai-button" href="/courses/advanced-quantum-mechanics/pdf/advanced-quantum-mechanics.pdf" target="_blank" rel="noopener" type="application/pdf">
+        Lecture notes (PDF) <span aria-hidden="true">↗</span>
+      </a>
+      <a class="ai-button" href="https://github.com/KangqiaoLiu/advanced-quantum-mechanics-lecture-note" target="_blank" rel="noopener">
+        Public repository <span aria-hidden="true">↗</span>
+      </a>
+    </div>
+  </li>
+
+  <li class="project-card" id="neuralecho-macs">
+    <div class="project-card__header">
+      <div class="project-card__meta">
+        <span class="project-card__category">Open dataset · Brain-computer interfaces · Co-author · 2026.08.07</span>
+      </div>
+      <h2 class="project-card__title">NeuralEcho MACS high-density communication-related EEG dataset</h2>
+      <p class="project-card__lede">
+        An open high-density EEG dataset for neural communication and brain-computer interface research, covering imagined and executed vocalization and writing tasks.
+      </p>
+    </div>
+
+    <div class="project-card__content">
+      <p>
+        The dataset contains 127-channel EEG recordings from 30 participants performing tasks involving four Chinese strokes and four English letters (a, b, c, d). Its factorial design spans 32 experimental conditions and 15,360 task events. Raw recordings, source data, and derivatives are organized in the Brain Imaging Data Structure (BIDS). OpenNeuro v1.0.0 was released on August 7, 2026, under CC0.
+      </p>
+      <p class="project-card__scope">
+        <strong>My contribution (co-author):</strong> Conducted technical validation of the dataset through classification experiments and confusion-matrix analysis to assess the distinguishability of EEG signals across task conditions. The dataset is credited to Huang Jinfeng, Kangqiao Liu, Li Zhongjie, and Jin Yongdong.
+      </p>
+    </div>
+
+    <div class="project-card__actions">
+      <a class="ai-button ai-button--primary" href="https://doi.org/10.18112/openneuro.ds008465.v1.0.0" target="_blank" rel="noopener">
+        DOI: 10.18112/openneuro.ds008465.v1.0.0 <span aria-hidden="true">↗</span>
+      </a>
+      <a class="ai-button" href="https://openneuro.org/datasets/ds008465/versions/1.0.0" target="_blank" rel="noopener">
+        OpenNeuro <span aria-hidden="true">↗</span>
+      </a>
+    </div>
+  </li>
+
+  <li class="project-card">
+    <div class="project-card__header">
+      <div class="project-card__meta">
+        <span class="project-card__category">Research tool · Scientific workflow · 2026.07</span>
       </div>
       <h2 class="project-card__title">Scientific Manuscript Audit</h2>
       <p class="project-card__lede">
@@ -92,48 +164,6 @@ This page brings together public research projects, scientific workflows, and in
     <div class="project-card__actions">
       <a class="ai-button ai-button--primary" href="https://github.com/KangqiaoLiu/scientific-manuscript-audit" target="_blank" rel="noopener">
         GitHub repository <span aria-hidden="true">↗</span>
-      </a>
-    </div>
-  </li>
-
-  <li class="project-card">
-    <div class="project-card__header">
-      <div class="project-card__meta">
-        <span class="project-card__category">Open course materials · Interactive physics</span>
-      </div>
-      <h2 class="project-card__title">Advanced Quantum Mechanics</h2>
-      <p class="project-card__lede">
-        English graduate lecture notes paired with a browser-based companion for independent,
-        quantitative exploration of quantum physics.
-      </p>
-    </div>
-
-    <div class="project-card__content">
-      <p>
-        The nine-chapter course develops its mathematical foundations through fully worked
-        derivations and concrete physical examples. A complementary collection of 35
-        interactive investigations connects equations to spectra, dynamics, measurement
-        probabilities, scattering, topology, and quantum learning. Each activity offers
-        explicit model assumptions, independent numerical checks, and questions that
-        students can examine further with computational tools or AI-assisted study.
-        The lecture PDF also links each experiment at the relevant derivation, with a focused task for independent verification.
-      </p>
-      <p class="project-card__scope">
-        The lecture notes and interactive materials are freely accessible in a browser.
-        The public repository provides the underlying models and course materials for
-        readers interested in inspecting the calculations or extending the exercises. See <a href="https://github.com/KangqiaoLiu/advanced-quantum-mechanics-lecture-note/blob/main/COPYRIGHT.md" target="_blank" rel="noopener">licenses and attribution</a>.
-      </p>
-    </div>
-
-    <div class="project-card__actions">
-      <a class="ai-button ai-button--primary" href="/courses/advanced-quantum-mechanics/companion/">
-        Explore the interactive course <span aria-hidden="true">↗</span>
-      </a>
-      <a class="ai-button" href="/courses/advanced-quantum-mechanics/pdf/advanced-quantum-mechanics.pdf" target="_blank" rel="noopener" type="application/pdf">
-        Lecture notes (PDF) <span aria-hidden="true">↗</span>
-      </a>
-      <a class="ai-button" href="https://github.com/KangqiaoLiu/advanced-quantum-mechanics-lecture-note" target="_blank" rel="noopener">
-        Public repository <span aria-hidden="true">↗</span>
       </a>
     </div>
   </li>

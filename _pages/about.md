@@ -109,22 +109,16 @@ redirect_from:
           <h2 class="ai-section__title">A few points along the research trajectory.</h2>
         </div>
         <p class="ai-section__summary">
-          These papers trace a path from finite-learning-rate SGD to nonequilibrium response,
-          quantum transport, and finite-step symmetry breaking in learning. The publications page contains the complete record.
+          These papers connect finite-learning-rate SGD, nonequilibrium response, and symmetry breaking in learning.
+          The publications page contains the complete record.
         </p>
       </div>
 
-      <div class="ai-work-grid ai-work-grid--four">
+      <div class="ai-work-grid">
         <a class="ai-work-card ai-reveal" href="{{ '/publications/' | relative_url }}#aaai-27-sgd">
           <span class="ai-card__index">2027 · MACHINE LEARNING · AAAI-27 (ACCEPTED)</span>
           <span class="ai-card__title">The One-Step Symmetry Defect of Stochastic Gradient Descent: Where Noise-Only Diffusion Misleads</span>
           <span class="ai-card__arrow" aria-hidden="true">→</span>
-        </a>
-
-        <a class="ai-work-card ai-reveal" href="http://proceedings.mlr.press/v139/liu21ad.html" target="_blank" rel="noopener">
-          <span class="ai-card__index">2021 · MACHINE LEARNING</span>
-          <span class="ai-card__title">Noise and Fluctuation of Finite Learning Rate Stochastic Gradient Descent</span>
-          <span class="ai-card__arrow" aria-hidden="true">↗</span>
         </a>
 
         <a class="ai-work-card ai-reveal" href="https://www.nature.com/articles/s42005-025-01982-w" target="_blank" rel="noopener">
@@ -133,9 +127,9 @@ redirect_from:
           <span class="ai-card__arrow" aria-hidden="true">↗</span>
         </a>
 
-        <a class="ai-work-card ai-reveal" href="https://journals.aps.org/pra/abstract/10.1103/dyyr-z1k8" target="_blank" rel="noopener">
-          <span class="ai-card__index">2026 · QUANTUM DYNAMICS</span>
-          <span class="ai-card__title">Maximal-velocity deficit under a finite-support constraint in a hard-wall half-line continuous-time quantum walk</span>
+        <a class="ai-work-card ai-reveal" href="http://proceedings.mlr.press/v139/liu21ad.html" target="_blank" rel="noopener">
+          <span class="ai-card__index">2021 · MACHINE LEARNING</span>
+          <span class="ai-card__title">Noise and Fluctuation of Finite Learning Rate Stochastic Gradient Descent</span>
           <span class="ai-card__arrow" aria-hidden="true">↗</span>
         </a>
       </div>
@@ -150,7 +144,7 @@ redirect_from:
           <h2 class="ai-section__title">Research beyond publications.</h2>
         </div>
         <p class="ai-section__summary">
-          Open scientific benchmarks, research workflows, and interactive learning resources that I develop or contribute to.
+          Open scientific benchmarks, research datasets, and interactive learning resources that I develop or contribute to.
         </p>
       </div>
 
@@ -171,19 +165,6 @@ redirect_from:
         </article>
 
         <article class="ai-project-feature ai-reveal">
-          <span class="ai-card__index">OPEN SOURCE · RESEARCH WORKFLOW</span>
-          <h3>Scientific Manuscript Audit</h3>
-          <p>
-            A structured audit workflow for Codex and Claude Code that traces scientific claims
-            to evidence and tests what matters for submission and revision.
-          </p>
-
-          <div class="ai-project-feature__actions">
-            <a class="ai-button ai-button--primary" href="https://github.com/KangqiaoLiu/scientific-manuscript-audit" target="_blank" rel="noopener">View repository ↗</a>
-          </div>
-        </article>
-
-        <article class="ai-project-feature ai-reveal">
           <span class="ai-card__index">OPEN COURSE · INTERACTIVE PHYSICS</span>
           <h3>Advanced Quantum Mechanics</h3>
           <p>
@@ -195,6 +176,20 @@ redirect_from:
           <div class="ai-project-feature__actions">
             <a class="ai-button ai-button--primary" href="{{ '/courses/advanced-quantum-mechanics/companion/' | relative_url }}">Explore experiments ↗</a>
             <a class="ai-button" href="{{ '/courses/advanced-quantum-mechanics/pdf/advanced-quantum-mechanics.pdf' | relative_url }}" target="_blank" rel="noopener">Lecture notes (PDF) ↗</a>
+          </div>
+        </article>
+
+        <article class="ai-project-feature ai-reveal">
+          <span class="ai-card__index">OPEN DATASET · EEG · CO-AUTHOR</span>
+          <h3>NeuralEcho MACS EEG Dataset</h3>
+          <p>
+            High-density EEG from 30 participants across 32 imagined and executed vocalization and writing conditions.
+            Contributed technical validation through classification and confusion-matrix analysis.
+          </p>
+
+          <div class="ai-project-feature__actions">
+            <a class="ai-button ai-button--primary" href="{{ '/projects/' | relative_url }}#neuralecho-macs">Project and contributions →</a>
+            <a class="ai-button" href="https://doi.org/10.18112/openneuro.ds008465.v1.0.0" target="_blank" rel="noopener">Dataset DOI ↗</a>
           </div>
         </article>
       </div>

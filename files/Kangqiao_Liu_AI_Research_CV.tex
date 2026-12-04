@@ -18,10 +18,10 @@
 \definecolor{rule}{HTML}{D9DDE2}
 \color{ink}
 \setlength{\parindent}{0pt}
-\setlength{\parskip}{2.5pt}
+\setlength{\parskip}{2pt}
 \setlist[itemize]{leftmargin=1.25em,itemsep=1.2pt,topsep=1.5pt,parsep=0pt}
 \titleformat{\section}{\large\bfseries}{}{0pt}{}[\vspace{-2pt}\color{rule}\titlerule]
-\titlespacing*{\section}{0pt}{7pt}{4pt}
+\titlespacing*{\section}{0pt}{6pt}{3pt}
 \newcommand{\role}[1]{\textbf{#1}}
 \newcommand{\where}[1]{\textcolor{muted}{#1}}
 \newcommand{\paper}[1]{\textit{#1}}
@@ -68,9 +68,10 @@ Analyzed minibatch noise in discrete-time SGD and derived how noise strength and
 Derived the stationary distribution around local minima and identified power-law escape dynamics for minibatch SGD, linking optimization escape to the loss-dependent structure of stochastic noise.\\[-1pt]
 \link{https://proceedings.mlr.press/v162/mori22a.html}{paper} \;\; \link{https://arxiv.org/abs/2105.09557}{arXiv}
 
-\section*{Scientific AI Projects}
+\section*{Scientific AI and Open Data Projects}
 \begin{itemize}
   \item \textbf{OpenPhysics-Bench (reviewing expert, 2026):} Reviewed the Lean 4 formulations of the quantum adiabatic theorem and steady-state thermodynamic uncertainty relation, including physical assumptions, theorem statements, and prior work. Both signed reviews are public; literature corrections were incorporated. \link{https://openrsi.foundation/openrsi-physics/}{project} \;\; \link{https://openrsi.foundation/openrsi-physics/\#task-lean-adiabatic-theorem}{Problem 47} \;\; \link{https://openrsi.foundation/openrsi-physics/\#task-lean-tur-steady-state}{Problem 48}
+  \item \textbf{NeuralEcho MACS high-density communication-related EEG dataset (co-author, 2026.08.07):} Co-author of a CC0, BIDS-formatted dataset of 127-channel EEG from 30 participants (32 conditions; 15,360 task events). Conducted technical validation through classification experiments and confusion-matrix analysis. \link{https://doi.org/10.18112/openneuro.ds008465.v1.0.0}{DOI}
   \item Built \textbf{Scientific Manuscript Audit}, an open-source research workflow for Codex and Claude Code with claim-to-evidence tracing, synthetic evaluation cases, automated validation, and reproducible distribution packages. \link{https://github.com/KangqiaoLiu/scientific-manuscript-audit}{GitHub}
 \end{itemize}
 

@@ -11,7 +11,7 @@ author_profile: true
   <li class="project-card" id="openphysics-bench">
     <div class="project-card__header">
       <div class="project-card__meta">
-        <span class="project-card__category">科学智能 · 基准评测 · 审核专家</span>
+        <span class="project-card__category">科学智能 · 基准评测 · 审核专家 · 2026.12</span>
       </div>
       <h2 class="project-card__title">OpenPhysics-Bench</h2>
       <p class="project-card__lede">
@@ -52,7 +52,75 @@ author_profile: true
   <li class="project-card">
     <div class="project-card__header">
       <div class="project-card__meta">
-        <span class="project-card__category">科研工具 · 科学工作流</span>
+        <span class="project-card__category">开放课程资源 · 交互式物理学习 · 2026.10</span>
+      </div>
+      <h2 class="project-card__title">Advanced Quantum Mechanics · 高等量子力学</h2>
+      <p class="project-card__lede">
+        面向研究生的全英文讲义，以及支持课后自主探索的浏览器交互材料。
+      </p>
+    </div>
+
+    <div class="project-card__content">
+      <p>
+        课程涵盖九章高等量子力学内容，强调完整的数学推导和具体物理模型。
+        配套的35个交互实验将抽象公式与能谱、动力学、量子测量、散射、拓扑和量子学习中的定量结果联系起来。
+        每个实验提供明确的模型假设、独立数值检验和探索性问题，
+        便于学生结合计算工具与 AI 辅助学习进行推导复核和自主研究。
+        讲义在对应推导处提供各实验的直接入口与学习提示，便于边学习、边计算、边验证。
+      </p>
+      <p class="project-card__scope">
+        英文讲义与交互材料可直接在线使用。公开仓库保留相应的物理模型与课程材料，
+        便于有兴趣的读者检查计算过程并进一步探索。 使用与改编范围见<a href="https://github.com/KangqiaoLiu/advanced-quantum-mechanics-lecture-note/blob/main/COPYRIGHT.md" target="_blank" rel="noopener">版权与许可说明</a>。
+      </p>
+    </div>
+
+    <div class="project-card__actions">
+      <a class="ai-button ai-button--primary" href="/courses/advanced-quantum-mechanics/companion/">
+        交互式课程 <span aria-hidden="true">↗</span>
+      </a>
+      <a class="ai-button" href="/courses/advanced-quantum-mechanics/pdf/advanced-quantum-mechanics.pdf" target="_blank" rel="noopener" type="application/pdf">
+        英文讲义 PDF <span aria-hidden="true">↗</span>
+      </a>
+      <a class="ai-button" href="https://github.com/KangqiaoLiu/advanced-quantum-mechanics-lecture-note" target="_blank" rel="noopener">
+        公开仓库 <span aria-hidden="true">↗</span>
+      </a>
+    </div>
+  </li>
+
+  <li class="project-card" id="neuralecho-macs">
+    <div class="project-card__header">
+      <div class="project-card__meta">
+        <span class="project-card__category">开放数据集 · 脑机接口 · 共同作者 · 2026.08.07</span>
+      </div>
+      <h2 class="project-card__title">NeuralEcho MACS high-density communication-related EEG dataset</h2>
+      <p class="project-card__lede">
+        面向神经通信与脑机接口研究的高密度脑电（EEG）开放数据集，涵盖发声与书写的想象和执行任务。
+      </p>
+    </div>
+
+    <div class="project-card__content">
+      <p>
+        数据集包含 30 名受试者的 127 导脑电记录，任务涉及中文笔画“横、竖、撇、捺”及英文字母 a、b、c、d，共 32 种实验条件和 15,360 个任务事件。原始记录、源数据和衍生数据按脑成像数据结构（BIDS）组织。OpenNeuro v1.0.0 于 2026 年 8 月 7 日发布，采用 CC0 许可。
+      </p>
+      <p class="project-card__scope">
+        <strong>我的贡献（共同作者）：</strong> 负责数据集的技术验证，通过分类实验及混淆矩阵分析评估不同任务条件下脑电信号的可区分性。数据集署名为 Huang Jinfeng、Kangqiao Liu、Li Zhongjie 和 Jin Yongdong。
+      </p>
+    </div>
+
+    <div class="project-card__actions">
+      <a class="ai-button ai-button--primary" href="https://doi.org/10.18112/openneuro.ds008465.v1.0.0" target="_blank" rel="noopener">
+        DOI: 10.18112/openneuro.ds008465.v1.0.0 <span aria-hidden="true">↗</span>
+      </a>
+      <a class="ai-button" href="https://openneuro.org/datasets/ds008465/versions/1.0.0" target="_blank" rel="noopener">
+        OpenNeuro <span aria-hidden="true">↗</span>
+      </a>
+    </div>
+  </li>
+
+  <li class="project-card">
+    <div class="project-card__header">
+      <div class="project-card__meta">
+        <span class="project-card__category">科研工具 · 科学工作流 · 2026.07</span>
       </div>
       <h2 class="project-card__title">Scientific Manuscript Audit</h2>
       <p class="project-card__lede">
@@ -86,44 +154,6 @@ author_profile: true
     <div class="project-card__actions">
       <a class="ai-button ai-button--primary" href="https://github.com/KangqiaoLiu/scientific-manuscript-audit" target="_blank" rel="noopener">
         GitHub 仓库 <span aria-hidden="true">↗</span>
-      </a>
-    </div>
-  </li>
-
-  <li class="project-card">
-    <div class="project-card__header">
-      <div class="project-card__meta">
-        <span class="project-card__category">开放课程资源 · 交互式物理学习</span>
-      </div>
-      <h2 class="project-card__title">Advanced Quantum Mechanics · 高等量子力学</h2>
-      <p class="project-card__lede">
-        面向研究生的全英文讲义，以及支持课后自主探索的浏览器交互材料。
-      </p>
-    </div>
-
-    <div class="project-card__content">
-      <p>
-        课程涵盖九章高等量子力学内容，强调完整的数学推导和具体物理模型。
-        配套的35个交互实验将抽象公式与能谱、动力学、量子测量、散射、拓扑和量子学习中的定量结果联系起来。
-        每个实验提供明确的模型假设、独立数值检验和探索性问题，
-        便于学生结合计算工具与 AI 辅助学习进行推导复核和自主研究。
-        讲义在对应推导处提供各实验的直接入口与学习提示，便于边学习、边计算、边验证。
-      </p>
-      <p class="project-card__scope">
-        英文讲义与交互材料可直接在线使用。公开仓库保留相应的物理模型与课程材料，
-        便于有兴趣的读者检查计算过程并进一步探索。 使用与改编范围见<a href="https://github.com/KangqiaoLiu/advanced-quantum-mechanics-lecture-note/blob/main/COPYRIGHT.md" target="_blank" rel="noopener">版权与许可说明</a>。
-      </p>
-    </div>
-
-    <div class="project-card__actions">
-      <a class="ai-button ai-button--primary" href="/courses/advanced-quantum-mechanics/companion/">
-        交互式课程 <span aria-hidden="true">↗</span>
-      </a>
-      <a class="ai-button" href="/courses/advanced-quantum-mechanics/pdf/advanced-quantum-mechanics.pdf" target="_blank" rel="noopener" type="application/pdf">
-        英文讲义 PDF <span aria-hidden="true">↗</span>
-      </a>
-      <a class="ai-button" href="https://github.com/KangqiaoLiu/advanced-quantum-mechanics-lecture-note" target="_blank" rel="noopener">
-        公开仓库 <span aria-hidden="true">↗</span>
       </a>
     </div>
   </li>
