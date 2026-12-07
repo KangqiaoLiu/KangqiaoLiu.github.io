@@ -625,3 +625,19 @@ body a:focus-visible, body button:focus-visible { outline: 2px solid var(--ai-ac
 /* Minimal site-wide footer. */
 .page__footer footer { margin-top: 0; padding-top: .75rem; padding-bottom: .75rem; text-align: center; }
 .page__footer .page__footer-copyright { margin: 0; color: var(--ai-muted); font-size: .72rem; line-height: 1.5; text-align: center; }
+
+/* Keep affiliation and contact details in one compact place. */
+.ai-home .ai-home-media .ai-hero__meta--contact {
+  grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr);
+  gap: .55rem .9rem;
+  font-size: .75rem;
+  line-height: 1.4;
+}
+.ai-home .ai-hero__meta--contact > div { min-width: 0; }
+.ai-home .ai-hero__meta--contact a, .ai-home .ai-hero__meta--contact span { display: block; overflow-wrap: anywhere; }
+.ai-home .ai-hero__meta--contact a { color: var(--ai-muted); text-decoration: none; }
+.ai-home .ai-hero__meta--contact a:hover { color: var(--ai-accent); text-decoration: underline; }
+.ai-home .ai-hero__meta--contact .ai-hero__lab { margin-top: .15rem; }
+@media (min-width: 761px) and (max-width: 960px) {
+  .ai-home .ai-home-media .ai-hero__meta--contact { grid-template-columns: 1fr; }
+}

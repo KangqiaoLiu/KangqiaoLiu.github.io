@@ -42,14 +42,17 @@ redirect_from:
           <img class="ai-home-landscape ai-home-pixel-scene" src="{{ '/assets/images/research-meadow.svg' | relative_url }}" alt="" aria-hidden="true" width="560" height="76" decoding="async" />
         </figure>
 
-        <div class="ai-hero__meta">
-          <div>
-            <strong>Lecturer of Physics</strong>
-            School of Science, Xihua University
+        <div class="ai-hero__meta ai-hero__meta--contact">
+          <div class="ai-hero__affiliation">
+            <strong>Lecturer of Physics · 物理学讲师</strong>
+            <a href="http://english.xhu.edu.cn/_s69/58/7e/c3521a88190/page.psp">School of Science, Xihua University</a>
+            <a class="ai-hero__lab" href="http://english.xhu.edu.cn/_s69/58/b5/c3522a88245/page.psp">Key Laboratory of High Performance Scientific Computation</a>
           </div>
-          <div>
-            <strong>Based in Chengdu</strong>
-            Sichuan, China 610039
+          <div class="ai-hero__contact">
+            <strong>Contact</strong>
+            <span>kqliu-AT-xhu.edu.cn</span>
+            <span>Office 6D416</span>
+            <span>Chengdu, Sichuan, China 610039</span>
           </div>
         </div>
       </div>
@@ -176,26 +179,6 @@ redirect_from:
         </article>
       </div>
 
-    </div>
-  </section>
-
-  <section class="ai-section">
-    <div class="ai-container">
-      <div class="ai-contact-panel ai-reveal">
-        <div>
-          <p class="ai-section__kicker">Affiliation</p>
-          <h2 class="ai-section__title">Xihua University</h2>
-          <p><a href="http://english.xhu.edu.cn/_s69/58/7e/c3521a88190/page.psp">School of Science</a></p>
-          <p><a href="http://english.xhu.edu.cn/_s69/58/b5/c3522a88245/page.psp">Key Laboratory of High Performance Scientific Computation</a></p>
-          <p>物理学讲师 · 西华大学理学院</p>
-        </div>
-        <div>
-          <p class="ai-section__kicker">Contact</p>
-          <p><strong>Email</strong><br />kqliu-AT-xhu.edu.cn <small>(replace -AT- by @)</small></p>
-          <p><strong>Office</strong><br />6D416</p>
-          <p><strong>Address</strong><br />Chengdu, Sichuan, China 610039</p>
-        </div>
-      </div>
     </div>
   </section>
 </div>
