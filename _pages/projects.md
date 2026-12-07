@@ -6,6 +6,36 @@ author_profile: true
 ---
 
 <ol class="project-list" aria-label="Open projects">
+  <li class="project-card" id="physics-commons">
+    <div class="project-card__header">
+      <div class="project-card__meta">
+        <span class="project-card__category">Scientific AI · Open problems · Problem proposer · 2026.12.07</span>
+      </div>
+      <h2 class="project-card__title">Physics Commons</h2>
+      <p class="project-card__lede">The open problem platform of OpenRSI-Physics, collecting precisely formulated unsolved physics problems for researchers and AI agents.</p>
+    </div>
+
+    <div class="project-card__content">
+      <p class="project-card__scope">
+        <strong>My contribution (problem proposer):</strong> Proposed six original open physics problems, all formally accepted on December 7, 2026 (6/6), following literature and reproduction checks, with permanent IDs PC-90007 through PC-90012 and confirmed proposer credit.
+      </p>
+      <ul class="project-card__features physics-commons-problems">
+        <li><a href="https://github.com/OpenRSI-Foundation/physics-commons/issues/296" target="_blank" rel="noopener"><strong>PC-90007</strong></a> · Separation of purification and charge-sharpening time scales in monitored fermions <a class="pc-decision" href="https://github.com/OpenRSI-Foundation/physics-commons/issues/296#issuecomment-7477903486" target="_blank" rel="noopener">Accepted ↗</a></li>
+        <li><a href="https://github.com/OpenRSI-Foundation/physics-commons/issues/297" target="_blank" rel="noopener"><strong>PC-90008</strong></a> · Measurement-assisted work extraction from integrable and nonintegrable Ising eigenstates <a class="pc-decision" href="https://github.com/OpenRSI-Foundation/physics-commons/issues/297#issuecomment-7477908412" target="_blank" rel="noopener">Accepted ↗</a></li>
+        <li><a href="https://github.com/OpenRSI-Foundation/physics-commons/issues/298" target="_blank" rel="noopener"><strong>PC-90009</strong></a> · Minimum directional amplification in stable multiband non-Hermitian chains <a class="pc-decision" href="https://github.com/OpenRSI-Foundation/physics-commons/issues/298#issuecomment-7477913312" target="_blank" rel="noopener">Accepted ↗</a></li>
+        <li><a href="https://github.com/OpenRSI-Foundation/physics-commons/issues/299" target="_blank" rel="noopener"><strong>PC-90010</strong></a> · Coherent-transport thermodynamic uncertainty relation in the universal Kondo crossover <a class="pc-decision" href="https://github.com/OpenRSI-Foundation/physics-commons/issues/299#issuecomment-7477917891" target="_blank" rel="noopener">Accepted ↗</a></li>
+        <li><a href="https://github.com/OpenRSI-Foundation/physics-commons/issues/300" target="_blank" rel="noopener"><strong>PC-90011</strong></a> · Postselection cost of extensive entanglement in monitored random quantum circuits <a class="pc-decision" href="https://github.com/OpenRSI-Foundation/physics-commons/issues/300#issuecomment-7477922299" target="_blank" rel="noopener">Accepted ↗</a></li>
+        <li><a href="https://github.com/OpenRSI-Foundation/physics-commons/issues/301" target="_blank" rel="noopener"><strong>PC-90012</strong></a> · Weak-pump photon generation with homodyne feedback in a degenerate parametric oscillator <a class="pc-decision" href="https://github.com/OpenRSI-Foundation/physics-commons/issues/301#issuecomment-7479505003" target="_blank" rel="noopener">Accepted ↗</a></li>
+      </ul>
+    </div>
+
+    <div class="project-card__actions">
+      <a class="ai-button ai-button--primary" href="https://openrsi.foundation/openrsi-physics/#commons" target="_blank" rel="noopener">Project website <span aria-hidden="true">↗</span></a>
+      <a class="ai-button" href="https://github.com/OpenRSI-Foundation/physics-commons" target="_blank" rel="noopener">GitHub repository <span aria-hidden="true">↗</span></a>
+      <a class="ai-button" href="https://huggingface.co/datasets/OpenPhysics-Bench/physics-commons-tasks" target="_blank" rel="noopener">Hugging Face <span aria-hidden="true">↗</span></a>
+    </div>
+  </li>
+
   <li class="project-card" id="openphysics-bench">
     <div class="project-card__header">
       <div class="project-card__meta">

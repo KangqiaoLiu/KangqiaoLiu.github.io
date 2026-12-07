@@ -6,6 +6,36 @@ author_profile: true
 ---
 
 <ol class="project-list" aria-label="开放项目">
+  <li class="project-card" id="physics-commons">
+    <div class="project-card__header">
+      <div class="project-card__meta">
+        <span class="project-card__category">科学智能 · 开放科学问题 · 问题提出者 · 2026.12.07</span>
+      </div>
+      <h2 class="project-card__title">Physics Commons</h2>
+      <p class="project-card__lede">OpenRSI-Physics 旗下的开放物理学未解问题平台，面向科研人员与 AI 智能体，收集具有明确研究目标和文献依据的开放问题。</p>
+    </div>
+
+    <div class="project-card__content">
+      <p class="project-card__scope">
+        <strong>我的贡献（问题提出者）：</strong> 提出六项原创物理学开放问题，经文献与复现核查后全部于 2026 年 12 月 7 日正式接收（6/6），获永久编号 PC-90007 至 PC-90012 及问题提出者署名确认。
+      </p>
+      <ul class="project-card__features physics-commons-problems">
+        <li><a href="https://github.com/OpenRSI-Foundation/physics-commons/issues/296" target="_blank" rel="noopener"><strong>PC-90007</strong></a> · 受监测费米子系统中纯化与电荷锐化时间尺度的分离 <a class="pc-decision" href="https://github.com/OpenRSI-Foundation/physics-commons/issues/296#issuecomment-7477903486" target="_blank" rel="noopener">接收 ↗</a></li>
+        <li><a href="https://github.com/OpenRSI-Foundation/physics-commons/issues/297" target="_blank" rel="noopener"><strong>PC-90008</strong></a> · 可积与非可积 Ising 本征态的测量辅助功提取 <a class="pc-decision" href="https://github.com/OpenRSI-Foundation/physics-commons/issues/297#issuecomment-7477908412" target="_blank" rel="noopener">接收 ↗</a></li>
+        <li><a href="https://github.com/OpenRSI-Foundation/physics-commons/issues/298" target="_blank" rel="noopener"><strong>PC-90009</strong></a> · 稳定多带非厄米链中的最小定向放大 <a class="pc-decision" href="https://github.com/OpenRSI-Foundation/physics-commons/issues/298#issuecomment-7477913312" target="_blank" rel="noopener">接收 ↗</a></li>
+        <li><a href="https://github.com/OpenRSI-Foundation/physics-commons/issues/299" target="_blank" rel="noopener"><strong>PC-90010</strong></a> · 普适 Kondo 交叉区的相干输运热力学不确定性关系 <a class="pc-decision" href="https://github.com/OpenRSI-Foundation/physics-commons/issues/299#issuecomment-7477917891" target="_blank" rel="noopener">接收 ↗</a></li>
+        <li><a href="https://github.com/OpenRSI-Foundation/physics-commons/issues/300" target="_blank" rel="noopener"><strong>PC-90011</strong></a> · 受监测随机量子线路中广延纠缠的后选择代价 <a class="pc-decision" href="https://github.com/OpenRSI-Foundation/physics-commons/issues/300#issuecomment-7477922299" target="_blank" rel="noopener">接收 ↗</a></li>
+        <li><a href="https://github.com/OpenRSI-Foundation/physics-commons/issues/301" target="_blank" rel="noopener"><strong>PC-90012</strong></a> · 简并参量振荡器中 Homodyne 反馈光子生成的弱泵浦渐近行为 <a class="pc-decision" href="https://github.com/OpenRSI-Foundation/physics-commons/issues/301#issuecomment-7479505003" target="_blank" rel="noopener">接收 ↗</a></li>
+      </ul>
+    </div>
+
+    <div class="project-card__actions">
+      <a class="ai-button ai-button--primary" href="https://openrsi.foundation/openrsi-physics/#commons" target="_blank" rel="noopener">项目官网 <span aria-hidden="true">↗</span></a>
+      <a class="ai-button" href="https://github.com/OpenRSI-Foundation/physics-commons" target="_blank" rel="noopener">GitHub 仓库 <span aria-hidden="true">↗</span></a>
+      <a class="ai-button" href="https://huggingface.co/datasets/OpenPhysics-Bench/physics-commons-tasks" target="_blank" rel="noopener">Hugging Face <span aria-hidden="true">↗</span></a>
+    </div>
+  </li>
+
   <li class="project-card" id="openphysics-bench">
     <div class="project-card__header">
       <div class="project-card__meta">

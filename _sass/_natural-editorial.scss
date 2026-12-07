@@ -641,3 +641,11 @@ body a:focus-visible, body button:focus-visible { outline: 2px solid var(--ai-ac
 @media (min-width: 761px) and (max-width: 960px) {
   .ai-home .ai-home-media .ai-hero__meta--contact { grid-template-columns: 1fr; }
 }
+
+/* Four featured projects, without a stranded full-width card. */
+@media (min-width: 761px) {
+  .ai-home .ai-projects-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .ai-home .ai-projects-grid .ai-project-feature:last-child { grid-column: auto; }
+}
+.physics-commons-problems li { line-height: 1.5; }
+.physics-commons-problems .pc-decision { font-size: .72rem; white-space: nowrap; }

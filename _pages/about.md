@@ -135,6 +135,16 @@ redirect_from:
 
       <div class="ai-projects-grid">
         <article class="ai-project-feature ai-reveal">
+          <span class="ai-card__index">SCIENTIFIC AI · PROBLEM PROPOSER</span>
+          <h3>Physics Commons</h3>
+          <p>Open physics problems for researchers and AI agents. Proposed six original problems, all formally accepted with proposer credit (PC-90007 to PC-90012).</p>
+          <div class="ai-project-feature__actions">
+            <a class="ai-button ai-button--primary" href="{{ '/projects/' | relative_url }}#physics-commons">Project and contributions →</a>
+            <a class="ai-button" href="https://openrsi.foundation/openrsi-physics/#commons" target="_blank" rel="noopener">Project website ↗</a>
+          </div>
+        </article>
+
+        <article class="ai-project-feature ai-reveal">
           <span class="ai-card__index">SCIENTIFIC AI · REVIEWING EXPERT</span>
           <h3>OpenPhysics-Bench</h3>
           <p>
