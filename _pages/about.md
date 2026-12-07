@@ -86,14 +86,14 @@ redirect_from:
         <a class="ai-research-card ai-reveal" href="{{ '/research/' | relative_url }}#statistical-physics">
           <span class="ai-card__index">02</span>
           <span class="ai-card__title">Statistical Physics and Thermodynamics</span>
-          <span class="ai-card__text">Nonequilibrium fluctuations, stochastic thermodynamics, and response theory.</span>
+          <span class="ai-card__text">Classical and quantum nonequilibrium physics, fluctuation-response relations, and information thermodynamics.</span>
           <span class="ai-card__arrow" aria-hidden="true">→</span>
         </a>
 
         <a class="ai-research-card ai-reveal" href="{{ '/research/' | relative_url }}#quantum-physics">
           <span class="ai-card__index">03</span>
           <span class="ai-card__title">Quantum Physics and Information</span>
-          <span class="ai-card__text">Quantum dynamics, information, thermodynamics, and transport.</span>
+          <span class="ai-card__text">Quantum transport, dynamics, and information theory.</span>
           <span class="ai-card__arrow" aria-hidden="true">→</span>
         </a>
 
