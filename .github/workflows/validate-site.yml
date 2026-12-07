@@ -100,6 +100,11 @@ jobs:
                       page.evaluate("document.querySelectorAll('img[loading=lazy]').forEach(img => img.loading = 'eager')")
                       page.wait_for_timeout(300)
                       page.screenshot(path=str(output / f"{name}-{label}.png"), full_page=label == "home")
+                      if label == "home":
+                          page.screenshot(path=str(output / f"{name}-home-first.png"))
+                      if label.startswith("publications"):
+                          page.locator(".archive > ol").first.scroll_into_view_if_needed()
+                          page.screenshot(path=str(output / f"{name}-{label}-entries.png"))
                   context.close()
               browser.close()
           PY

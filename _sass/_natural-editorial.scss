@@ -386,3 +386,151 @@ body a:focus-visible, body button:focus-visible { outline: 2px solid var(--ai-ac
 @media (prefers-reduced-motion: reduce) {
   .research-field, .research-field-boost { display: none; }
 }
+
+/* Natural editorial, second pass: use the full width and bring the landscape
+   into the photographic frame rather than adding another abstract visual. */
+:root {
+  --ai-bg: #faf8ef;
+  --ai-surface: #fffdf7;
+  --ai-surface-solid: #fffefa;
+  --ai-text: #304239;
+  --ai-muted: #4c5d51;
+  --ai-line: #dcded0;
+  --ai-accent: #426b4a;
+  --ai-accent-2: #386779;
+  --ai-accent-soft: #e5eddd;
+  --natural-header: #f0f2e8;
+  --natural-section: #edf2e6;
+  --natural-rule: #9bad92;
+  --natural-field-sky: #dbeaf0;
+  --natural-field-sun: #f7dda5;
+  --natural-field-hill: #b4cba6;
+  --natural-field-far: #c9dcd2;
+  --natural-cloud: #fffdf4;
+  --natural-path: #e9dfc2;
+  --natural-grass: #62845c;
+  --natural-flower: #f7e9be;
+  --natural-bird: #73978f;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --ai-bg: #202b24;
+    --ai-surface: #29372d;
+    --ai-surface-solid: #2f3d32;
+    --ai-text: #e5eadd;
+    --ai-muted: #bfccbc;
+    --ai-line: #47584a;
+    --ai-accent: #b7cb9f;
+    --ai-accent-2: #a6c7cf;
+    --ai-accent-soft: #344739;
+    --natural-header: #27352b;
+    --natural-section: #26352b;
+    --natural-rule: #70876d;
+    --natural-field-sky: #3c555d;
+    --natural-field-sun: #d8c39a;
+    --natural-field-hill: #4b694f;
+    --natural-field-far: #597670;
+    --natural-cloud: #9bafaa;
+    --natural-path: #84917a;
+    --natural-grass: #99b092;
+    --natural-flower: #e4d5a5;
+    --natural-bird: #a8c0b7;
+  }
+}
+.is-home .ai-container { width: min(1260px, calc(100% - 3rem)); }
+.ai-home .ai-hero {
+  grid-template-columns: minmax(0, 1.32fr) minmax(0, .8fr);
+  align-items: center;
+  gap: clamp(1.5rem, 4vw, 3rem);
+  padding: clamp(1.35rem, 2.5vw, 2rem) 0;
+}
+.ai-home .ai-eyebrow { margin-bottom: .55rem; letter-spacing: .09em; }
+.ai-home .ai-hero__title { font-size: clamp(2.65rem, 5.1vw, 4.1rem); line-height: 1.05; }
+.ai-home .ai-hero__title .ai-name-cn { margin-top: .18rem; font-size: .45em; }
+.ai-home .ai-hero__lede { max-width: 43rem; margin-top: .9rem; font-size: 1rem; line-height: 1.57; }
+.ai-home .ai-hero__actions { margin-top: .95rem; gap: .4rem; }
+.ai-home .ai-hero__actions .ai-button { min-height: 36px; padding: .45rem .67rem; font-size: .76rem; }
+.ai-home .ai-home-links { margin-top: .9rem; padding-top: .65rem; border-top: 1px solid var(--ai-line); }
+.ai-home .ai-home-links__label { margin-bottom: .4rem; }
+.ai-home .academic-links { gap: .3rem; }
+.ai-home .academic-links a { min-height: 30px; padding: .36rem .48rem; font-size: .67rem; border-radius: 6px; }
+.ai-home .academic-links i, .ai-home .academic-links__brand-icon { width: .85rem; height: .85rem; font-size: .85rem; flex-basis: .85rem; }
+.ai-home .ai-home-media { display: grid; gap: .65rem; width: 100%; max-width: 455px; justify-self: center; }
+.ai-home .ai-home-photo-card {
+  display: block; width: 100%; padding: 7px 7px 0; border-radius: 12px;
+  margin: 0; border-color: var(--natural-rule);
+}
+.ai-home .ai-home-photo-card img {
+  display: block; width: 100%; aspect-ratio: 16 / 9; border-radius: 6px;
+  margin: 0; object-fit: cover; filter: saturate(.94) contrast(1.01);
+}
+.ai-home-landscape { display: block; width: 100%; height: auto; margin: 5px 0 0; border-radius: 0 0 7px 7px; }
+.landscape-sky { fill: var(--natural-field-sky); }
+.landscape-sun { fill: var(--natural-field-sun); }
+.landscape-cloud { fill: var(--natural-cloud); }
+.landscape-far { fill: var(--natural-field-far); }
+.landscape-near { fill: var(--natural-field-hill); }
+.landscape-path { fill: var(--natural-path); }
+.landscape-grass { stroke: var(--natural-grass); stroke-width: 1.4; }
+.landscape-flower { fill: var(--natural-flower); }
+.landscape-bird { stroke: var(--natural-bird); stroke-width: 1.2; }
+.ai-home .ai-home-media .ai-hero__meta {
+  max-width: none; margin: 0; padding: .25rem .15rem 0;
+  border: 0; gap: .5rem 1rem; line-height: 1.45;
+}
+.ai-home .ai-home-media .ai-hero__meta strong { margin-bottom: .1rem; }
+.ai-home > section.ai-section { padding: clamp(1.2rem, 2.1vw, 1.85rem) 0; border-top: 1px solid var(--ai-line); }
+.ai-home > section.ai-section:nth-of-type(odd) { background: var(--natural-section); }
+.ai-home .ai-section__head { margin-bottom: .8rem; gap: .9rem 1.5rem; grid-template-columns: minmax(0, 1.25fr) minmax(0, .85fr); align-items: center; }
+.ai-home .ai-section__kicker { margin-bottom: .32rem; }
+.ai-home .ai-section__title { font-size: clamp(1.5rem, 2.35vw, 2.15rem); line-height: 1.16; }
+.ai-home .ai-section__summary { font-size: .83rem; line-height: 1.52; }
+.ai-home .ai-research-grid, .ai-home .ai-work-grid, .ai-home .ai-projects-grid { gap: .65rem; }
+.ai-home .ai-research-card, .ai-home .ai-work-card { padding: .8rem .85rem 1.95rem; border-top-width: 2px; border-radius: 10px; }
+.ai-home .ai-card__title { font-size: clamp(1.02rem, 1.4vw, 1.22rem); line-height: 1.3; margin-bottom: .35rem; }
+.ai-home .ai-card__index, .ai-home .ai-work-card .ai-card__index,
+.ai-home .ai-projects-grid .ai-project-feature .ai-card__index { margin-bottom: .5rem; font-size: .62rem; line-height: 1.4; letter-spacing: .07em; }
+.ai-home .ai-card__text { line-height: 1.5; font-size: .82rem; }
+.ai-home .ai-card__arrow { bottom: .55rem; right: .75rem; }
+.ai-home .ai-projects-grid .ai-project-feature { padding: .85rem; border-top-width: 2px; border-radius: 10px; }
+.ai-home .ai-project-feature h3 { font-size: clamp(1.15rem, 1.8vw, 1.42rem); }
+.ai-home .ai-project-feature > p { line-height: 1.53; font-size: .82rem; margin-top: .4rem; }
+.ai-home .ai-projects-grid .ai-project-feature__actions { gap: .3rem; padding-top: .6rem; }
+.ai-home .ai-project-feature__actions .ai-button { min-height: 32px; padding: .42rem .57rem; font-size: .72rem; }
+.ai-home .ai-contact-panel { padding: .9rem 1.15rem; grid-template-columns: 1.2fr 1fr; align-items: start; }
+.ai-home .ai-contact-panel p { margin: .25rem 0; font-size: .82rem; line-height: 1.5; }
+.ai-home .ai-contact-panel .ai-section__title { margin: .15rem 0 .45rem; }
+.ai-home .ai-contact-panel .ai-section__kicker { font-size: .7rem; }
+.subpage-hero__inner { padding: 1.3rem 0 1.05rem; }
+.subpage-hero__title { font-size: clamp(2rem, 3.5vw, 3.1rem); }
+.subpage-hero__description { margin-top: .45rem; }
+.subpage-metrics { margin-top: .55rem; }
+.is-archive-page #main { padding-top: 1.15rem; padding-bottom: 1.85rem; }
+.is-archive-page .archive > h2 { margin: 1.4rem 0 .65rem; padding-top: .55rem; }
+.is-publications .archive > ol { gap: .5rem; }
+.is-publications .archive > ol > li, .is-publications .archive > ol > li:hover,
+.is-publications .archive > ol > li.is-pointer-active { padding-top: .8rem; padding-bottom: .8rem; }
+.is-publications .pub-feature { gap: .65rem; }
+.is-publications .pub-figure { height: 108px; }
+.project-card { padding: 1rem 1.15rem; }
+.project-list, .is-research .archive > ul { gap: .7rem; }
+.is-research .archive > ul > li { padding: 1rem 1.15rem; }
+@media (max-width: 960px) {
+  .ai-home .ai-hero { grid-template-columns: minmax(0, 1.25fr) minmax(0, .8fr); gap: 1.15rem; }
+  .ai-home .ai-home-media .ai-hero__meta { grid-template-columns: 1fr; gap: .35rem; }
+}
+@media (max-width: 760px) {
+  .ai-home .ai-container { width: calc(100% - 1.6rem); }
+  .ai-home .ai-hero { grid-template-columns: 1fr; gap: 1rem; padding: 1.15rem 0; }
+  .ai-home .ai-home-media { max-width: 430px; }
+  .ai-home .ai-home-media .ai-hero__meta { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .ai-home .ai-section__head { grid-template-columns: 1fr; gap: .45rem; }
+  .is-publications .pub-figure { height: 148px; }
+}
+@media (max-width: 640px) {
+  .ai-home .ai-hero__title { font-size: clamp(2.45rem, 9.4vw, 3.4rem); }
+  .ai-home .academic-links a { width: 36px; min-width: 36px; min-height: 34px; padding: 0; }
+  .ai-home .ai-contact-panel { grid-template-columns: 1fr; gap: .7rem; }
+  .ai-home .ai-research-card, .ai-home .ai-work-card { padding: .8rem .85rem 1.85rem; }
+  .subpage-hero__inner { padding: 1.05rem 0 .85rem; }
+}
