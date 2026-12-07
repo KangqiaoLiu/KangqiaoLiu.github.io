@@ -134,28 +134,34 @@ redirect_from:
       </div>
 
       <div class="ai-projects-grid">
-        <article class="ai-project-feature ai-reveal">
-          <span class="ai-card__index">SCIENTIFIC AI · PROBLEM PROPOSER</span>
-          <h3>Physics Commons</h3>
-          <p>Open physics problems for researchers and AI agents. Proposed six original problems, all formally accepted with proposer credit (PC-90007 to PC-90012).</p>
-          <div class="ai-project-feature__actions">
-            <a class="ai-button ai-button--primary" href="{{ '/projects/' | relative_url }}#physics-commons">Project and contributions →</a>
-            <a class="ai-button" href="https://openrsi.foundation/openrsi-physics/#commons" target="_blank" rel="noopener">Project website ↗</a>
-          </div>
-        </article>
-
-        <article class="ai-project-feature ai-reveal">
-          <span class="ai-card__index">SCIENTIFIC AI · REVIEWING EXPERT</span>
-          <h3>OpenPhysics-Bench</h3>
-          <p>
-            A benchmark for AI agents on research-level physics problems, with executable checkers
-            and formal proofs. Reviewed the quantum adiabatic theorem and steady-state
-            thermodynamic uncertainty relation tasks; both signed reports are public.
-          </p>
-
-          <div class="ai-project-feature__actions">
-            <a class="ai-button ai-button--primary" href="{{ '/projects/' | relative_url }}#openphysics-bench">Project and contributions →</a>
-            <a class="ai-button" href="https://openrsi.foundation/openrsi-physics/" target="_blank" rel="noopener">Project website ↗</a>
+        <article class="ai-project-feature ai-project-feature--group ai-reveal">
+          <span class="ai-card__index">SCIENTIFIC AI · OPENRSI FOUNDATION</span>
+          <h3><a href="{{ '/projects/' | relative_url }}#openrsi-physics">OpenRSI-Physics</a></h3>
+          <div class="ai-project-subfeatures">
+            <section class="ai-project-subfeature">
+              <span class="ai-card__index">SCIENTIFIC AI · PROBLEM PROPOSER</span>
+              <h4>Physics Commons</h4>
+              <p>Open physics problems for researchers and AI agents. Proposed six original problems, all formally accepted with proposer credit (PC-90007 to PC-90012).</p>
+              <div class="ai-project-feature__actions">
+                <a class="ai-button ai-button--primary" href="{{ '/projects/' | relative_url }}#physics-commons">Project and contributions →</a>
+                <a class="ai-button" href="https://openrsi.foundation/openrsi-physics/#commons" target="_blank" rel="noopener">Project website ↗</a>
+              </div>
+            </section>
+    
+            <section class="ai-project-subfeature">
+              <span class="ai-card__index">SCIENTIFIC AI · REVIEWING EXPERT</span>
+              <h4>OpenPhysics-Bench</h4>
+              <p>
+                A benchmark for AI agents on research-level physics problems, with executable checkers
+                and formal proofs. Reviewed the quantum adiabatic theorem and steady-state
+                thermodynamic uncertainty relation tasks; both signed reports are public.
+              </p>
+    
+              <div class="ai-project-feature__actions">
+                <a class="ai-button ai-button--primary" href="{{ '/projects/' | relative_url }}#openphysics-bench">Project and contributions →</a>
+                <a class="ai-button" href="https://openrsi.foundation/openrsi-physics/" target="_blank" rel="noopener">Project website ↗</a>
+              </div>
+            </section>
           </div>
         </article>
 

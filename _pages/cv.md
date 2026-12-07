@@ -69,11 +69,12 @@ redirect_from:
   * **Journal**: Physical Review Letters, Physical Review Research, Physical Review A, Physical Review E, Communications Physics, IEEE Transactions on Information Theory
   * **Conference**: NeurIPS, ICLR, ICML, AISTATS
 
-* Reviewing expert, [OpenPhysics-Bench](https://openrsi.foundation/openrsi-physics/) (2026)
-  * Public setup reviews: [quantum adiabatic theorem](https://openrsi.foundation/openrsi-physics/#task-lean-adiabatic-theorem) and [steady-state thermodynamic uncertainty relation](https://openrsi.foundation/openrsi-physics/#task-lean-tur-steady-state).
+* [OpenRSI-Physics](https://openrsi.foundation/openrsi-physics/) (2026)
+  * Reviewing expert, [OpenPhysics-Bench](https://openrsi.foundation/openrsi-physics/) (2026)
+    * Public setup reviews: [quantum adiabatic theorem](https://openrsi.foundation/openrsi-physics/#task-lean-adiabatic-theorem) and [steady-state thermodynamic uncertainty relation](https://openrsi.foundation/openrsi-physics/#task-lean-tur-steady-state).
 
-* Problem proposer, [Physics Commons](https://openrsi.foundation/openrsi-physics/#commons) (2026.12.07)
-  * Six original open physics problems formally accepted (6/6), with proposer credit: [PC-90007](https://github.com/OpenRSI-Foundation/physics-commons/issues/296#issuecomment-7477903486), [PC-90008](https://github.com/OpenRSI-Foundation/physics-commons/issues/297#issuecomment-7477908412), [PC-90009](https://github.com/OpenRSI-Foundation/physics-commons/issues/298#issuecomment-7477913312), [PC-90010](https://github.com/OpenRSI-Foundation/physics-commons/issues/299#issuecomment-7477917891), [PC-90011](https://github.com/OpenRSI-Foundation/physics-commons/issues/300#issuecomment-7477922299), [PC-90012](https://github.com/OpenRSI-Foundation/physics-commons/issues/301#issuecomment-7479505003).
+  * Problem proposer, [Physics Commons](https://openrsi.foundation/openrsi-physics/#commons) (2026.12.07)
+    * Six original open physics problems formally accepted (6/6), with proposer credit: [PC-90007](https://github.com/OpenRSI-Foundation/physics-commons/issues/296#issuecomment-7477903486), [PC-90008](https://github.com/OpenRSI-Foundation/physics-commons/issues/297#issuecomment-7477908412), [PC-90009](https://github.com/OpenRSI-Foundation/physics-commons/issues/298#issuecomment-7477913312), [PC-90010](https://github.com/OpenRSI-Foundation/physics-commons/issues/299#issuecomment-7477917891), [PC-90011](https://github.com/OpenRSI-Foundation/physics-commons/issues/300#issuecomment-7477922299), [PC-90012](https://github.com/OpenRSI-Foundation/physics-commons/issues/301#issuecomment-7479505003).
 
 ## **Awards**
 * 2018.09, **Global Science Graduate Course (GSGC)**, The University of Tokyo, Japan

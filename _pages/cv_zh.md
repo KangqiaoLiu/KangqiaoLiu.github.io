@@ -68,11 +68,12 @@ redirect_from:
   * **期刊**: Physical Review Letters, Physical Review Research, Physical Review A, Physical Review E, Communications Physics, IEEE Transactions on Information Theory
   * **会议**: NeurIPS, ICLR, ICML, AISTATS
 
-* [OpenPhysics-Bench](https://openrsi.foundation/openrsi-physics/) 审核专家（2026 年）
-  * 公开审核：[量子绝热定理](https://openrsi.foundation/openrsi-physics/#task-lean-adiabatic-theorem)、[稳态热力学不确定性关系](https://openrsi.foundation/openrsi-physics/#task-lean-tur-steady-state)的形式化任务设定。
+* [OpenRSI-Physics](https://openrsi.foundation/openrsi-physics/) (2026)
+  * [OpenPhysics-Bench](https://openrsi.foundation/openrsi-physics/) 审核专家（2026 年）
+    * 公开审核：[量子绝热定理](https://openrsi.foundation/openrsi-physics/#task-lean-adiabatic-theorem)、[稳态热力学不确定性关系](https://openrsi.foundation/openrsi-physics/#task-lean-tur-steady-state)的形式化任务设定。
 
-* [Physics Commons](https://openrsi.foundation/openrsi-physics/#commons) 问题提出者（2026.12.07）
-  * 六项原创物理学开放问题全部正式接收（6/6），确认问题提出者署名：[PC-90007](https://github.com/OpenRSI-Foundation/physics-commons/issues/296#issuecomment-7477903486)、[PC-90008](https://github.com/OpenRSI-Foundation/physics-commons/issues/297#issuecomment-7477908412)、[PC-90009](https://github.com/OpenRSI-Foundation/physics-commons/issues/298#issuecomment-7477913312)、[PC-90010](https://github.com/OpenRSI-Foundation/physics-commons/issues/299#issuecomment-7477917891)、[PC-90011](https://github.com/OpenRSI-Foundation/physics-commons/issues/300#issuecomment-7477922299)、[PC-90012](https://github.com/OpenRSI-Foundation/physics-commons/issues/301#issuecomment-7479505003)。
+  * [Physics Commons](https://openrsi.foundation/openrsi-physics/#commons) 问题提出者（2026.12.07）
+    * 六项原创物理学开放问题全部正式接收（6/6），确认问题提出者署名：[PC-90007](https://github.com/OpenRSI-Foundation/physics-commons/issues/296#issuecomment-7477903486)、[PC-90008](https://github.com/OpenRSI-Foundation/physics-commons/issues/297#issuecomment-7477908412)、[PC-90009](https://github.com/OpenRSI-Foundation/physics-commons/issues/298#issuecomment-7477913312)、[PC-90010](https://github.com/OpenRSI-Foundation/physics-commons/issues/299#issuecomment-7477917891)、[PC-90011](https://github.com/OpenRSI-Foundation/physics-commons/issues/300#issuecomment-7477922299)、[PC-90012](https://github.com/OpenRSI-Foundation/physics-commons/issues/301#issuecomment-7479505003)。
 
 ## **获奖经历**
 * 2018.09, **Global Science Graduate Course (GSGC)**, 东京大学

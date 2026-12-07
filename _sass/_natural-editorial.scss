@@ -649,3 +649,25 @@ body a:focus-visible, body button:focus-visible { outline: 2px solid var(--ai-ac
 }
 .physics-commons-problems li { line-height: 1.5; }
 .physics-commons-problems .pc-decision { font-size: .72rem; white-space: nowrap; }
+
+/* OpenRSI-Physics: two distinct contributions in one coherent parent. */
+.project-card--group > .project-card__header .project-card__title a,
+.ai-project-feature--group > h3 a { color: inherit; text-decoration: none; }
+.project-card--group > .project-card__header .project-card__title a:hover,
+.ai-project-feature--group > h3 a:hover { color: var(--ai-accent); }
+.project-subcards { display: grid; gap: .85rem; margin-top: .85rem; }
+.project-subcard {
+  min-width: 0; padding: 1rem 1.15rem; border: 1px solid var(--ai-line);
+  border-radius: 10px; background: var(--ai-bg); scroll-margin-top: 100px;
+}
+.project-subcard .project-card__title { font-size: clamp(1.15rem, 2vw, 1.55rem); }
+.project-subcard .project-card__header { padding-bottom: .6rem; }
+.project-subcard .project-card__content { padding-top: .65rem; }
+.project-subcard .project-card__actions { margin-top: .75rem; }
+.project-card--group { scroll-margin-top: 100px; }
+.ai-home .ai-projects-grid .ai-project-feature--group { grid-column: 1 / -1; }
+.ai-project-subfeatures { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .7rem; margin-top: .65rem; }
+.ai-project-subfeature { display: flex; flex-direction: column; min-width: 0; border: 1px solid var(--ai-line); border-radius: 8px; padding: .75rem; background: var(--ai-bg); }
+.ai-project-subfeature h4 { margin: 0; color: var(--ai-text); font-size: 1.03rem; line-height: 1.3; }
+.ai-project-subfeature > p { margin: .45rem 0 0; color: var(--ai-muted); font-size: .82rem; line-height: 1.55; }
+@media (max-width: 760px) { .ai-project-subfeatures { grid-template-columns: 1fr; } .project-subcard { padding: .75rem; } }
