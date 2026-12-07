@@ -15,7 +15,7 @@ redirect_from:
 目前我正在把这一视角继续延伸到学习与推理系统，尤其关注随机动力学、优化与科学推理相交的地方。
 
 * **学习与随机动力学**
-  * 我建立了有限步长 SGD 的精确**单步对称性缺陷（one-step symmetry defect）**，统一对称性漂移中的噪声项与平方梯度项，并证明了多时刻 Markov 响应关系。在两项近抵消区域，仅考虑噪声的扩散近似会误判漂移和轨道控制效果；基于观测漂移的反馈则能抑制神经网络训练中的对称轨道偏移。**[AAAI-27，已接收]**
+  * 我建立了有限步长 SGD 的精确**单步对称性缺陷（one-step symmetry defect）**，统一对称性漂移中的噪声项与平方梯度项，并证明了多时刻 Markov 响应关系。在两项近抵消区域，仅考虑噪声的扩散近似会误判漂移和轨道控制效果；基于观测漂移的反馈则能抑制神经网络训练中的对称轨道偏移。[[AAAI-27]](https://arxiv.org/abs/2612.06810)
   * 对一般非平衡马尔可夫过程，我们证明了**动力学活性（dynamical activity）**对静态响应的普适约束，得到**响应动力学不确定性关系（R-KUR）**。[[Commun. Phys. **8**, 62 (2025)]](https://www.nature.com/articles/s42005-025-01982-w)
   * 对局部极小值附近的 minibatch SGD，我们推导了**稳态分布**并发现了**幂律逃逸率**。[[ICML 2022 Spotlight]](https://proceedings.mlr.press/v162/mori22a.html)
   * 我们解析研究了离散时间 SGD 中**小批量噪声（minibatch noise）的基本性质**。[[ICLR 2022 Spotlight]](https://openreview.net/forum?id=uorVGbWV5sw)

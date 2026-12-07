@@ -115,10 +115,10 @@ redirect_from:
       </div>
 
       <div class="ai-work-grid">
-        <a class="ai-work-card ai-reveal" href="{{ '/publications/' | relative_url }}#aaai-27-sgd">
+        <a class="ai-work-card ai-reveal" href="https://arxiv.org/abs/2612.06810" target="_blank" rel="noopener">
           <span class="ai-card__index">2027 · MACHINE LEARNING · AAAI-27 (ACCEPTED)</span>
           <span class="ai-card__title">The One-Step Symmetry Defect of Stochastic Gradient Descent: Where Noise-Only Diffusion Misleads</span>
-          <span class="ai-card__arrow" aria-hidden="true">→</span>
+          <span class="ai-card__arrow" aria-hidden="true">↗</span>
         </a>
 
         <a class="ai-work-card ai-reveal" href="https://www.nature.com/articles/s42005-025-01982-w" target="_blank" rel="noopener">

@@ -16,7 +16,7 @@ My research is organized around a recurring question: how do complex systems mov
 I am currently extending this viewpoint toward learning and reasoning systems, especially problems where stochastic dynamics, optimization, and scientific inference meet.
 
 * **Learning and stochastic dynamics**
-  * I derived an exact **one-step symmetry defect** for finite-step SGD, unifying the noise and squared-gradient contributions to symmetry drift and yielding a proved multi-time Markov response hierarchy. Near their cancellation, noise-only diffusion mispredicts drift and orbit control; feedback on the observed drift suppresses orbit wandering in neural-network experiments. **[AAAI-27, accepted]**
+  * I derived an exact **one-step symmetry defect** for finite-step SGD, unifying the noise and squared-gradient contributions to symmetry drift and yielding a proved multi-time Markov response hierarchy. Near their cancellation, noise-only diffusion mispredicts drift and orbit control; feedback on the observed drift suppresses orbit wandering in neural-network experiments. [[AAAI-27]](https://arxiv.org/abs/2612.06810)
   * In generic nonequilibrium Markov processes, we showed that **dynamical activity** universally constrains static response, giving the **response kinetic uncertainty relation (R-KUR)**.[[Commun. Phys. **8**, 62 (2025)]](https://www.nature.com/articles/s42005-025-01982-w)
   * We derived the **stationary distribution** near a local minimum and found a **power-law escape rate** for minibatch SGD.[[ICML 2022 Spotlight]](https://proceedings.mlr.press/v162/mori22a.html)
   * We analyzed the **fundamental properties of minibatch noise** in discrete-time SGD.[[ICLR 2022 Spotlight]](https://openreview.net/forum?id=uorVGbWV5sw)

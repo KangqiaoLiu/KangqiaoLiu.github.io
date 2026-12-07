@@ -1,6 +1,7 @@
 ml_symmetry_defect:
   tags: ["ml"]
   image: "/assets/images/publications/ml-symmetry-defect.png"
+  pdf: "/publications/2612.06810v1.pdf"
   alt_en: "Fashion-MNIST: cumulative symmetry drift, prediction residuals, and paired orbit excursions for SGD and feedback controllers"
   alt_zh: "Fashion-MNIST：累积对称性漂移、预测残差，以及普通 SGD 与反馈控制的配对轨道偏移"
   summary_en: >-

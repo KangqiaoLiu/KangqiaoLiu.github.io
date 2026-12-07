@@ -27,7 +27,8 @@ I study stochastic learning dynamics and theoretical models of complex systems. 
 **The One-Step Symmetry Defect of Stochastic Gradient Descent: Where Noise-Only Diffusion Misleads** · **AAAI-27 (accepted)**  
 **Kangqiao Liu** (sole author)  
 Derived an exact per-mini-batch symmetry-defect law and a multi-time Markov response hierarchy for finite-step SGD. Demonstrated how cancellation between noise and squared-gradient contributions makes noise-only diffusion misleading near balance, and validated drift-feedback orbit control on Fashion-MNIST and CIFAR-10.  
-To be presented at the 41st Annual AAAI Conference on Artificial Intelligence; acceptance rate: 13.2%.
+To be presented at the 41st Annual AAAI Conference on Artificial Intelligence; acceptance rate: 13.2%.  
+[[arXiv]](https://arxiv.org/abs/2612.06810) [[code]](https://github.com/KangqiaoLiu/aaai27-sgd-symmetry-defect)
 
 **Noise and Fluctuation of Finite Learning Rate Stochastic Gradient Descent** — **ICML 2021**  
 **Kangqiao Liu**\*, Liu Ziyin\*, and Masahito Ueda (\*equal contribution)  

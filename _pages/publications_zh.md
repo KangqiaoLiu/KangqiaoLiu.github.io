@@ -15,7 +15,7 @@ redirect_from:
 ## **机器学习代表作**
 我的机器学习工作主要围绕 SGD 的随机动力学展开：从有限学习率涨落、小批量噪声和局部极小值附近的逃逸动力学，到有限步长更新中的对称性破缺、多时刻响应与反馈控制。
 
-1. <span class="entry-year">2027</span> **Kangqiao Liu** *The One-Step Symmetry Defect of Stochastic Gradient Descent: Where Noise-Only Diffusion Misleads*&nbsp;**AAAI-27 (已接收)**。
+1. <span class="entry-year">2027</span> **Kangqiao Liu** *The One-Step Symmetry Defect of Stochastic Gradient Descent: Where Noise-Only Diffusion Misleads*&nbsp;**AAAI-27 (已接收)**。[[论文]](https://arxiv.org/abs/2612.06810)
 2. Takashi Mori, Liu Ziyin, **Kangqiao Liu**, and Masahito Ueda *Power-law escape rate of SGD*&nbsp;**ICML 2022 Spotlight**。[[论文]](https://proceedings.mlr.press/v162/mori22a.html)
 3. Liu Ziyin\*, **Kangqiao Liu**\*, Takashi Mori, and Masahito Ueda *Strength of Minibatch Noise in SGD*&nbsp;**ICLR 2022 Spotlight**。[[论文]](https://openreview.net/forum?id=uorVGbWV5sw)
 4. **Kangqiao Liu**\*, Liu Ziyin\*, and Masahito Ueda *Noise and Fluctuation of Finite Learning Rate Stochastic Gradient Descent*&nbsp;**ICML 2021**。[[论文]](http://proceedings.mlr.press/v139/liu21ad.html)
@@ -35,7 +35,8 @@ redirect_from:
 1. <span id="aaai-27-sgd" class="entry-year">2027</span> **Kangqiao Liu**<br />
   *The One-Step Symmetry Defect of Stochastic Gradient Descent: Where Noise-Only Diffusion Misleads*<br />
   To be presented at **The 41st Annual AAAI Conference on Artificial Intelligence (AAAI-27)**<br />
-  （已接收，接收率 = 13.2%，CCF A类，人工智能顶会）{% include publication-feature.html id="ml_symmetry_defect" lang="zh" %}
+  （已接收，接收率 = 13.2%，CCF A类，人工智能顶会）<br />
+  [[arXiv:2612.06810]](https://arxiv.org/abs/2612.06810). <a href="{{ '/publications/2612.06810v1.pdf' | relative_url }}" class="btn btn--small" target="_blank" rel="noopener">PDF (extended)</a> <a href="https://github.com/KangqiaoLiu/aaai27-sgd-symmetry-defect" class="btn btn--small" target="_blank" rel="noopener">code</a>{% include publication-feature.html id="ml_symmetry_defect" lang="zh" %}
 2. <span class="entry-year">2026</span> Jie Gu and **Kangqiao Liu**<br />
   *Finite-Frequency Fluctuation-Response Bounds for Open Quantum Systems*<br />
   [Quantum Science and Technology **11**, 045098 (2026)](https://iopscience.iop.org/article/10.1088/2058-9565/aeaf7f) (2026.10.27)<br />

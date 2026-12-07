@@ -15,7 +15,7 @@ The symbol \* represents the equal contribution.
 ## **Selected machine learning work**
 My machine-learning work follows a connected line on the stochastic dynamics of SGD: from finite-learning-rate fluctuations, minibatch noise, and escape from local minima to finite-step symmetry breaking, multi-time response, and feedback control.
 
-1. <span class="entry-year">2027</span> **Kangqiao Liu** *The One-Step Symmetry Defect of Stochastic Gradient Descent: Where Noise-Only Diffusion Misleads*&nbsp;**AAAI-27 (accepted)**.
+1. <span class="entry-year">2027</span> **Kangqiao Liu** *The One-Step Symmetry Defect of Stochastic Gradient Descent: Where Noise-Only Diffusion Misleads*&nbsp;**AAAI-27 (accepted)**. [[paper]](https://arxiv.org/abs/2612.06810)
 2. Takashi Mori, Liu Ziyin, **Kangqiao Liu**, and Masahito Ueda *Power-law escape rate of SGD*&nbsp;**ICML 2022 Spotlight**. [[paper]](https://proceedings.mlr.press/v162/mori22a.html)
 3. Liu Ziyin\*, **Kangqiao Liu**\*, Takashi Mori, and Masahito Ueda *Strength of Minibatch Noise in SGD*&nbsp;**ICLR 2022 Spotlight**. [[paper]](https://openreview.net/forum?id=uorVGbWV5sw)
 4. **Kangqiao Liu**\*, Liu Ziyin\*, and Masahito Ueda *Noise and Fluctuation of Finite Learning Rate Stochastic Gradient Descent*&nbsp;**ICML 2021**. [[paper]](http://proceedings.mlr.press/v139/liu21ad.html)
@@ -35,7 +35,8 @@ My machine-learning work follows a connected line on the stochastic dynamics of 
 1. <span id="aaai-27-sgd" class="entry-year">2027</span> **Kangqiao Liu**<br />
   *The One-Step Symmetry Defect of Stochastic Gradient Descent: Where Noise-Only Diffusion Misleads*<br />
   To be presented at **The 41st Annual AAAI Conference on Artificial Intelligence (AAAI-27)**<br />
-  (Accepted; acceptance rate = 13.2%){% include publication-feature.html id="ml_symmetry_defect" lang="en" %}
+  (Accepted; acceptance rate = 13.2%)<br />
+  [[arXiv:2612.06810]](https://arxiv.org/abs/2612.06810). <a href="{{ '/publications/2612.06810v1.pdf' | relative_url }}" class="btn btn--small" target="_blank" rel="noopener">PDF (extended)</a> <a href="https://github.com/KangqiaoLiu/aaai27-sgd-symmetry-defect" class="btn btn--small" target="_blank" rel="noopener">code</a>{% include publication-feature.html id="ml_symmetry_defect" lang="en" %}
 2. <span class="entry-year">2026</span> Jie Gu and **Kangqiao Liu**<br />
   *Finite-Frequency Fluctuation-Response Bounds for Open Quantum Systems*<br />
   [Quantum Science and Technology **11**, 045098 (2026)](https://iopscience.iop.org/article/10.1088/2058-9565/aeaf7f) (2026.10.27)<br />
