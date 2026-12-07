@@ -12,8 +12,8 @@ redirect_from:
 You can also find my articles on my [Google Scholar](https://scholar.google.com/citations?user=utIJkHcAAAAJ&hl=en) profile.<br />
 The symbol \* represents the equal contribution.
 
-## **Selected machine learning work**
-My machine-learning work follows a connected line on the stochastic dynamics of SGD: from finite-learning-rate fluctuations, minibatch noise, and escape from local minima to finite-step symmetry breaking, multi-time response, and feedback control.
+## **Selected AI research**
+My AI research builds on a connected line of work on the stochastic dynamics of SGD: from finite-learning-rate fluctuations, minibatch noise, and escape from local minima to finite-step symmetry breaking, multi-time response, and feedback control.
 
 1. <span class="entry-year">2027</span> **Kangqiao Liu** *The One-Step Symmetry Defect of Stochastic Gradient Descent: Where Noise-Only Diffusion Misleads*&nbsp;**AAAI-27 (accepted)**. [[paper]](https://arxiv.org/abs/2612.06810)
 2. Takashi Mori, Liu Ziyin, **Kangqiao Liu**, and Masahito Ueda *Power-law escape rate of SGD*&nbsp;**ICML 2022 Spotlight**. [[paper]](https://proceedings.mlr.press/v162/mori22a.html)

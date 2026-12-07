@@ -9,7 +9,7 @@ redirect_from:
  
 {% include base_path %}
 
-# **Learning, Stochastic Dynamics, and Theoretical Physics**
+# **Artificial Intelligence, Stochastic Dynamics, and Theoretical Physics**
 
 My research is organized around a recurring question: how do complex systems move, fluctuate, learn, and respond? I have worked on stochastic optimization, nonequilibrium physics, quantum information, and gravitational dynamics. Across these areas, I tend to look for a compact dynamical description that exposes the mechanism rather than only the final observable.
 

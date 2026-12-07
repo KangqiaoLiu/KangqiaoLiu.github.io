@@ -1,5 +1,5 @@
 ml_symmetry_defect:
-  tags: ["ml"]
+  tags: ["ai"]
   image: "/assets/images/publications/ml-symmetry-defect.png"
   pdf: "/publications/2612.06810v1.pdf"
   alt_en: "Fashion-MNIST: cumulative symmetry drift, prediction residuals, and paired orbit excursions for SGD and feedback controllers"
@@ -131,7 +131,7 @@ quantum_battery:
     超导 NISQ 处理器通过基于测量结果的 Maxwell 妖反馈，把激发定向输运到目标量子比特子系统。实验展示了量子电池的定向充电，并测量了相应的熵与遍历性动力学。
 
 ml_escape:
-  tags: ["ml"]
+  tags: ["ai"]
   image: "/assets/images/publications/ml-escape.jpg"
   pdf: "/publications/mori22a.pdf"
   alt_en: "Power-law stationary distribution and first-passage scaling of SGD"
@@ -142,7 +142,7 @@ ml_escape:
     当 SGD 噪声强度随损失函数变化时，稳态分布呈现重尾幂律，逃离局部极小值的速率也由幂律而非 Arrhenius 指数律控制。理论预测与神经网络数值实验给出了相符的首达时间标度。
 
 ml_minibatch:
-  tags: ["ml"]
+  tags: ["ai"]
   image: "/assets/images/publications/ml-minibatch.jpg"
   pdf: "/publications/4355_strength_of_minibatch_noise_in.pdf"
   alt_en: "Finite-learning-rate minibatch-noise theory versus experiments"
@@ -153,7 +153,7 @@ ml_minibatch:
     本文建立有限学习率下 minibatch 噪声强度与参数涨落的离散时间理论，并给出方差发散阈值。该框架解释了大步长下连续时间近似的失效，并预测批量大小、模型宽度与正则化共同决定的稳定性。
 
 ml_finite_lr:
-  tags: ["ml"]
+  tags: ["ai"]
   image: "/assets/images/publications/ml-finite-lr.jpg"
   pdf: "/publications/liu21ad.pdf"
   alt_en: "Discrete-time and continuous-time predictions for SGD fluctuations"

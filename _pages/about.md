@@ -2,7 +2,7 @@
 layout: default
 permalink: /
 title: "Kangqiao LIU 刘康桥"
-excerpt: "Machine learning, stochastic dynamics, and theoretical physics"
+excerpt: "Artificial intelligence, stochastic dynamics, and theoretical physics"
 author_profile: false
 redirect_from: 
   - /about/
@@ -13,7 +13,7 @@ redirect_from:
   <div class="ai-container">
     <section class="ai-hero" aria-labelledby="ai-home-title">
       <div class="ai-hero__copy ai-reveal">
-        <p class="ai-eyebrow">Machine Learning · Stochastic Dynamics · Theoretical Physics</p>
+        <p class="ai-eyebrow">Artificial Intelligence · Stochastic Dynamics · Theoretical Physics</p>
         <h1 class="ai-hero__title" id="ai-home-title">
           <span>Kangqiao Liu</span>
           <span class="ai-name-cn">刘康桥</span>
@@ -116,7 +116,7 @@ redirect_from:
 
       <div class="ai-work-grid">
         <a class="ai-work-card ai-reveal" href="https://arxiv.org/abs/2612.06810" target="_blank" rel="noopener">
-          <span class="ai-card__index">2027 · MACHINE LEARNING · AAAI-27 (ACCEPTED)</span>
+          <span class="ai-card__index">2027 · ARTIFICIAL INTELLIGENCE · AAAI-27 (ACCEPTED)</span>
           <span class="ai-card__title">The One-Step Symmetry Defect of Stochastic Gradient Descent: Where Noise-Only Diffusion Misleads</span>
           <span class="ai-card__arrow" aria-hidden="true">↗</span>
         </a>
@@ -128,7 +128,7 @@ redirect_from:
         </a>
 
         <a class="ai-work-card ai-reveal" href="http://proceedings.mlr.press/v139/liu21ad.html" target="_blank" rel="noopener">
-          <span class="ai-card__index">2021 · MACHINE LEARNING</span>
+          <span class="ai-card__index">2021 · ARTIFICIAL INTELLIGENCE</span>
           <span class="ai-card__title">Noise and Fluctuation of Finite Learning Rate Stochastic Gradient Descent</span>
           <span class="ai-card__arrow" aria-hidden="true">↗</span>
         </a>

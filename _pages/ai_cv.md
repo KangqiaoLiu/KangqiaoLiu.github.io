@@ -8,7 +8,7 @@ author_profile: true
 {% include base_path %}
 
 **Kangqiao Liu**  
-*Machine Learning Researcher & Theoretical Physicist*
+*AI Researcher & Theoretical Physicist*
 
 [kqliu@xhu.edu.cn](mailto:kqliu@xhu.edu.cn) · [GitHub](https://github.com/KangqiaoLiu) · [Google Scholar](https://scholar.google.com/citations?user=utIJkHcAAAAJ&hl=en) · [Full academic CV]({{ '/cv/' | relative_url }}) · [Download PDF]({{ '/files/Kangqiao_Liu_AI_Research_CV.pdf' | relative_url }})
 
@@ -22,7 +22,7 @@ I study stochastic learning dynamics and theoretical models of complex systems. 
 - **Reasoning and scientific AI:** dynamics of search and reasoning, verifiable scientific agents, research-grade evaluation environments.
 - **Theoretical modeling:** stochastic processes, nonequilibrium response, information-theoretic bounds, quantum and complex dynamics.
 
-## Selected machine learning research
+## Selected AI research
 
 **The One-Step Symmetry Defect of Stochastic Gradient Descent: Where Noise-Only Diffusion Misleads** · **AAAI-27 (accepted)**  
 **Kangqiao Liu** (sole author)  
@@ -54,7 +54,7 @@ Derived the stationary distribution around local minima and identified power-law
 ## Experience
 
 **2023–present — Lecturer of Physics**, School of Science, Xihua University, Chengdu, China  
-Independent research in nonequilibrium physics, quantum information, stochastic dynamics, and machine learning.
+Independent research in artificial intelligence, stochastic dynamics, nonequilibrium physics, and quantum information.
 
 **2020–2023 — Ph.D. in Physics**, The University of Tokyo, Japan  
 Advisor: Prof. Masahito Ueda. Thesis: *Theoretical Study on Information Engines for Quantum Transport*.
@@ -100,7 +100,7 @@ Developed a graduate-level course with nine chapters of English lecture notes an
 
 - **Programming / research computing:** Python, PyTorch, NumPy/SciPy, Jupyter, Git, Linux, reproducible numerical workflows.
 - **Research methods:** stochastic-process modeling, optimization theory, analytical derivations, numerical experiments, benchmarking and evaluation design.
-- **Scientific communication:** LaTeX, reproducible research packages, technical writing and peer review across machine learning and physics.
+- **Scientific communication:** LaTeX, reproducible research packages, technical writing and peer review across AI and physics.
 
 ## Academic service
 

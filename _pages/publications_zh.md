@@ -12,8 +12,8 @@ redirect_from:
 [[Google Scholar]](https://scholar.google.com/citations?user=utIJkHcAAAAJ&hl=en)
 [[Research Gate]](https://www.researchgate.net/profile/Kangqiao-Liu)
 
-## **机器学习代表作**
-我的机器学习工作主要围绕 SGD 的随机动力学展开：从有限学习率涨落、小批量噪声和局部极小值附近的逃逸动力学，到有限步长更新中的对称性破缺、多时刻响应与反馈控制。
+## **人工智能代表作**
+我的人工智能研究以 SGD 的随机动力学为基础：从有限学习率涨落、小批量噪声和局部极小值附近的逃逸动力学，到有限步长更新中的对称性破缺、多时刻响应与反馈控制。
 
 1. <span class="entry-year">2027</span> **Kangqiao Liu** *The One-Step Symmetry Defect of Stochastic Gradient Descent: Where Noise-Only Diffusion Misleads*&nbsp;**AAAI-27 (已接收)**。[[论文]](https://arxiv.org/abs/2612.06810)
 2. Takashi Mori, Liu Ziyin, **Kangqiao Liu**, and Masahito Ueda *Power-law escape rate of SGD*&nbsp;**ICML 2022 Spotlight**。[[论文]](https://proceedings.mlr.press/v162/mori22a.html)
