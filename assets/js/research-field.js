@@ -366,17 +366,22 @@
   }
 
   function buildMarkers() {
-    var themes = archive.querySelectorAll(":scope > ul > li");
+    var modes = {
+      "artificial-intelligence": "learning",
+      "statistical-physics": "thermo",
+      "quantum-physics": "quantum",
+      "gravitation": "gravity"
+    };
     markers = [];
-    if (themes[0]) {
-      var statisticalItems = themes[0].querySelectorAll(":scope > ul > li");
-      statisticalItems.forEach(function (item, index) {
-        markers.push({ element: item, mode: index >= 1 && index <= 3 ? "learning" : "thermo" });
+    archive.querySelectorAll(":scope > ul > li").forEach(function (theme) {
+      var heading = theme.querySelector(":scope > strong[id], :scope > p > strong[id]");
+      if (!heading || !modes[heading.id]) return;
+      var items = theme.querySelectorAll(":scope > ul > li");
+      if (items.length) items.forEach(function (item) {
+        markers.push({ element: item, mode: modes[heading.id] });
       });
-      if (!statisticalItems.length) markers.push({ element: themes[0], mode: "thermo" });
-    }
-    if (themes[1]) markers.push({ element: themes[1], mode: "quantum" });
-    if (themes[2]) markers.push({ element: themes[2], mode: "gravity" });
+      else markers.push({ element: theme, mode: modes[heading.id] });
+    });
   }
 
   function updateModeFromScroll() {

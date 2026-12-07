@@ -7,7 +7,7 @@ layout: default
 
 {% if page.url contains '/research' %}
   {% assign subpage_label = "Research landscape" %}
-  {% assign subpage_description = "Questions, methods, and results across nonequilibrium, quantum, gravitational, and learning systems." %}
+  {% assign subpage_description = "" %}
 {% elsif page.url contains '/projects' %}
   {% assign subpage_label = "Open projects" %}
   {% assign subpage_description = "Open-source tools, software, and research-derived projects for rigorous scientific and practical work." %}
@@ -28,7 +28,7 @@ layout: default
 {% if page.url contains '_zh' %}
   {% if page.url contains '/research' %}
     {% assign subpage_label = "研究版图" %}
-    {% assign subpage_description = "非平衡、量子、引力与学习系统中的问题、方法和结果。" %}
+    {% assign subpage_description = "" %}
   {% elsif page.url contains '/projects' %}
     {% assign subpage_label = "开放项目" %}
     {% assign subpage_description = "服务于严谨科研与实际应用的开源工具、软件和研究衍生项目。" %}
@@ -62,7 +62,7 @@ layout: default
     <div>
       <p class="subpage-hero__eyebrow">{{ subpage_label }}</p>
       <h1 class="subpage-hero__title" id="subpage-title">{{ page.title }}</h1>
-      <p class="subpage-hero__description">{{ subpage_description }}</p>
+      {% if subpage_description != "" %}<p class="subpage-hero__description">{{ subpage_description }}</p>{% endif %}
       <div class="subpage-metrics" id="subpage-metrics" aria-label="Page summary"></div>
     </div>
   </div>

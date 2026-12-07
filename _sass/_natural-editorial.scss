@@ -590,3 +590,17 @@ body a:focus-visible, body button:focus-visible { outline: 2px solid var(--ai-ac
   .is-publications .pub-filter-controls { flex: 1 0 100%; }
   .is-publications .pub-filter-status { margin-left: 0; }
 }
+
+/* Four research areas: compact, equal-width navigation cards and deep links. */
+.ai-home .ai-research-head { display: block; margin-bottom: .75rem; }
+.ai-home .ai-research-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.ai-home .ai-research-grid .ai-research-card { min-width: 0; }
+.ai-home .ai-research-grid .ai-card__title { font-size: clamp(1rem, 1.3vw, 1.18rem); }
+.is-research .archive > ul > li > strong[id] { scroll-margin-top: 100px; }
+.is-research .archive > ul > li > strong[id]:target { color: var(--ai-accent); }
+@media (max-width: 1050px) {
+  .ai-home .ai-research-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 640px) {
+  .ai-home .ai-research-grid { grid-template-columns: 1fr; }
+}

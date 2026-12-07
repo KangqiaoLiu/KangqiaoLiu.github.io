@@ -19,9 +19,8 @@ redirect_from:
           <span class="ai-name-cn">刘康桥</span>
         </h1>
         <p class="ai-hero__lede">
-          I study how learning and physical systems move through noisy, high-dimensional landscapes.
-          My work spans stochastic optimization, nonequilibrium physics, quantum information, and
-          complex dynamics, with current interests in reasoning and AI-assisted scientific discovery.
+          I study how fluctuations, information, and interactions shape learning and physical systems.
+          My current interests center on learning dynamics, reasoning, and AI-assisted scientific discovery.
         </p>
 
         <div class="ai-hero__actions" aria-label="Primary links">
@@ -72,36 +71,36 @@ redirect_from:
 
   <section class="ai-section">
     <div class="ai-container">
-      <div class="ai-section__head ai-reveal">
-        <div>
-          <p class="ai-section__kicker">Research landscape</p>
-          <h2 class="ai-section__title">Dynamics across learning and physical systems.</h2>
-        </div>
-        <p class="ai-section__summary">
-          The subjects have changed over time, but the questions have stayed surprisingly similar:
-          what sets fluctuations, response, escape, transport, and instability?
-        </p>
+      <div class="ai-section__head ai-research-head ai-reveal">
+        <h2 class="ai-section__title">Research interests</h2>
       </div>
 
       <div class="ai-research-grid">
-        <a class="ai-research-card ai-reveal" href="{{ '/research/' | relative_url }}">
-          <span class="ai-card__index">01 / LEARNING</span>
-          <span class="ai-card__title">Stochastic learning and optimization</span>
-          <span class="ai-card__text">Finite-learning-rate SGD, minibatch noise, escape dynamics, symmetry breaking, and the stochastic structure of learning.</span>
+        <a class="ai-research-card ai-reveal" href="{{ '/research/' | relative_url }}#artificial-intelligence">
+          <span class="ai-card__index">01</span>
+          <span class="ai-card__title">Artificial Intelligence</span>
+          <span class="ai-card__text">Stochastic optimization, training dynamics, reasoning, and scientific AI.</span>
           <span class="ai-card__arrow" aria-hidden="true">→</span>
         </a>
 
-        <a class="ai-research-card ai-reveal" href="{{ '/research/' | relative_url }}">
-          <span class="ai-card__index">02 / NONEQUILIBRIUM &amp; QUANTUM</span>
-          <span class="ai-card__title">Information, response, and transport</span>
-          <span class="ai-card__text">Kinetic uncertainty relations, quantum response bounds, information engines, random access codes, and constrained transport.</span>
+        <a class="ai-research-card ai-reveal" href="{{ '/research/' | relative_url }}#statistical-physics">
+          <span class="ai-card__index">02</span>
+          <span class="ai-card__title">Statistical Physics and Thermodynamics</span>
+          <span class="ai-card__text">Nonequilibrium fluctuations, stochastic thermodynamics, and response theory.</span>
           <span class="ai-card__arrow" aria-hidden="true">→</span>
         </a>
 
-        <a class="ai-research-card ai-reveal" href="{{ '/research/' | relative_url }}">
-          <span class="ai-card__index">03 / COMPLEX DYNAMICS</span>
-          <span class="ai-card__title">Instability and chaos</span>
-          <span class="ai-card__text">Lyapunov bounds, competing dynamical scales, and instability in gravitating systems.</span>
+        <a class="ai-research-card ai-reveal" href="{{ '/research/' | relative_url }}#quantum-physics">
+          <span class="ai-card__index">03</span>
+          <span class="ai-card__title">Quantum Physics and Information</span>
+          <span class="ai-card__text">Quantum dynamics, information, thermodynamics, and transport.</span>
+          <span class="ai-card__arrow" aria-hidden="true">→</span>
+        </a>
+
+        <a class="ai-research-card ai-reveal" href="{{ '/research/' | relative_url }}#gravitation">
+          <span class="ai-card__index">04</span>
+          <span class="ai-card__title">Gravitation and Chaos</span>
+          <span class="ai-card__text">Black-hole spacetimes, orbital instability, and chaos bounds.</span>
           <span class="ai-card__arrow" aria-hidden="true">→</span>
         </a>
       </div>
