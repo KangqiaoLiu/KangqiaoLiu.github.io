@@ -9,7 +9,7 @@ redirect_from:
 
 {% include base_path %}
 
-For AI research roles, see the [AI Research CV]({{ '/ai-cv/' | relative_url }}). The page below remains my full academic CV.
+<a class="ai-button" href="{{ '/ai-cv/' | relative_url }}">AI Research CV <span aria-hidden="true">→</span></a>
 
 ## **Employment**
 * 2023.12.01 - Now 

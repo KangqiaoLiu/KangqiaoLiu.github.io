@@ -5,8 +5,6 @@ permalink: /projects_zh/
 author_profile: true
 ---
 
-这里收录我开发或参与的公开科研项目、科学工作流与交互式资源，注重明确的研究假设、可复现的检验和科学判断。
-
 <ol class="project-list" aria-label="开放项目">
   <li class="project-card" id="openphysics-bench">
     <div class="project-card__header">
@@ -14,17 +12,10 @@ author_profile: true
         <span class="project-card__category">科学智能 · 基准评测 · 审核专家 · 2026.12</span>
       </div>
       <h2 class="project-card__title">OpenPhysics-Bench</h2>
-      <p class="project-card__lede">
-        OpenRSI Foundation 发起的物理科研能力评测项目，通过可复现的计算检验和机器验证的形式化证明，
-        评估 AI 智能体解决研究级物理问题的能力。
-      </p>
+      <p class="project-card__lede">OpenRSI Foundation 的研究级物理 AI 评测基准，使用可执行验证程序、已发表结果和机器验证证明评估智能体的科学推理能力。</p>
     </div>
 
     <div class="project-card__content">
-      <p>
-        项目从物理学文献中选取研究问题，以已发表的最佳结果为参照，使用可执行的验证程序评估 AI 提交的解答。
-        评测涵盖科学推理、数值计算与形式化证明，并由领域专家审核问题设定及相关结果。
-      </p>
       <p class="project-card__scope">
         <strong>我的贡献（审核专家）：</strong> 我负责审核
         <a href="https://openrsi.foundation/openrsi-physics/#task-lean-adiabatic-theorem" target="_blank" rel="noopener">定量量子绝热定理（第 47 题）</a>及
@@ -55,23 +46,11 @@ author_profile: true
         <span class="project-card__category">开放课程资源 · 交互式物理学习 · 2026.10</span>
       </div>
       <h2 class="project-card__title">Advanced Quantum Mechanics · 高等量子力学</h2>
-      <p class="project-card__lede">
-        面向研究生的全英文讲义，以及支持课后自主探索的浏览器交互材料。
-      </p>
+      <p class="project-card__lede">九章全英文研究生讲义及 35 个交互实验，涵盖能谱、动力学、量子测量、散射、拓扑和量子学习，配套完整推导、独立数值检验和探索性问题。</p>
     </div>
 
     <div class="project-card__content">
-      <p>
-        课程涵盖九章高等量子力学内容，强调完整的数学推导和具体物理模型。
-        配套的35个交互实验将抽象公式与能谱、动力学、量子测量、散射、拓扑和量子学习中的定量结果联系起来。
-        每个实验提供明确的模型假设、独立数值检验和探索性问题，
-        便于学生结合计算工具与 AI 辅助学习进行推导复核和自主研究。
-        讲义在对应推导处提供各实验的直接入口与学习提示，便于边学习、边计算、边验证。
-      </p>
-      <p class="project-card__scope">
-        英文讲义与交互材料可直接在线使用。公开仓库保留相应的物理模型与课程材料，
-        便于有兴趣的读者检查计算过程并进一步探索。 使用与改编范围见<a href="https://github.com/KangqiaoLiu/advanced-quantum-mechanics-lecture-note/blob/main/COPYRIGHT.md" target="_blank" rel="noopener">版权与许可说明</a>。
-      </p>
+      <p class="project-card__scope"><a href="https://github.com/KangqiaoLiu/advanced-quantum-mechanics-lecture-note/blob/main/COPYRIGHT.md" target="_blank" rel="noopener">版权与许可说明</a></p>
     </div>
 
     <div class="project-card__actions">
@@ -93,9 +72,7 @@ author_profile: true
         <span class="project-card__category">开放数据集 · 脑机接口 · 共同作者 · 2026.08.07</span>
       </div>
       <h2 class="project-card__title">NeuralEcho MACS high-density communication-related EEG dataset</h2>
-      <p class="project-card__lede">
-        面向神经通信与脑机接口研究的高密度脑电（EEG）开放数据集，涵盖发声与书写的想象和执行任务。
-      </p>
+      <p class="project-card__lede">面向神经通信与脑机接口研究的开放数据集，涵盖发声与书写的想象和执行任务。</p>
     </div>
 
     <div class="project-card__content">
@@ -129,16 +106,10 @@ author_profile: true
         <span class="project-card__category">科研工具 · 科学工作流 · 2026.07</span>
       </div>
       <h2 class="project-card__title">Scientific Manuscript Audit</h2>
-      <p class="project-card__lede">
-        一个用于 Codex 与 Claude Code 的稿件审查工作流。我主要用它在投稿前或修订时反复检查论文的主张、证据和真正影响决策的问题。
-      </p>
+      <p class="project-card__lede">面向 Codex 与 Claude Code 的稿件审查工作流，追踪论文主张所需证据，分别评估技术正确性、创新性和科学意义。</p>
     </div>
 
     <div class="project-card__content">
-      <p>
-        这个工作流从论文最核心的主张出发，反向检查每项主张实际需要哪些证据。技术正确性、创新性和科学意义分别处理，
-        最后的判断只落在那些真正会改变投稿或修订决定的问题上。
-      </p>
 
       <div class="project-card__workflow" aria-label="审查结构">
         <span>审查结构</span>
@@ -152,9 +123,7 @@ author_profile: true
         <li>明确的保密性与负责任使用保护</li>
       </ul>
 
-      <p class="project-card__scope">
-        本项目用于作者自有、已经公开或已明确授权处理的材料，目标是辅助科研判断，而不是代替同行评审或编辑决定。
-      </p>
+      <p class="project-card__scope">适用材料：作者自有、公开或明确授权的稿件。</p>
     </div>
 
     <div class="project-card__actions">

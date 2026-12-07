@@ -109,15 +109,9 @@ redirect_from:
 
   <section class="ai-section">
     <div class="ai-container">
-      <div class="ai-section__head ai-reveal">
-        <div>
-          <p class="ai-section__kicker">Selected work</p>
-          <h2 class="ai-section__title">A few points along the research trajectory.</h2>
-        </div>
-        <p class="ai-section__summary">
-          These papers connect finite-learning-rate SGD, nonequilibrium response, and symmetry breaking in learning.
-          The publications page contains the complete record.
-        </p>
+      <div class="ai-section__head ai-section__head--simple ai-reveal">
+        <h2 class="ai-section__title">Selected work</h2>
+        <a class="ai-section__more" href="{{ '/publications/' | relative_url }}">All publications <span aria-hidden="true">→</span></a>
       </div>
 
       <div class="ai-work-grid">
@@ -128,7 +122,7 @@ redirect_from:
         </a>
 
         <a class="ai-work-card ai-reveal" href="https://www.nature.com/articles/s42005-025-01982-w" target="_blank" rel="noopener">
-          <span class="ai-card__index">2025 · NONEQUILIBRIUM DYNAMICS</span>
+          <span class="ai-card__index">2025 · STATISTICAL PHYSICS</span>
           <span class="ai-card__title">Dynamical activity universally bounds precision of response in Markovian nonequilibrium systems</span>
           <span class="ai-card__arrow" aria-hidden="true">↗</span>
         </a>
@@ -144,14 +138,9 @@ redirect_from:
 
   <section class="ai-section ai-projects-section">
     <div class="ai-container">
-      <div class="ai-section__head ai-reveal">
-        <div>
-          <p class="ai-section__kicker">Research projects</p>
-          <h2 class="ai-section__title">Research beyond publications.</h2>
-        </div>
-        <p class="ai-section__summary">
-          Open scientific benchmarks, research datasets, and interactive learning resources that I develop or contribute to.
-        </p>
+      <div class="ai-section__head ai-section__head--simple ai-reveal">
+        <h2 class="ai-section__title">Projects</h2>
+        <a class="ai-section__more" href="{{ '/projects/' | relative_url }}">All projects <span aria-hidden="true">→</span></a>
       </div>
 
       <div class="ai-projects-grid">
@@ -200,9 +189,6 @@ redirect_from:
         </article>
       </div>
 
-      <p class="ai-projects-more">
-        <a href="{{ '/projects/' | relative_url }}">More projects and resources <span aria-hidden="true">→</span></a>
-      </p>
     </div>
   </section>
 

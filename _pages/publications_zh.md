@@ -9,8 +9,7 @@ redirect_from:
   
 {% include base_path %}
 
-[[Google Scholar]](https://scholar.google.com/citations?user=utIJkHcAAAAJ&hl=en)
-[[Research Gate]](https://www.researchgate.net/profile/Kangqiao-Liu)
+[Google Scholar](https://scholar.google.com/citations?user=utIJkHcAAAAJ&hl=en) · [ResearchGate](https://www.researchgate.net/profile/Kangqiao-Liu) · \* 共同贡献
 
 ## **未经同行评审**
 1. {% include publication-tags.html id="collective_engine" lang="zh" %} **Kangqiao Liu**, Jie Gu, and Deyou Chen<br />

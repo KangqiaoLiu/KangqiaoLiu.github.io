@@ -5,8 +5,6 @@ permalink: /projects/
 author_profile: true
 ---
 
-This page brings together public research projects, scientific workflows, and interactive resources that I develop or contribute to. They share an emphasis on clear assumptions, reproducible tests, and scientific judgment.
-
 <ol class="project-list" aria-label="Open projects">
   <li class="project-card" id="openphysics-bench">
     <div class="project-card__header">
@@ -14,19 +12,10 @@ This page brings together public research projects, scientific workflows, and in
         <span class="project-card__category">Scientific AI · Benchmark · Reviewing expert · 2026.12</span>
       </div>
       <h2 class="project-card__title">OpenPhysics-Bench</h2>
-      <p class="project-card__lede">
-        An OpenRSI Foundation benchmark for evaluating AI agents on research-level physics problems
-        through reproducible computational checks and machine-checked proofs.
-      </p>
+      <p class="project-card__lede">An OpenRSI Foundation benchmark for research-level physics AI, using published results, executable checkers, and machine-checked proofs to evaluate scientific reasoning.</p>
     </div>
 
     <div class="project-card__content">
-      <p>
-        The benchmark compares AI agents across problems drawn from the physics literature,
-        using the best published results as reference points and executable checkers to assess
-        the submitted solutions. It combines scientific reasoning, numerical computation, and
-        formal verification with expert review of problem formulations and results.
-      </p>
       <p class="project-card__scope">
         <strong>My contribution (reviewing expert):</strong> I reviewed the Lean 4 task formulations for
         the <a href="https://openrsi.foundation/openrsi-physics/#task-lean-adiabatic-theorem" target="_blank" rel="noopener">quantitative quantum adiabatic theorem (Problem 47)</a>
@@ -57,27 +46,11 @@ This page brings together public research projects, scientific workflows, and in
         <span class="project-card__category">Open course materials · Interactive physics · 2026.10</span>
       </div>
       <h2 class="project-card__title">Advanced Quantum Mechanics</h2>
-      <p class="project-card__lede">
-        English graduate lecture notes paired with a browser-based companion for independent,
-        quantitative exploration of quantum physics.
-      </p>
+      <p class="project-card__lede">Nine chapters of English graduate lecture notes and 35 interactive investigations covering spectra, dynamics, measurement, scattering, topology, and quantum learning, with worked derivations, independent numerical checks, and exploratory questions.</p>
     </div>
 
     <div class="project-card__content">
-      <p>
-        The nine-chapter course develops its mathematical foundations through fully worked
-        derivations and concrete physical examples. A complementary collection of 35
-        interactive investigations connects equations to spectra, dynamics, measurement
-        probabilities, scattering, topology, and quantum learning. Each activity offers
-        explicit model assumptions, independent numerical checks, and questions that
-        students can examine further with computational tools or AI-assisted study.
-        The lecture PDF also links each experiment at the relevant derivation, with a focused task for independent verification.
-      </p>
-      <p class="project-card__scope">
-        The lecture notes and interactive materials are freely accessible in a browser.
-        The public repository provides the underlying models and course materials for
-        readers interested in inspecting the calculations or extending the exercises. See <a href="https://github.com/KangqiaoLiu/advanced-quantum-mechanics-lecture-note/blob/main/COPYRIGHT.md" target="_blank" rel="noopener">licenses and attribution</a>.
-      </p>
+      <p class="project-card__scope"><a href="https://github.com/KangqiaoLiu/advanced-quantum-mechanics-lecture-note/blob/main/COPYRIGHT.md" target="_blank" rel="noopener">licenses and attribution</a></p>
     </div>
 
     <div class="project-card__actions">
@@ -99,9 +72,7 @@ This page brings together public research projects, scientific workflows, and in
         <span class="project-card__category">Open dataset · Brain-computer interfaces · Co-author · 2026.08.07</span>
       </div>
       <h2 class="project-card__title">NeuralEcho MACS high-density communication-related EEG dataset</h2>
-      <p class="project-card__lede">
-        An open high-density EEG dataset for neural communication and brain-computer interface research, covering imagined and executed vocalization and writing tasks.
-      </p>
+      <p class="project-card__lede">An open EEG dataset for neural communication and brain-computer interface research, covering imagined and executed vocalization and writing.</p>
     </div>
 
     <div class="project-card__content">
@@ -135,19 +106,10 @@ This page brings together public research projects, scientific workflows, and in
         <span class="project-card__category">Research tool · Scientific workflow · 2026.07</span>
       </div>
       <h2 class="project-card__title">Scientific Manuscript Audit</h2>
-      <p class="project-card__lede">
-        A manuscript-audit workflow for Codex and Claude Code that I use to stress-test
-        claims, evidence, and revision decisions before submission.
-      </p>
+      <p class="project-card__lede">A manuscript-audit workflow for Codex and Claude Code that traces claims to evidence and evaluates technical correctness, novelty, and significance.</p>
     </div>
 
     <div class="project-card__content">
-      <p>
-        The workflow starts from a paper's main claims and works backward to the evidence each
-        claim actually needs. It checks technical correctness separately from novelty and
-        significance, and keeps the final recommendation tied to the issues that would genuinely
-        change a submission or revision decision.
-      </p>
 
       <div class="project-card__workflow" aria-label="Review architecture">
         <span>Review architecture</span>
@@ -161,10 +123,7 @@ This page brings together public research projects, scientific workflows, and in
         <li>Explicit confidentiality and responsible-use safeguards</li>
       </ul>
 
-      <p class="project-card__scope">
-        It is designed for author-owned, public, or explicitly authorized materials and is meant
-        to support, rather than stand in for, scientific judgment.
-      </p>
+      <p class="project-card__scope">Materials: author-owned, public, or explicitly authorized manuscripts.</p>
     </div>
 
     <div class="project-card__actions">

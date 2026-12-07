@@ -9,8 +9,7 @@ redirect_from:
 
 {% include base_path %}
 
-You can also find my articles on my [Google Scholar](https://scholar.google.com/citations?user=utIJkHcAAAAJ&hl=en) profile.<br />
-The symbol \* represents the equal contribution.
+[Google Scholar](https://scholar.google.com/citations?user=utIJkHcAAAAJ&hl=en) · \* Equal contribution
 
 ## **Preprints**
 1. {% include publication-tags.html id="collective_engine" lang="en" %} **Kangqiao Liu**, Jie Gu, and Deyou Chen<br />
