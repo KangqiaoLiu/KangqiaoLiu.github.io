@@ -534,3 +534,32 @@ body a:focus-visible, body button:focus-visible { outline: 2px solid var(--ai-ac
   .ai-home .ai-research-card, .ai-home .ai-work-card { padding: .8rem .85rem 1.85rem; }
   .subpage-hero__inner { padding: 1.05rem 0 .85rem; }
 }
+
+/* Research fields share the author row rather than occupying a separate line.
+   Float leaves the full width available to the title and wraps long author lists
+   naturally without absolute positioning or overlap. */
+.is-publications .archive > ol > li .pub-tags {
+  float: right;
+  display: inline-flex;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+  gap: .28rem;
+  margin: .05rem 0 .2rem .75rem;
+  max-width: 43%;
+  vertical-align: middle;
+}
+.is-publications .archive > ol > li .pub-tag {
+  min-height: 20px;
+  padding: .19rem .4rem;
+  font-size: .59rem;
+  font-weight: 680;
+  letter-spacing: .035em;
+}
+@media (max-width: 600px) {
+  .is-publications .archive > ol > li .pub-tags {
+    float: none;
+    justify-content: flex-start;
+    max-width: 100%;
+    margin: 0 .35rem .2rem 0;
+  }
+}

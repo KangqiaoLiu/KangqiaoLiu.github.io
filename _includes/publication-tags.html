@@ -1,0 +1,1 @@
+{%- assign pub = site.data.publication_features[include.id] -%}<span class="pub-tags" aria-label="{% if include.lang == 'zh' %}研究领域{% else %}Research fields{% endif %}">{%- for tag in pub.tags -%}{%- assign tag_class = tag | replace: '.', '-' -%}<span class="pub-tag pub-tag--{{ tag_class }}">{{ tag }}</span>{%- endfor -%}</span>
