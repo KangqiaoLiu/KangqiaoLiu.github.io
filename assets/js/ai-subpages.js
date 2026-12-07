@@ -104,9 +104,9 @@
     var publicationItems = archive.querySelectorAll(":scope > ol > li");
     publicationItems.forEach(addYearBadge);
 
-    // The first list is a selection of works already present in the full bibliography.
-    var preprints = publicationLists.length > 1 ? publicationLists[1].children.length : 0;
-    var peerReviewed = publicationLists.length > 2 ? publicationLists[2].children.length : 0;
+    // The bibliography contains preprints followed by peer-reviewed works.
+    var preprints = publicationLists.length > 0 ? publicationLists[0].children.length : 0;
+    var peerReviewed = publicationLists.length > 1 ? publicationLists[1].children.length : 0;
     var files = Array.prototype.filter.call(archive.querySelectorAll("a.btn"), function (link) {
       return /\.pdf(?:[?#]|$)/i.test(link.getAttribute("href") || "");
     }).length;
@@ -116,6 +116,88 @@
     addMetric(preprints, label("preprints", "预印本"));
     addMetric(files, label("PDF links", "PDF 链接"));
     reveal(archive.querySelectorAll(":scope > h2, :scope > ol > li"));
+
+    // Discover categories and counts directly from the actual bibliography.
+    var fieldCounts = new Map();
+    var entryFields = new Map();
+    var cardButtons = Array.from(archive.querySelectorAll(".pub-tag[data-pub-field]"));
+    publicationItems.forEach(function (item) {
+      var fields = new Set(Array.from(item.querySelectorAll(".pub-tag[data-pub-field]"), function (tag) { return tag.dataset.pubField; }));
+      entryFields.set(item, fields);
+      fields.forEach(function (field) { fieldCounts.set(field, (fieldCounts.get(field) || 0) + 1); });
+    });
+    if (fieldCounts.size && publicationLists.length) {
+      var activeField = "";
+      var toolbar = document.createElement("div");
+      toolbar.className = "pub-filter";
+      toolbar.setAttribute("role", "group");
+      toolbar.setAttribute("aria-label", label("Filter by research field", "按研究领域筛选"));
+      var heading = document.createElement("span");
+      heading.className = "pub-filter-label";
+      heading.textContent = label("Research fields", "研究领域");
+      toolbar.appendChild(heading);
+      var controls = document.createElement("div");
+      controls.className = "pub-filter-controls";
+      toolbar.appendChild(controls);
+      var status = document.createElement("span");
+      status.className = "pub-filter-status";
+      status.setAttribute("aria-live", "polite");
+      status.setAttribute("aria-atomic", "true");
+      toolbar.appendChild(status);
+      var filterButtons = new Map();
+      function applyFilter(field) {
+        activeField = field;
+        var visible = 0;
+        publicationItems.forEach(function (item) {
+          var match = !field || entryFields.get(item).has(field);
+          item.hidden = !match;
+          if (match) { item.classList.add("is-visible"); visible += 1; }
+        });
+        publicationLists.forEach(function (list) {
+          var hasMatches = Array.from(list.children).some(function (item) { return !item.hidden; });
+          list.hidden = !hasMatches;
+          var sectionHeading = list.previousElementSibling;
+          if (sectionHeading && sectionHeading.tagName === "H2") {
+            sectionHeading.hidden = !hasMatches;
+            if (hasMatches) sectionHeading.classList.add("is-visible");
+          }
+        });
+        filterButtons.forEach(function (button, key) { button.setAttribute("aria-pressed", String(key === field)); });
+        cardButtons.forEach(function (button) { button.setAttribute("aria-pressed", String(!!field && button.dataset.pubField === field)); });
+        status.textContent = label(visible + " / " + publicationItems.length + " works", "显示 " + visible + " / " + publicationItems.length + " 篇");
+      }
+      function addFilter(field, name, count) {
+        var button = document.createElement("button");
+        button.type = "button";
+        button.className = "pub-tag pub-filter-button " + (field ? "pub-tag--" + field.replace(/\./g, "-") : "pub-filter-all");
+        button.dataset.pubField = field;
+        button.textContent = name;
+        var number = document.createElement("span");
+        number.className = "pub-filter-count";
+        number.textContent = count;
+        button.appendChild(number);
+        button.setAttribute("aria-pressed", "false");
+        button.addEventListener("click", function () { applyFilter(field === activeField ? "" : field); });
+        controls.appendChild(button);
+        filterButtons.set(field, button);
+      }
+      addFilter("", label("All", "全部"), publicationItems.length);
+      Array.from(fieldCounts.keys()).sort(function (a, b) { return a === "ai" ? -1 : b === "ai" ? 1 : a.localeCompare(b); }).forEach(function (field) {
+        addFilter(field, field, fieldCounts.get(field));
+      });
+      var firstHeading = publicationLists[0].previousElementSibling;
+      archive.insertBefore(toolbar, firstHeading && firstHeading.tagName === "H2" ? firstHeading : publicationLists[0]);
+      cardButtons.forEach(function (button) {
+        button.disabled = false;
+        button.addEventListener("click", function () {
+          var field = button.dataset.pubField;
+          applyFilter(field === activeField ? "" : field);
+          filterButtons.get(activeField).focus({ preventScroll: true });
+          toolbar.scrollIntoView({ block: "start", behavior: "auto" });
+        });
+      });
+      applyFilter("");
+    }
   }
 
   if (body.classList.contains("is-cv")) {

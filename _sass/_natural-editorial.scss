@@ -563,3 +563,30 @@ body a:focus-visible, body button:focus-visible { outline: 2px solid var(--ai-ac
     margin: 0 .35rem .2rem 0;
   }
 }
+
+/* Compact, keyboard-accessible field filter, with the original category colors. */
+.is-publications .pub-filter {
+  display: flex; flex-wrap: wrap; align-items: center; gap: .45rem .75rem;
+  margin: .65rem 0 .9rem; padding: .65rem .8rem;
+  border: 1px solid var(--ai-line); border-radius: 9px; background: var(--ai-surface);
+  scroll-margin-top: 86px;
+}
+.is-publications .pub-filter-label { color: var(--ai-muted); font-size: .72rem; font-weight: 650; }
+.is-publications .pub-filter-controls { display: flex; flex-wrap: wrap; align-items: center; gap: .35rem; }
+.is-publications .pub-filter-status { margin-left: auto; font-size: .7rem; color: var(--ai-muted); }
+.is-publications button.pub-tag { cursor: pointer; font-family: inherit; }
+.is-publications button.pub-tag:disabled { cursor: default; opacity: 1; }
+.is-publications button.pub-tag:focus-visible { outline: 2px solid var(--ai-accent-2); outline-offset: 2px; }
+.is-publications .pub-filter-button { min-height: 27px; gap: .35rem; padding: .3rem .5rem; font-size: .68rem; }
+.is-publications .pub-filter-all { color: var(--ai-accent); background: var(--ai-accent-soft); }
+.is-publications .pub-filter-count { font-weight: 500; font-variant-numeric: tabular-nums; opacity: .85; }
+.is-publications button.pub-tag:not(:disabled):hover,
+.is-publications button.pub-tag[aria-pressed="true"] { box-shadow: inset 0 0 0 1px currentColor; }
+.is-publications .pub-filter-button[aria-pressed="true"] { color: var(--natural-primary-text); background: var(--natural-primary); border-color: var(--natural-primary); box-shadow: none; }
+.is-publications .archive > ol[hidden], .is-publications .archive > h2[hidden],
+.is-publications .archive > ol > li[hidden] { display: none !important; }
+@media (max-width: 600px) {
+  .is-publications .pub-filter { gap: .4rem; padding: .55rem .65rem; }
+  .is-publications .pub-filter-controls { flex: 1 0 100%; }
+  .is-publications .pub-filter-status { margin-left: 0; }
+}
