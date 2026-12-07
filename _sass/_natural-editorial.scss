@@ -614,3 +614,10 @@ body a:focus-visible, body button:focus-visible { outline: 2px solid var(--ai-ac
 .project-card__lede { font-size: .92rem; }
 .project-card__content > p:first-child { margin-top: 0; }
 .is-research .archive > ul > li strong[id] { scroll-margin-top: 100px; }
+
+/* Decorative pixel-art strip; the portrait's crop does not apply to it. */
+.ai-home .ai-home-photo-card img.ai-home-pixel-scene {
+  display: block; width: 100%; height: auto; aspect-ratio: 140 / 19;
+  object-fit: contain; margin: 5px 0 0; border-radius: 0 0 7px 7px;
+  filter: none; image-rendering: pixelated;
+}
