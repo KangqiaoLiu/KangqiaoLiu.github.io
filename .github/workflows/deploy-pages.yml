@@ -73,7 +73,7 @@ jobs:
 
       # Both the branch-based Pages build and this workflow must serve the
       # same generated resources, at the original direct URLs.
-      - name: Synchronize generated CV and course resources
+      - name: Synchronize generated CV, publication thumbnails and course resources
         if: github.ref == 'refs/heads/master'
         run: |
           python - <<'PY'
@@ -98,6 +98,7 @@ jobs:
           PY
 
           git add -f -A -- courses/advanced-quantum-mechanics
+          git add -f -- assets/images/publications/*.jpg
           pdf=files/Kangqiao_Liu_AI_Research_CV.pdf
           tex=files/Kangqiao_Liu_AI_Research_CV.tex
           last_pdf_commit=$(git log -1 --format=%H -- "$pdf")
@@ -107,7 +108,7 @@ jobs:
           if ! git diff --cached --quiet; then
             git config user.name 'github-actions[bot]'
             git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-            git commit -m "Synchronize generated CV and public course resources"
+            git commit -m "Synchronize generated CV, publication thumbnails and public course resources"
             git push origin HEAD:master
           fi
 
