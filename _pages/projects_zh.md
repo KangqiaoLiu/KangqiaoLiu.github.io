@@ -35,10 +35,11 @@ author_profile: true
             <li><a href="https://github.com/OpenRSI-Foundation/physics-commons/issues/301" target="_blank" rel="noopener"><strong>PC-90012</strong></a> · 简并参量振荡器中 Homodyne 反馈光子生成的弱泵浦渐近行为 <a class="pc-decision" href="https://github.com/OpenRSI-Foundation/physics-commons/issues/301#issuecomment-7479505003" target="_blank" rel="noopener">接收 ↗</a></li>
           </ul>
           <p class="project-card__scope" id="physics-commons-solutions">
-            <strong>我的贡献（解答者）：</strong> 为开放物理学问题提供解析推导与数值验证。已接收解答：1 项。
+            <strong>我的贡献（解答者）：</strong> 为开放物理学问题提供解析推导、数值验证与形式化证明。已接收解答：2 项。
           </p>
           <ul class="project-card__features physics-commons-problems">
             <li><a href="https://openrsi.foundation/openrsi-physics/#commons/p/PC-3403" target="_blank" rel="noopener"><strong>PC-3403</strong></a> · 有限时间分箱量子测量反馈的采样闭环稳定性界：平均不保真度精确单步收缩因子、临界反馈增益及显式采样周期界 <a class="pc-decision" href="https://github.com/OpenRSI-Foundation/physics-commons/issues/326#issuecomment-7508319515" target="_blank" rel="noopener">接收（AI-checked，部分结果） ↗</a> · <a href="https://github.com/OpenRSI-Foundation/physics-commons/issues/326" target="_blank" rel="noopener">解答 ↗</a> · <a href="https://github.com/KangqiaoLiu/physics-commons-solutions/tree/f58bd2067912df64a495191e2b4735f9292d8116/PC-3403" target="_blank" rel="noopener">证明与复现材料 ↗</a></li>
+            <li><a href="https://openrsi.foundation/openrsi-physics/#commons/p/PC-2620" target="_blank" rel="noopener"><strong>PC-2620</strong></a> · 完整 Lindblad 主方程框架下高阶趋肤模与边界模的动力学蒸馏：构造角局域衰减模分支及唯一最慢衰减模，建立均匀谱隙并完成 Lean 4 形式化证明 <a class="pc-decision" href="https://github.com/OpenRSI-Foundation/physics-commons/issues/334#issuecomment-7516247380" target="_blank" rel="noopener">接收（Machine-verified，完整解答，L4） ↗</a> · <a href="https://github.com/OpenRSI-Foundation/physics-commons/issues/334" target="_blank" rel="noopener">解答 ↗</a> · <a href="https://github.com/KangqiaoLiu/physics-commons-solutions/tree/5fa28d816a57aecaefb8dac8c46328a6e373b60f/PC-2620" target="_blank" rel="noopener">证明与复现材料 ↗</a></li>
           </ul>
         </div>
     
