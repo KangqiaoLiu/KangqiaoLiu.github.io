@@ -16,7 +16,7 @@ author_profile: true
       <section class="project-subcard" id="physics-commons">
         <div class="project-card__header">
           <div class="project-card__meta">
-            <span class="project-card__category">Scientific AI · Open problems · Problem proposer · 2026.12.07</span>
+            <span class="project-card__category">Scientific AI · Open problems · Problem proposer &amp; solver · 2026.12</span>
           </div>
           <h3 class="project-card__title">Physics Commons</h3>
           <p class="project-card__lede">The open problem platform of OpenRSI-Physics, collecting precisely formulated unsolved physics problems for researchers and AI agents.</p>
@@ -33,6 +33,13 @@ author_profile: true
             <li><a href="https://github.com/OpenRSI-Foundation/physics-commons/issues/299" target="_blank" rel="noopener"><strong>PC-90010</strong></a> · Coherent-transport thermodynamic uncertainty relation in the universal Kondo crossover <a class="pc-decision" href="https://github.com/OpenRSI-Foundation/physics-commons/issues/299#issuecomment-7477917891" target="_blank" rel="noopener">Accepted ↗</a></li>
             <li><a href="https://github.com/OpenRSI-Foundation/physics-commons/issues/300" target="_blank" rel="noopener"><strong>PC-90011</strong></a> · Postselection cost of extensive entanglement in monitored random quantum circuits <a class="pc-decision" href="https://github.com/OpenRSI-Foundation/physics-commons/issues/300#issuecomment-7477922299" target="_blank" rel="noopener">Accepted ↗</a></li>
             <li><a href="https://github.com/OpenRSI-Foundation/physics-commons/issues/301" target="_blank" rel="noopener"><strong>PC-90012</strong></a> · Weak-pump photon generation with homodyne feedback in a degenerate parametric oscillator <a class="pc-decision" href="https://github.com/OpenRSI-Foundation/physics-commons/issues/301#issuecomment-7479505003" target="_blank" rel="noopener">Accepted ↗</a></li>
+          </ul>
+          <p class="project-card__scope" id="physics-commons-solutions">
+            <strong>My contribution (solver): Accepted solutions: 1.</strong>
+            Derived sampled-data stability bounds for finite-bin quantum measurement feedback, including a sharp one-step mean-infidelity contraction factor, a critical feedback gain for a damped qubit, and explicit sampling-period bounds.
+          </p>
+          <ul class="project-card__features physics-commons-problems">
+            <li><a href="https://openrsi.foundation/openrsi-physics/#commons/p/PC-3403" target="_blank" rel="noopener"><strong>PC-3403</strong></a> · Sampled-data closed-loop stability bounds for finite-bin quantum instrument feedback <a class="pc-decision" href="https://github.com/OpenRSI-Foundation/physics-commons/issues/326#issuecomment-7508319515" target="_blank" rel="noopener">Accepted (AI-checked, partial result) ↗</a> · <a href="https://github.com/OpenRSI-Foundation/physics-commons/issues/326" target="_blank" rel="noopener">Solution ↗</a> · <a href="https://github.com/KangqiaoLiu/physics-commons-solutions/tree/f58bd2067912df64a495191e2b4735f9292d8116/PC-3403" target="_blank" rel="noopener">Proof and reproduction materials ↗</a></li>
           </ul>
         </div>
     

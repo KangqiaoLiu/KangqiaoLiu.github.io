@@ -139,9 +139,10 @@ redirect_from:
           <h3><a href="{{ '/projects/' | relative_url }}#openrsi-physics">OpenRSI-Physics</a></h3>
           <div class="ai-project-subfeatures">
             <section class="ai-project-subfeature">
-              <span class="ai-card__index">SCIENTIFIC AI · PROBLEM PROPOSER</span>
+              <span class="ai-card__index">SCIENTIFIC AI · PROBLEM PROPOSER &amp; SOLVER</span>
               <h4>Physics Commons</h4>
               <p>Open physics problems for researchers and AI agents. Proposed six original problems, all formally accepted with proposer credit (PC-90007 to PC-90012).</p>
+              <p><strong>Accepted solutions: 1</strong> · <a href="https://github.com/OpenRSI-Foundation/physics-commons/issues/326#issuecomment-7508319515">PC-3403</a> (AI-checked, partial result): sampled-data quantum feedback stability.</p>
               <div class="ai-project-feature__actions">
                 <a class="ai-button ai-button--primary" href="{{ '/projects/' | relative_url }}#physics-commons">Project and contributions →</a>
                 <a class="ai-button" href="https://openrsi.foundation/openrsi-physics/#commons" target="_blank" rel="noopener">Project website ↗</a>

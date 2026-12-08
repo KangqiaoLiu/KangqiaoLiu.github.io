@@ -16,7 +16,7 @@ author_profile: true
       <section class="project-subcard" id="physics-commons">
         <div class="project-card__header">
           <div class="project-card__meta">
-            <span class="project-card__category">科学智能 · 开放科学问题 · 问题提出者 · 2026.12.07</span>
+            <span class="project-card__category">科学智能 · 开放科学问题 · 问题提出者与解答者 · 2026.12</span>
           </div>
           <h3 class="project-card__title">Physics Commons</h3>
           <p class="project-card__lede">OpenRSI-Physics 旗下的开放物理学未解问题平台，面向科研人员与 AI 智能体，收集具有明确研究目标和文献依据的开放问题。</p>
@@ -33,6 +33,13 @@ author_profile: true
             <li><a href="https://github.com/OpenRSI-Foundation/physics-commons/issues/299" target="_blank" rel="noopener"><strong>PC-90010</strong></a> · 普适 Kondo 交叉区的相干输运热力学不确定性关系 <a class="pc-decision" href="https://github.com/OpenRSI-Foundation/physics-commons/issues/299#issuecomment-7477917891" target="_blank" rel="noopener">接收 ↗</a></li>
             <li><a href="https://github.com/OpenRSI-Foundation/physics-commons/issues/300" target="_blank" rel="noopener"><strong>PC-90011</strong></a> · 受监测随机量子线路中广延纠缠的后选择代价 <a class="pc-decision" href="https://github.com/OpenRSI-Foundation/physics-commons/issues/300#issuecomment-7477922299" target="_blank" rel="noopener">接收 ↗</a></li>
             <li><a href="https://github.com/OpenRSI-Foundation/physics-commons/issues/301" target="_blank" rel="noopener"><strong>PC-90012</strong></a> · 简并参量振荡器中 Homodyne 反馈光子生成的弱泵浦渐近行为 <a class="pc-decision" href="https://github.com/OpenRSI-Foundation/physics-commons/issues/301#issuecomment-7479505003" target="_blank" rel="noopener">接收 ↗</a></li>
+          </ul>
+          <p class="project-card__scope" id="physics-commons-solutions">
+            <strong>我的贡献（解答者）：已接收解答 1 项。</strong>
+            针对有限时间分箱下的量子测量反馈，建立采样闭环稳定性界，推导耗散量子比特平均不保真度的精确单步收缩因子与临界反馈增益，并给出显式采样周期界。
+          </p>
+          <ul class="project-card__features physics-commons-problems">
+            <li><a href="https://openrsi.foundation/openrsi-physics/#commons/p/PC-3403" target="_blank" rel="noopener"><strong>PC-3403</strong></a> · 有限时间分箱量子测量反馈的采样闭环稳定性界 <a class="pc-decision" href="https://github.com/OpenRSI-Foundation/physics-commons/issues/326#issuecomment-7508319515" target="_blank" rel="noopener">接收（AI-checked，部分结果） ↗</a> · <a href="https://github.com/OpenRSI-Foundation/physics-commons/issues/326" target="_blank" rel="noopener">解答 ↗</a> · <a href="https://github.com/KangqiaoLiu/physics-commons-solutions/tree/f58bd2067912df64a495191e2b4735f9292d8116/PC-3403" target="_blank" rel="noopener">证明与复现材料 ↗</a></li>
           </ul>
         </div>
     

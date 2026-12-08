@@ -73,8 +73,9 @@ redirect_from:
   * Reviewing expert, [OpenPhysics-Bench](https://openrsi.foundation/openrsi-physics/) (2026)
     * Public setup reviews: [quantum adiabatic theorem](https://openrsi.foundation/openrsi-physics/#task-lean-adiabatic-theorem) and [steady-state thermodynamic uncertainty relation](https://openrsi.foundation/openrsi-physics/#task-lean-tur-steady-state).
 
-  * Problem proposer, [Physics Commons](https://openrsi.foundation/openrsi-physics/#commons) (2026.12.07)
+  * Problem proposer and solver, [Physics Commons](https://openrsi.foundation/openrsi-physics/#commons) (2026.12)
     * Six original open physics problems formally accepted (6/6), with proposer credit: [PC-90007](https://github.com/OpenRSI-Foundation/physics-commons/issues/296#issuecomment-7477903486), [PC-90008](https://github.com/OpenRSI-Foundation/physics-commons/issues/297#issuecomment-7477908412), [PC-90009](https://github.com/OpenRSI-Foundation/physics-commons/issues/298#issuecomment-7477913312), [PC-90010](https://github.com/OpenRSI-Foundation/physics-commons/issues/299#issuecomment-7477917891), [PC-90011](https://github.com/OpenRSI-Foundation/physics-commons/issues/300#issuecomment-7477922299), [PC-90012](https://github.com/OpenRSI-Foundation/physics-commons/issues/301#issuecomment-7479505003).
+    * Accepted solutions: 1. [PC-3403](https://github.com/OpenRSI-Foundation/physics-commons/issues/326#issuecomment-7508319515): sampled-data quantum feedback stability (AI-checked, partial result).
 
 ## **Awards**
 * 2018.09, **Global Science Graduate Course (GSGC)**, The University of Tokyo, Japan
