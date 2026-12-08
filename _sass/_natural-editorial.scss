@@ -671,3 +671,10 @@ body a:focus-visible, body button:focus-visible { outline: 2px solid var(--ai-ac
 .ai-project-subfeature h4 { margin: 0; color: var(--ai-text); font-size: 1.03rem; line-height: 1.3; }
 .ai-project-subfeature > p { margin: .45rem 0 0; color: var(--ai-muted); font-size: .82rem; line-height: 1.55; }
 @media (max-width: 760px) { .ai-project-subfeatures { grid-template-columns: 1fr; } .project-subcard { padding: .75rem; } }
+
+/* Identical typography for both Physics Commons contribution summaries. */
+#physics-commons .project-card__content > p.project-card__scope {
+  font-size: .92rem; line-height: 1.65; max-width: 58rem;
+}
+#physics-commons .project-card__scope strong { font-size: inherit; font-weight: 700; }
+#physics-commons-solutions { scroll-margin-top: 100px; }
