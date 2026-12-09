@@ -14,14 +14,14 @@ main:
   - title: "Publications"
     url: /publications/
 
-  - title: "Presentations"
-    url: /talks/
-
   - title: "Projects"
     url: /projects/
 
   - title: "Teaching"
     url: /teaching/
+
+  - title: "Presentations"
+    url: /talks/
 
   - title: "履历"
     url: /cv_zh/
@@ -32,11 +32,11 @@ main:
   - title: "学术成果"
     url: /publications_zh/
 
-  - title: "学术报告"
-    url: /talks_zh/
-
   - title: "项目"
     url: /projects_zh/
 
   - title: "教学"
     url: /teaching_zh/
+
+  - title: "学术报告"
+    url: /talks_zh/
