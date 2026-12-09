@@ -32,7 +32,7 @@ redirect_from:
   *Oscillation-relaxation bounds for Markov jump processes*<br />
   To be published in **Scientific Reports** (2026.12.09)<br />
   (IF = 4.9，中科院3区)<br />
-  <a href="https://github.com/KangqiaoLiu/oscillation-relaxation-bounds" class="btn btn--small" target="_blank" rel="noopener">code &amp; data (GitHub)</a> <a href="https://zenodo.org/doi/10.5281/zenodo.23757111" class="btn btn--small" target="_blank" rel="noopener">code &amp; data (Zenodo)</a>{% include publication-feature.html id="oscillation_relaxation" lang="zh" %}
+  <a href="https://github.com/KangqiaoLiu/oscillation-relaxation-bounds" class="btn btn--small" target="_blank" rel="noopener">code (GitHub)</a> <a href="https://zenodo.org/doi/10.5281/zenodo.23757111" class="btn btn--small" target="_blank" rel="noopener">code (Zenodo)</a>{% include publication-feature.html id="oscillation_relaxation" lang="zh" %}
 3. {% include publication-tags.html id="open_frequency" lang="zh" %} Jie Gu and **Kangqiao Liu**<br />
   *Finite-Frequency Fluctuation-Response Bounds for Open Quantum Systems*<br />
   [Quantum Science and Technology **11**, 045098 (2026)](https://iopscience.iop.org/article/10.1088/2058-9565/aeaf7f) (2026.10.27)<br />
