@@ -678,3 +678,11 @@ body a:focus-visible, body button:focus-visible { outline: 2px solid var(--ai-ac
 }
 #physics-commons .project-card__scope strong { font-size: inherit; font-weight: 700; }
 #physics-commons-solutions { scroll-margin-top: 100px; }
+
+/* Official Physics Commons grades, using the existing muted site palette. */
+.physics-commons-problems .pc-grade {
+  display: inline-block; padding: .08em .42em; margin-left: .2em;
+  border: 1px solid var(--ai-line); border-radius: 4px;
+  color: var(--ai-accent); font-size: .72rem; font-weight: 650;
+  line-height: 1.45; white-space: nowrap;
+}

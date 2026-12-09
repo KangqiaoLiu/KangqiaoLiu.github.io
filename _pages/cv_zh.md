@@ -74,7 +74,7 @@ redirect_from:
 
   * [Physics Commons](https://openrsi.foundation/openrsi-physics/#commons) 问题提出者与解答者（2026.12）
     * 六项原创物理学开放问题全部正式接收（6/6），确认问题提出者署名：[PC-90007](https://github.com/OpenRSI-Foundation/physics-commons/issues/296#issuecomment-7477903486)、[PC-90008](https://github.com/OpenRSI-Foundation/physics-commons/issues/297#issuecomment-7477908412)、[PC-90009](https://github.com/OpenRSI-Foundation/physics-commons/issues/298#issuecomment-7477913312)、[PC-90010](https://github.com/OpenRSI-Foundation/physics-commons/issues/299#issuecomment-7477917891)、[PC-90011](https://github.com/OpenRSI-Foundation/physics-commons/issues/300#issuecomment-7477922299)、[PC-90012](https://github.com/OpenRSI-Foundation/physics-commons/issues/301#issuecomment-7479505003)。
-    * 已接收解答：2 项。 [PC-3403](https://github.com/OpenRSI-Foundation/physics-commons/issues/326#issuecomment-7508319515)，有限时间分箱量子测量反馈的采样闭环稳定性界（AI-checked，部分结果）。 [PC-2620](https://github.com/OpenRSI-Foundation/physics-commons/issues/334#issuecomment-7516247380)，Lindblad 高阶趋肤模与边界模的动力学蒸馏（Machine-verified，完整解答，L4）。
+    * 已接收解答：2 项。 [PC-3403](https://github.com/OpenRSI-Foundation/physics-commons/issues/326#issuecomment-7508319515) (B (Advance))，有限时间分箱量子测量反馈的采样闭环稳定性界（AI-checked，部分结果）。 [PC-2620](https://github.com/OpenRSI-Foundation/physics-commons/issues/334#issuecomment-7516247380) (A (Breakthrough))，Lindblad 高阶趋肤模与边界模的动力学蒸馏（Machine-verified，完整解答，L4）。
 
 ## **获奖经历**
 * 2018.09, **Global Science Graduate Course (GSGC)**, 东京大学
