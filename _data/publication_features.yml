@@ -1,3 +1,13 @@
+oscillation_relaxation:
+  tags: ["stoch.therm"]
+  image: "/assets/images/publications/oscillation-relaxation.jpg"
+  alt_en: "Mode-resolved oscillation-relaxation bounds and sampled dissipation in a heterogeneous Markov ring"
+  alt_zh: "非均匀马尔可夫环中的模式分辨振荡-弛豫界与采样耗散"
+  summary_en: >-
+    In Markov jump processes, the squared oscillation frequency divided by the decay rate is bounded by the steady-state dissipation sampled by each relaxation mode. Heterogeneous dissipation and mode localization can shift this bound above or below the total entropy production, while highly symmetric networks recover the global bound.
+  summary_zh: >-
+    在马尔可夫跳跃过程中，振荡频率的平方与衰减速率之比受各弛豫模式所采样的稳态耗散限制。耗散非均匀性与模式局域化可使这一界高于或低于总熵产生率，而高度对称网络则恢复全局界。
+
 ml_symmetry_defect:
   tags: ["ai"]
   image: "/assets/images/publications/ml-symmetry-defect.png"

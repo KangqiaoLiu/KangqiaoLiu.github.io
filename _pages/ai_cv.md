@@ -81,6 +81,7 @@ Constructed a family of counterexamples and characterized the asymptotic region 
 Reduced an optimal transport problem to a principal-eigenvalue problem and derived the exact asymptotic velocity deficit under finite-support preparation.  
 [[journal]](https://journals.aps.org/pra/abstract/10.1103/dyyr-z1k8) [[arXiv]](https://arxiv.org/abs/2609.01970)
 
+- **Kangqiao Liu** and Zongping Gong. *Oscillation-relaxation bounds for Markov jump processes*. To be published in **Scientific Reports** (2026.12.09).
 - **Kangqiao Liu**, Zongping Gong, and Masahito Ueda. *Thermodynamic Uncertainty Relation for Arbitrary Initial States*. **Physical Review Letters 125, 140602 (2020)**. [[journal]](https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.125.140602)
 - **Kangqiao Liu** and Jie Gu. *Response kinetic uncertainty relation for Markovian open quantum systems*. **Physical Review A 113, 062443 (2026)**. [[journal]](https://journals.aps.org/pra/abstract/10.1103/ps1b-8l1x)
 - **Kangqiao Liu**, Masaya Nakagawa, and Masahito Ueda. *Maxwell's demon for quantum transport*. **Physical Review A 113, 022436 (2026)**. [[journal]](https://journals.aps.org/pra/abstract/10.1103/rhvv-yd6w)
