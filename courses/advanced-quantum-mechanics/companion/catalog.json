@@ -31,15 +31,15 @@
     },
     {
       "number": 8,
-      "name": "Relativistic Quantum Mechanics"
-    },
-    {
-      "number": 9,
       "name": "Topological Condensed Matter Physics"
     },
     {
-      "number": 10,
+      "number": 9,
       "name": "Quantum Machine Learning"
+    },
+    {
+      "number": 10,
+      "name": "Relativistic Quantum Mechanics"
     }
   ],
   "labs": [
@@ -584,58 +584,8 @@
       }
     },
     {
-      "id": "IC-07-01",
-      "chapter": 8,
-      "title": "From Schrödinger to Pauli",
-      "question": "Where does spin enter the Pauli Hamiltonian with electromagnetic coupling?",
-      "observable": "Spin magnetic term, operator products, sign checks",
-      "category": "featured",
-      "minutes": "15–30",
-      "page": "labs/IC-07-01/index.html"
-    },
-    {
-      "id": "IC-07-02",
-      "chapter": 8,
-      "title": "Klein–Gordon versus Dirac",
-      "question": "Why does linearizing relativistic dispersion require matrix algebra?",
-      "observable": "Dispersion, Clifford anticommutators, spinor dimension",
-      "category": "featured",
-      "minutes": "15–30",
-      "page": "labs/IC-07-02/index.html"
-    },
-    {
-      "id": "IC-07-03",
-      "chapter": 8,
-      "title": "Dirac spinor components",
-      "question": "How do the components of a free Dirac spinor depend on momentum?",
-      "observable": "Positive-energy spinors, component weights, limit",
-      "category": "reading",
-      "minutes": "15–30",
-      "reading": {
-        "title": "MIT OCW · Quantum Physics III (2016) lecture notes",
-        "url": "https://ocw.mit.edu/courses/8-06-quantum-physics-iii-spring-2016/resources/lecture-notes/",
-        "task": "Normalize a positive-energy Dirac spinor and determine the small component's size at p≪mc.",
-        "related": "IC-07-02"
-      }
-    },
-    {
-      "id": "IC-07-04",
-      "chapter": 8,
-      "title": "Nonrelativistic Dirac limit",
-      "question": "How does the Dirac equation recover a two-component low-energy theory?",
-      "observable": "Large/small spinors, Pauli limit, relativistic correction",
-      "category": "reading",
-      "minutes": "30–60+",
-      "reading": {
-        "title": "MIT OCW · Quantum Physics III (2018) lecture notes",
-        "url": "https://ocw.mit.edu/courses/8-06-quantum-physics-iii-spring-2018/resources/lecture-notes/",
-        "task": "Expand the Dirac equation at low momentum and recover the leading Pauli term and relativistic corrections.",
-        "related": "IC-07-01"
-      }
-    },
-    {
       "id": "IC-08-01",
-      "chapter": 9,
+      "chapter": 8,
       "title": "Bloch bands from a real-space chain",
       "question": "How does translation symmetry turn a lattice model into bands?",
       "observable": "Unit cells, Bloch states, dispersion",
@@ -650,7 +600,7 @@
     },
     {
       "id": "IC-08-02",
-      "chapter": 9,
+      "chapter": 8,
       "title": "SSH bulk, winding and edges",
       "question": "How do hopping amplitudes govern gap closure and topological winding?",
       "observable": "Chain, complex loop, bands, open-boundary eigenstates",
@@ -660,7 +610,7 @@
     },
     {
       "id": "IC-08-03",
-      "chapter": 9,
+      "chapter": 8,
       "title": "SSH boundary termination and symmetry",
       "question": "When do edge states survive a boundary or symmetry perturbation?",
       "observable": "Localization length, edge splitting, boundary spectrum",
@@ -670,7 +620,7 @@
     },
     {
       "id": "IC-08-04",
-      "chapter": 9,
+      "chapter": 8,
       "title": "Zak phase and Berry gauge",
       "question": "Which aspects of the Zak phase depend on gauge and unit cell?",
       "observable": "Bloch eigenvectors, discrete overlaps, phase",
@@ -680,7 +630,7 @@
     },
     {
       "id": "IC-08-05",
-      "chapter": 9,
+      "chapter": 8,
       "title": "Two-dimensional Berry curvature",
       "question": "What is the momentum-space distribution of Berry curvature?",
       "observable": "Band eigenvectors, curvature map, surface integral",
@@ -695,7 +645,7 @@
     },
     {
       "id": "IC-08-06",
-      "chapter": 9,
+      "chapter": 8,
       "title": "Chern insulator phase diagram",
       "question": "How does a gap-closing point change a Chern number?",
       "observable": "Qi–Wu–Zhang spectrum, mass tuning, integer phases",
@@ -705,7 +655,7 @@
     },
     {
       "id": "IC-08-07",
-      "chapter": 9,
+      "chapter": 8,
       "title": "Thouless pumping over a cycle",
       "question": "How does a closed adiabatic cycle transport quantized charge?",
       "observable": "Pump path, polarization, integrated Berry curvature",
@@ -715,7 +665,7 @@
     },
     {
       "id": "IC-09-01",
-      "chapter": 10,
+      "chapter": 9,
       "title": "Parameterized quantum circuit output",
       "question": "How do rotation parameters turn measurements into model predictions?",
       "observable": "Circuit, Bloch vector, expectation value",
@@ -725,7 +675,7 @@
     },
     {
       "id": "IC-09-02",
-      "chapter": 10,
+      "chapter": 9,
       "title": "Data encoding and decision boundaries",
       "question": "How does the input encoding determine the functions a circuit can express?",
       "observable": "Encoded input, feature curves, classifier response",
@@ -740,7 +690,7 @@
     },
     {
       "id": "IC-09-03",
-      "chapter": 10,
+      "chapter": 9,
       "title": "Parameter-shift training",
       "question": "Can a quantum circuit be trained using shifted expectation values?",
       "observable": "Gradient identity, measured outputs, loss and updates",
@@ -750,7 +700,7 @@
     },
     {
       "id": "IC-09-04",
-      "chapter": 10,
+      "chapter": 9,
       "title": "Finite shots and training noise",
       "question": "How do shot counts affect gradient uncertainty and training?",
       "observable": "Sample statistics, loss trajectories, confidence range",
@@ -765,7 +715,7 @@
     },
     {
       "id": "IC-09-05",
-      "chapter": 10,
+      "chapter": 9,
       "title": "Quantum kernel geometry",
       "question": "How do quantum feature states define a kernel matrix?",
       "observable": "State overlaps, Gram matrix, eigenvalues",
@@ -775,7 +725,7 @@
     },
     {
       "id": "IC-09-06",
-      "chapter": 10,
+      "chapter": 9,
       "title": "Trainability and gradient concentration",
       "question": "How does training difficulty change with a circuit's structure and size?",
       "observable": "Gradient variance, cost locality, system size",
@@ -785,7 +735,7 @@
     },
     {
       "id": "IC-09-07",
-      "chapter": 10,
+      "chapter": 9,
       "title": "One- and two-qubit worked learning models",
       "question": "What actually changes when entangling gates are added to a trainable model?",
       "observable": "Decision surface, loss landscape, matched baseline",
@@ -796,6 +746,56 @@
         "url": "https://quantum.cloud.ibm.com/learning/en/courses/variational-algorithm-design/optimization-loops",
         "task": "Compare a separable ansatz and an entangling ansatz on one precisely defined two-qubit training target.",
         "related": "IC-09-03"
+      }
+    },
+    {
+      "id": "IC-07-01",
+      "chapter": 10,
+      "title": "From Schrödinger to Pauli",
+      "question": "Where does spin enter the Pauli Hamiltonian with electromagnetic coupling?",
+      "observable": "Spin magnetic term, operator products, sign checks",
+      "category": "featured",
+      "minutes": "15–30",
+      "page": "labs/IC-07-01/index.html"
+    },
+    {
+      "id": "IC-07-02",
+      "chapter": 10,
+      "title": "Klein–Gordon versus Dirac",
+      "question": "Why does linearizing relativistic dispersion require matrix algebra?",
+      "observable": "Dispersion, Clifford anticommutators, spinor dimension",
+      "category": "featured",
+      "minutes": "15–30",
+      "page": "labs/IC-07-02/index.html"
+    },
+    {
+      "id": "IC-07-03",
+      "chapter": 10,
+      "title": "Dirac spinor components",
+      "question": "How do the components of a free Dirac spinor depend on momentum?",
+      "observable": "Positive-energy spinors, component weights, limit",
+      "category": "reading",
+      "minutes": "15–30",
+      "reading": {
+        "title": "MIT OCW · Quantum Physics III (2016) lecture notes",
+        "url": "https://ocw.mit.edu/courses/8-06-quantum-physics-iii-spring-2016/resources/lecture-notes/",
+        "task": "Normalize a positive-energy Dirac spinor and determine the small component's size at p≪mc.",
+        "related": "IC-07-02"
+      }
+    },
+    {
+      "id": "IC-07-04",
+      "chapter": 10,
+      "title": "Nonrelativistic Dirac limit",
+      "question": "How does the Dirac equation recover a two-component low-energy theory?",
+      "observable": "Large/small spinors, Pauli limit, relativistic correction",
+      "category": "reading",
+      "minutes": "30–60+",
+      "reading": {
+        "title": "MIT OCW · Quantum Physics III (2018) lecture notes",
+        "url": "https://ocw.mit.edu/courses/8-06-quantum-physics-iii-spring-2018/resources/lecture-notes/",
+        "task": "Expand the Dirac equation at low momentum and recover the leading Pauli term and relativistic corrections.",
+        "related": "IC-07-01"
       }
     }
   ]

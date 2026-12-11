@@ -21,9 +21,9 @@ The interactive companion is a self-directed after-class resource. The investiga
 | 5. Approximation Methods | [Avoided crossings and perturbation theory](labs/IC-04-01/index.html) · [Variational energy landscape](labs/IC-04-02/index.html) · [Driven two-level resonance](labs/IC-04-03/index.html) |
 | 6. Scattering Theory | [Lippmann–Schwinger, T matrix and Born regime](labs/IC-05-03/index.html) · [Partial-wave interference and unitarity](labs/IC-05-05/index.html) |
 | 7. Identical Particles and Second Quantization | [Permutation and exchange](labs/IC-06-01/index.html) · [Fermionic creation and ordering signs](labs/IC-06-04/index.html) |
-| 8. Relativistic Quantum Mechanics | [From Schrödinger to Pauli](labs/IC-07-01/index.html) · [Klein–Gordon versus Dirac](labs/IC-07-02/index.html) |
-| 9. Topological Condensed Matter Physics | [SSH bulk, winding and edges](labs/IC-08-02/index.html) · [SSH boundary termination and symmetry](labs/IC-08-03/index.html) · [Zak phase and Berry gauge](labs/IC-08-04/index.html) · [Chern insulator phase diagram](labs/IC-08-06/index.html) · [Thouless pumping over a cycle](labs/IC-08-07/index.html) |
-| 10. Quantum Machine Learning | [Parameter-shift training](labs/IC-09-03/index.html) · [Quantum kernel geometry](labs/IC-09-05/index.html) · [Trainability and gradient concentration](labs/IC-09-06/index.html) |
+| 8. Topological Condensed Matter Physics | [SSH bulk, winding and edges](labs/IC-08-02/index.html) · [SSH boundary termination and symmetry](labs/IC-08-03/index.html) · [Zak phase and Berry gauge](labs/IC-08-04/index.html) · [Chern insulator phase diagram](labs/IC-08-06/index.html) · [Thouless pumping over a cycle](labs/IC-08-07/index.html) |
+| 9. Quantum Machine Learning | [Parameter-shift training](labs/IC-09-03/index.html) · [Quantum kernel geometry](labs/IC-09-05/index.html) · [Trainability and gradient concentration](labs/IC-09-06/index.html) |
+| 10. Relativistic Quantum Mechanics | [From Schrödinger to Pauli](labs/IC-07-01/index.html) · [Klein–Gordon versus Dirac](labs/IC-07-02/index.html) |
 
 **Recommended concept threads:**
 
