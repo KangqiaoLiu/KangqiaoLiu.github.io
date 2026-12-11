@@ -14,15 +14,16 @@ The interactive companion is a self-directed after-class resource. The investiga
 
 | Chapter | Working self-study investigations |
 |---|---|
-| 1. Basic Concepts | [Cascaded Stern–Gerlach](labs/IC-01-03/index.html) |
+| 1. Fundamental Concepts of Quantum Mechanics | [Cascaded Stern–Gerlach](labs/IC-01-03/index.html) |
 | 2. Quantum Dynamics | [Spin precession in a field](labs/IC-02-01/index.html) · [Harmonic oscillator and coherent states](labs/IC-02-03/index.html) · [WKB near a turning point](labs/IC-02-05/index.html) · [Path phases and stationary action](labs/IC-02-06/index.html) · [Berry phase on the Bloch sphere](labs/IC-02-08/index.html) |
-| 3. Angular Momentum Theory | [Adding two angular momenta](labs/IC-03-02/index.html) · [Entanglement and partial trace](labs/IC-03-04/index.html) · [POVM effects versus instruments](labs/IC-03-05/index.html) · [Bell correlations and CHSH](labs/IC-03-06/index.html) |
-| 4. Approximation Methods | [Avoided crossings and perturbation theory](labs/IC-04-01/index.html) · [Variational energy landscape](labs/IC-04-02/index.html) · [Driven two-level resonance](labs/IC-04-03/index.html) |
-| 5. Scattering Theory | [Lippmann–Schwinger, T matrix and Born regime](labs/IC-05-03/index.html) · [Partial-wave interference and unitarity](labs/IC-05-05/index.html) |
-| 6. Quantum Many-Body Systems | [Permutation and exchange](labs/IC-06-01/index.html) · [Fermionic creation and ordering signs](labs/IC-06-04/index.html) |
-| 7. Relativistic Quantum Mechanics | [From Schrödinger to Pauli](labs/IC-07-01/index.html) · [Klein–Gordon versus Dirac](labs/IC-07-02/index.html) |
-| 8. Topological Condensed Matter Physics | [SSH bulk, winding and edges](labs/IC-08-02/index.html) · [SSH boundary termination and symmetry](labs/IC-08-03/index.html) · [Zak phase and Berry gauge](labs/IC-08-04/index.html) · [Chern insulator phase diagram](labs/IC-08-06/index.html) · [Thouless pumping over a cycle](labs/IC-08-07/index.html) |
-| 9. Quantum Neural Networks and Machine Learning | [Parameter-shift training](labs/IC-09-03/index.html) · [Quantum kernel geometry](labs/IC-09-05/index.html) · [Trainability and gradient concentration](labs/IC-09-06/index.html) |
+| 3. Angular Momentum | [Adding two angular momenta](labs/IC-03-02/index.html) |
+| 4. Density Operators, Quantum Measurements, and Quantum Information | [Entanglement and partial trace](labs/IC-03-04/index.html) · [POVM effects versus instruments](labs/IC-03-05/index.html) · [Bell correlations and CHSH](labs/IC-03-06/index.html) |
+| 5. Approximation Methods | [Avoided crossings and perturbation theory](labs/IC-04-01/index.html) · [Variational energy landscape](labs/IC-04-02/index.html) · [Driven two-level resonance](labs/IC-04-03/index.html) |
+| 6. Scattering Theory | [Lippmann–Schwinger, T matrix and Born regime](labs/IC-05-03/index.html) · [Partial-wave interference and unitarity](labs/IC-05-05/index.html) |
+| 7. Identical Particles and Second Quantization | [Permutation and exchange](labs/IC-06-01/index.html) · [Fermionic creation and ordering signs](labs/IC-06-04/index.html) |
+| 8. Relativistic Quantum Mechanics | [From Schrödinger to Pauli](labs/IC-07-01/index.html) · [Klein–Gordon versus Dirac](labs/IC-07-02/index.html) |
+| 9. Topological Condensed Matter Physics | [SSH bulk, winding and edges](labs/IC-08-02/index.html) · [SSH boundary termination and symmetry](labs/IC-08-03/index.html) · [Zak phase and Berry gauge](labs/IC-08-04/index.html) · [Chern insulator phase diagram](labs/IC-08-06/index.html) · [Thouless pumping over a cycle](labs/IC-08-07/index.html) |
+| 10. Quantum Machine Learning | [Parameter-shift training](labs/IC-09-03/index.html) · [Quantum kernel geometry](labs/IC-09-05/index.html) · [Trainability and gradient concentration](labs/IC-09-06/index.html) |
 
 **Recommended concept threads:**
 

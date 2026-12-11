@@ -3,7 +3,7 @@
   "chapters": [
     {
       "number": 1,
-      "name": "Basic Concepts"
+      "name": "Fundamental Concepts of Quantum Mechanics"
     },
     {
       "number": 2,
@@ -11,31 +11,35 @@
     },
     {
       "number": 3,
-      "name": "Angular Momentum Theory"
+      "name": "Angular Momentum"
     },
     {
       "number": 4,
-      "name": "Approximation Methods"
+      "name": "Density Operators, Quantum Measurements, and Quantum Information"
     },
     {
       "number": 5,
-      "name": "Scattering Theory"
+      "name": "Approximation Methods"
     },
     {
       "number": 6,
-      "name": "Quantum Many-Body Systems"
+      "name": "Scattering Theory"
     },
     {
       "number": 7,
-      "name": "Relativistic Quantum Mechanics"
+      "name": "Identical Particles and Second Quantization"
     },
     {
       "number": 8,
-      "name": "Topological Condensed Matter Physics"
+      "name": "Relativistic Quantum Mechanics"
     },
     {
       "number": 9,
-      "name": "Quantum Neural Networks and Machine Learning"
+      "name": "Topological Condensed Matter Physics"
+    },
+    {
+      "number": 10,
+      "name": "Quantum Machine Learning"
     }
   ],
   "labs": [
@@ -131,7 +135,7 @@
     },
     {
       "id": "IC-01-09",
-      "chapter": 1,
+      "chapter": 2,
       "title": "Elementary non-Hermitian eigenvalues",
       "question": "How can a simple non-Hermitian matrix have complex eigenvalues?",
       "observable": "Complex spectrum, eigenvectors, normalization cautions",
@@ -310,61 +314,6 @@
       "page": "labs/IC-03-02/index.html"
     },
     {
-      "id": "IC-03-03",
-      "chapter": 3,
-      "title": "Pure states and statistical mixtures",
-      "question": "Can two different ensembles represent the same density operator?",
-      "observable": "Bloch ball, density matrices, purity",
-      "category": "foundation",
-      "minutes": "5–10",
-      "page": "labs/IC-03-03/index.html"
-    },
-    {
-      "id": "IC-03-04",
-      "chapter": 3,
-      "title": "Entanglement and partial trace",
-      "question": "Why can a pure composite state have a mixed subsystem?",
-      "observable": "Two-qubit state, reduced matrices, entropy and purity",
-      "category": "featured",
-      "minutes": "5–10",
-      "page": "labs/IC-03-04/index.html"
-    },
-    {
-      "id": "IC-03-05",
-      "chapter": 3,
-      "title": "POVM effects versus instruments",
-      "question": "What additional information specifies the postmeasurement state?",
-      "observable": "Effects, Kraus operators, conditioned and average updates",
-      "category": "featured",
-      "minutes": "15–30",
-      "page": "labs/IC-03-05/index.html"
-    },
-    {
-      "id": "IC-03-06",
-      "chapter": 3,
-      "title": "Bell correlations and CHSH",
-      "question": "How does the CHSH value vary with four measurement directions?",
-      "observable": "Correlators, CHSH expression, quantum/classical limits",
-      "category": "featured",
-      "minutes": "15–30",
-      "page": "labs/IC-03-06/index.html"
-    },
-    {
-      "id": "IC-03-07",
-      "chapter": 3,
-      "title": "Teleportation with classical outcomes",
-      "question": "Which conditional correction recovers the unknown input qubit?",
-      "observable": "Bell measurement, outcome, corrected state fidelity",
-      "category": "reading",
-      "minutes": "30–60+",
-      "reading": {
-        "title": "IBM Quantum Learning · quantum teleportation",
-        "url": "https://quantum.cloud.ibm.com/learning/en/courses/basics-of-quantum-information/entanglement-in-action/quantum-teleportation",
-        "task": "Track the four classical measurement outcomes and the corresponding corrective Pauli operator.",
-        "related": "IC-03-04"
-      }
-    },
-    {
       "id": "IC-03-08",
       "chapter": 3,
       "title": "Orbital angular momentum patterns",
@@ -380,8 +329,63 @@
       }
     },
     {
-      "id": "IC-04-01",
+      "id": "IC-03-03",
       "chapter": 4,
+      "title": "Pure states and statistical mixtures",
+      "question": "Can two different ensembles represent the same density operator?",
+      "observable": "Bloch ball, density matrices, purity",
+      "category": "foundation",
+      "minutes": "5–10",
+      "page": "labs/IC-03-03/index.html"
+    },
+    {
+      "id": "IC-03-04",
+      "chapter": 4,
+      "title": "Entanglement and partial trace",
+      "question": "Why can a pure composite state have a mixed subsystem?",
+      "observable": "Two-qubit state, reduced matrices, entropy and purity",
+      "category": "featured",
+      "minutes": "5–10",
+      "page": "labs/IC-03-04/index.html"
+    },
+    {
+      "id": "IC-03-05",
+      "chapter": 4,
+      "title": "POVM effects versus instruments",
+      "question": "What additional information specifies the postmeasurement state?",
+      "observable": "Effects, Kraus operators, conditioned and average updates",
+      "category": "featured",
+      "minutes": "15–30",
+      "page": "labs/IC-03-05/index.html"
+    },
+    {
+      "id": "IC-03-06",
+      "chapter": 4,
+      "title": "Bell correlations and CHSH",
+      "question": "How does the CHSH value vary with four measurement directions?",
+      "observable": "Correlators, CHSH expression, quantum/classical limits",
+      "category": "featured",
+      "minutes": "15–30",
+      "page": "labs/IC-03-06/index.html"
+    },
+    {
+      "id": "IC-03-07",
+      "chapter": 4,
+      "title": "Teleportation with classical outcomes",
+      "question": "Which conditional correction recovers the unknown input qubit?",
+      "observable": "Bell measurement, outcome, corrected state fidelity",
+      "category": "reading",
+      "minutes": "30–60+",
+      "reading": {
+        "title": "IBM Quantum Learning · quantum teleportation",
+        "url": "https://quantum.cloud.ibm.com/learning/en/courses/basics-of-quantum-information/entanglement-in-action/quantum-teleportation",
+        "task": "Track the four classical measurement outcomes and the corresponding corrective Pauli operator.",
+        "related": "IC-03-04"
+      }
+    },
+    {
+      "id": "IC-04-01",
+      "chapter": 5,
       "title": "Avoided crossings and perturbation theory",
       "question": "When does ordinary perturbation theory cease to be accurate?",
       "observable": "Two-level exact eigenvalues and perturbative expansions",
@@ -391,7 +395,7 @@
     },
     {
       "id": "IC-04-02",
-      "chapter": 4,
+      "chapter": 5,
       "title": "Variational energy landscape",
       "question": "How does a trial wavefunction constrain the ground-state energy?",
       "observable": "Rayleigh quotient, trial parameters, exact reference",
@@ -401,7 +405,7 @@
     },
     {
       "id": "IC-04-03",
-      "chapter": 4,
+      "chapter": 5,
       "title": "Driven two-level resonance",
       "question": "How do transition probabilities depend on drive frequency and duration?",
       "observable": "Transition curve, resonance width, finite-time oscillation",
@@ -411,7 +415,7 @@
     },
     {
       "id": "IC-04-04",
-      "chapter": 4,
+      "chapter": 5,
       "title": "Strong-coupling versus weak-coupling views",
       "question": "Which description is reliable as a coupling parameter changes?",
       "observable": "Exact spectrum and approximation error",
@@ -426,7 +430,7 @@
     },
     {
       "id": "IC-04-05",
-      "chapter": 4,
+      "chapter": 5,
       "title": "Interaction-picture ordering",
       "question": "How does the interaction picture reorganize the same dynamics?",
       "observable": "Operators, Dyson terms, expectation consistency",
@@ -441,7 +445,7 @@
     },
     {
       "id": "IC-05-01",
-      "chapter": 5,
+      "chapter": 6,
       "title": "Scattering geometry and momentum transfer",
       "question": "How does scattering angle determine transferred momentum?",
       "observable": "Wave vectors, momentum transfer, differential cross section",
@@ -456,7 +460,7 @@
     },
     {
       "id": "IC-05-02",
-      "chapter": 5,
+      "chapter": 6,
       "title": "Green-function outgoing boundary conditions",
       "question": "How do outgoing and incoming Green functions differ physically?",
       "observable": "Radial waves, asymptotic sign and boundary condition",
@@ -471,7 +475,7 @@
     },
     {
       "id": "IC-05-03",
-      "chapter": 5,
+      "chapter": 6,
       "title": "Lippmann–Schwinger, T matrix and Born regime",
       "question": "How do multiple-scattering corrections determine the reliability of the Born approximation?",
       "observable": "Scattering-series iteration, exact amplitude, first Born error and convergence",
@@ -481,7 +485,7 @@
     },
     {
       "id": "IC-05-04",
-      "chapter": 5,
+      "chapter": 6,
       "title": "Born approximation range",
       "question": "When does the first Born approximation describe scattering accurately?",
       "observable": "Potential strength, exact/numerical and Born amplitudes",
@@ -496,7 +500,7 @@
     },
     {
       "id": "IC-05-05",
-      "chapter": 5,
+      "chapter": 6,
       "title": "Partial-wave interference and unitarity",
       "question": "How do individual phase shifts combine into the total cross section?",
       "observable": "Phase shifts, angular interference, optical theorem checks",
@@ -506,7 +510,7 @@
     },
     {
       "id": "IC-06-01",
-      "chapter": 6,
+      "chapter": 7,
       "title": "Permutation and exchange",
       "question": "What changes when two indistinguishable particles are exchanged?",
       "observable": "Permutation action, eigenvalues, symmetric subspaces",
@@ -516,7 +520,7 @@
     },
     {
       "id": "IC-06-02",
-      "chapter": 6,
+      "chapter": 7,
       "title": "Symmetric and antisymmetric states",
       "question": "How does exchange symmetry shape the two-particle probability density?",
       "observable": "Normalized two-body amplitudes and exchange terms",
@@ -531,7 +535,7 @@
     },
     {
       "id": "IC-06-03",
-      "chapter": 6,
+      "chapter": 7,
       "title": "Bosonic Fock occupation rules",
       "question": "Why does bosonic creation produce a square-root occupation factor?",
       "observable": "Occupation ladder, commutators, normalization",
@@ -541,7 +545,7 @@
     },
     {
       "id": "IC-06-04",
-      "chapter": 6,
+      "chapter": 7,
       "title": "Fermionic creation and ordering signs",
       "question": "Why does exchanging two fermionic creation operators change a sign?",
       "observable": "Bit occupations, parity count, anticommutator identities",
@@ -551,7 +555,7 @@
     },
     {
       "id": "IC-06-05",
-      "chapter": 6,
+      "chapter": 7,
       "title": "One-body operators in Fock space",
       "question": "How does a single-particle matrix become a many-particle operator?",
       "observable": "Matrix elements, occupation transitions, number conservation",
@@ -566,7 +570,7 @@
     },
     {
       "id": "IC-06-06",
-      "chapter": 6,
+      "chapter": 7,
       "title": "Two-body interactions and prefactors",
       "question": "Why does an interacting Hamiltonian contain a factor of one half?",
       "observable": "Four-index matrix elements, exchange, state transitions",
@@ -581,7 +585,7 @@
     },
     {
       "id": "IC-07-01",
-      "chapter": 7,
+      "chapter": 8,
       "title": "From Schrödinger to Pauli",
       "question": "Where does spin enter the Pauli Hamiltonian with electromagnetic coupling?",
       "observable": "Spin magnetic term, operator products, sign checks",
@@ -591,7 +595,7 @@
     },
     {
       "id": "IC-07-02",
-      "chapter": 7,
+      "chapter": 8,
       "title": "Klein–Gordon versus Dirac",
       "question": "Why does linearizing relativistic dispersion require matrix algebra?",
       "observable": "Dispersion, Clifford anticommutators, spinor dimension",
@@ -601,7 +605,7 @@
     },
     {
       "id": "IC-07-03",
-      "chapter": 7,
+      "chapter": 8,
       "title": "Dirac spinor components",
       "question": "How do the components of a free Dirac spinor depend on momentum?",
       "observable": "Positive-energy spinors, component weights, limit",
@@ -616,7 +620,7 @@
     },
     {
       "id": "IC-07-04",
-      "chapter": 7,
+      "chapter": 8,
       "title": "Nonrelativistic Dirac limit",
       "question": "How does the Dirac equation recover a two-component low-energy theory?",
       "observable": "Large/small spinors, Pauli limit, relativistic correction",
@@ -631,7 +635,7 @@
     },
     {
       "id": "IC-08-01",
-      "chapter": 8,
+      "chapter": 9,
       "title": "Bloch bands from a real-space chain",
       "question": "How does translation symmetry turn a lattice model into bands?",
       "observable": "Unit cells, Bloch states, dispersion",
@@ -646,7 +650,7 @@
     },
     {
       "id": "IC-08-02",
-      "chapter": 8,
+      "chapter": 9,
       "title": "SSH bulk, winding and edges",
       "question": "How do hopping amplitudes govern gap closure and topological winding?",
       "observable": "Chain, complex loop, bands, open-boundary eigenstates",
@@ -656,7 +660,7 @@
     },
     {
       "id": "IC-08-03",
-      "chapter": 8,
+      "chapter": 9,
       "title": "SSH boundary termination and symmetry",
       "question": "When do edge states survive a boundary or symmetry perturbation?",
       "observable": "Localization length, edge splitting, boundary spectrum",
@@ -666,7 +670,7 @@
     },
     {
       "id": "IC-08-04",
-      "chapter": 8,
+      "chapter": 9,
       "title": "Zak phase and Berry gauge",
       "question": "Which aspects of the Zak phase depend on gauge and unit cell?",
       "observable": "Bloch eigenvectors, discrete overlaps, phase",
@@ -676,7 +680,7 @@
     },
     {
       "id": "IC-08-05",
-      "chapter": 8,
+      "chapter": 9,
       "title": "Two-dimensional Berry curvature",
       "question": "What is the momentum-space distribution of Berry curvature?",
       "observable": "Band eigenvectors, curvature map, surface integral",
@@ -691,7 +695,7 @@
     },
     {
       "id": "IC-08-06",
-      "chapter": 8,
+      "chapter": 9,
       "title": "Chern insulator phase diagram",
       "question": "How does a gap-closing point change a Chern number?",
       "observable": "Qi–Wu–Zhang spectrum, mass tuning, integer phases",
@@ -701,7 +705,7 @@
     },
     {
       "id": "IC-08-07",
-      "chapter": 8,
+      "chapter": 9,
       "title": "Thouless pumping over a cycle",
       "question": "How does a closed adiabatic cycle transport quantized charge?",
       "observable": "Pump path, polarization, integrated Berry curvature",
@@ -711,7 +715,7 @@
     },
     {
       "id": "IC-09-01",
-      "chapter": 9,
+      "chapter": 10,
       "title": "Parameterized quantum circuit output",
       "question": "How do rotation parameters turn measurements into model predictions?",
       "observable": "Circuit, Bloch vector, expectation value",
@@ -721,7 +725,7 @@
     },
     {
       "id": "IC-09-02",
-      "chapter": 9,
+      "chapter": 10,
       "title": "Data encoding and decision boundaries",
       "question": "How does the input encoding determine the functions a circuit can express?",
       "observable": "Encoded input, feature curves, classifier response",
@@ -736,7 +740,7 @@
     },
     {
       "id": "IC-09-03",
-      "chapter": 9,
+      "chapter": 10,
       "title": "Parameter-shift training",
       "question": "Can a quantum circuit be trained using shifted expectation values?",
       "observable": "Gradient identity, measured outputs, loss and updates",
@@ -746,7 +750,7 @@
     },
     {
       "id": "IC-09-04",
-      "chapter": 9,
+      "chapter": 10,
       "title": "Finite shots and training noise",
       "question": "How do shot counts affect gradient uncertainty and training?",
       "observable": "Sample statistics, loss trajectories, confidence range",
@@ -761,7 +765,7 @@
     },
     {
       "id": "IC-09-05",
-      "chapter": 9,
+      "chapter": 10,
       "title": "Quantum kernel geometry",
       "question": "How do quantum feature states define a kernel matrix?",
       "observable": "State overlaps, Gram matrix, eigenvalues",
@@ -771,7 +775,7 @@
     },
     {
       "id": "IC-09-06",
-      "chapter": 9,
+      "chapter": 10,
       "title": "Trainability and gradient concentration",
       "question": "How does training difficulty change with a circuit's structure and size?",
       "observable": "Gradient variance, cost locality, system size",
@@ -781,7 +785,7 @@
     },
     {
       "id": "IC-09-07",
-      "chapter": 9,
+      "chapter": 10,
       "title": "One- and two-qubit worked learning models",
       "question": "What actually changes when entangling gates are added to a trainable model?",
       "observable": "Decision surface, loss landscape, matched baseline",

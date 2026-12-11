@@ -34,7 +34,7 @@ async function init(){
  try{
   const request=await fetch("catalog.json");if(!request.ok)throw Error("Catalog unavailable");
   catalog=await request.json();
-  status.textContent="Interactive investigations · Nine chapters";
+  status.textContent="Interactive investigations · "+catalog.chapters.length+" chapters";
   for(const ch of catalog.chapters){const option=element("option","","Chapter "+ch.number+" — "+ch.name);option.value=String(ch.number);chapterSelect.append(option);}
   [chapterSelect,search,collection].forEach(x=>x.addEventListener("input",render));
   render();
