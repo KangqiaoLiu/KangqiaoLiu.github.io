@@ -23,7 +23,7 @@ assert pdf.is_file() and pdf.stat().st_size > 500_000, "Missing or undersized PD
 assert pdf.open("rb").read(5) == b"%PDF-", "Invalid PDF file signature"
 catalog = json.loads((companion/"catalog.json").read_text(encoding="utf-8"))
 labs = catalog["labs"]
-assert len(catalog["chapters"]) == 9
+assert len(catalog["chapters"]) == 10
 assert sum(item.get("category")=="featured" for item in labs) == 27
 assert sum(item.get("category")=="foundation" for item in labs) == 8
 assert sum(bool(item.get("page")) for item in labs) == 35
