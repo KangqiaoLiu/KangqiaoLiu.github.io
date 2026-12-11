@@ -24,7 +24,7 @@ author_profile: true
     
         <div class="project-card__content">
           <p class="project-card__scope">
-            <strong>我的贡献（问题提出者）：</strong> 提出六项原创物理学开放问题，经文献与复现核查后全部于 2026 年 12 月 7 日正式接收（6/6），获永久编号 PC-90007 至 PC-90012 及问题提出者署名确认。
+            <strong>我的贡献（问题提出者）：</strong> 提出七项原创物理学开放问题，经文献与复现核查后于 2026 年 12 月 7 日及 11 日全部正式接收（7/7），获永久编号 PC-90007 至 PC-90012、PC-90022 及问题提出者署名确认。
           </p>
           <ul class="project-card__features physics-commons-problems">
             <li><a href="https://github.com/OpenRSI-Foundation/physics-commons/issues/296" target="_blank" rel="noopener"><strong>PC-90007</strong></a> · 受监测费米子系统中纯化与电荷锐化时间尺度的分离 <a class="pc-decision" href="https://github.com/OpenRSI-Foundation/physics-commons/issues/296#issuecomment-7477903486" target="_blank" rel="noopener">接收 ↗</a></li>
@@ -33,6 +33,7 @@ author_profile: true
             <li><a href="https://github.com/OpenRSI-Foundation/physics-commons/issues/299" target="_blank" rel="noopener"><strong>PC-90010</strong></a> · 普适 Kondo 交叉区的相干输运热力学不确定性关系 <a class="pc-decision" href="https://github.com/OpenRSI-Foundation/physics-commons/issues/299#issuecomment-7477917891" target="_blank" rel="noopener">接收 ↗</a></li>
             <li><a href="https://github.com/OpenRSI-Foundation/physics-commons/issues/300" target="_blank" rel="noopener"><strong>PC-90011</strong></a> · 受监测随机量子线路中广延纠缠的后选择代价 <a class="pc-decision" href="https://github.com/OpenRSI-Foundation/physics-commons/issues/300#issuecomment-7477922299" target="_blank" rel="noopener">接收 ↗</a></li>
             <li><a href="https://github.com/OpenRSI-Foundation/physics-commons/issues/301" target="_blank" rel="noopener"><strong>PC-90012</strong></a> · 简并参量振荡器中 Homodyne 反馈光子生成的弱泵浦渐近行为 <a class="pc-decision" href="https://github.com/OpenRSI-Foundation/physics-commons/issues/301#issuecomment-7479505003" target="_blank" rel="noopener">接收 ↗</a></li>
+            <li><a href="https://github.com/OpenRSI-Foundation/physics-commons/issues/506" target="_blank" rel="noopener"><strong>PC-90022</strong></a> · 准周期 Heisenberg 链中有限热化区域能否消除体区自旋记忆 <a class="pc-decision" href="https://github.com/OpenRSI-Foundation/physics-commons/issues/506#issuecomment-7617718946" target="_blank" rel="noopener">接收 ↗</a></li>
           </ul>
           <p class="project-card__scope" id="physics-commons-solutions">
             <strong>我的贡献（解答者）：</strong> 为开放物理学问题提供解析推导、数值验证与形式化证明。已接收解答：4 项。
