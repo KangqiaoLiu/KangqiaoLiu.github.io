@@ -1,7 +1,7 @@
 openphysics_bench:
   tags: ["ai"]
   image: "/assets/images/publications/openphysics-bench.jpg"
-  optional_image: true
+  pdf: "/publications/2612.18501v1.pdf"
   alt_en: "OpenPhysics-Bench overview: research landscape, evaluation protocol, and graded research milestones (Figure 1)"
   alt_zh: "OpenPhysics-Bench 概览：科研任务分布、评测流程与分级研究里程碑（图 1）"
   summary_en: >-

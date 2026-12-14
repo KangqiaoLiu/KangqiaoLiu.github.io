@@ -72,25 +72,9 @@ def crop_box(points: tuple[int, int, int, int]) -> tuple[int, int, int, int]:
 
 def generate_openphysics_bench(temp_dir: Path) -> None:
     # Figure 1 is at the top of page 2, immediately above its caption.
-    # The PDF is optional until it is added to the publications collection.
-    pdf = next((PDF_DIR / name for name in ("2612.18501v1.pdf", "2612.18501.pdf") if (PDF_DIR / name).exists()), None)
-    if pdf is None:
-        # Before the local PDF is added, try the public arXiv PDF in a
-        # temporary directory. Do not add the paper PDF to the repository.
-        if (OUTPUT_DIR / "openphysics-bench.jpg").exists():
-            return
-        import urllib.request
-        pdf = temp_dir / "2612.18501v1.pdf"
-        try:
-            request = urllib.request.Request("https://arxiv.org/pdf/2612.18501v1", headers={"User-Agent": "KangqiaoLiu-publication-thumbnail/1.0"})
-            with urllib.request.urlopen(request, timeout=25) as response, pdf.open("wb") as output:
-                shutil.copyfileobj(response, output)
-            with pdf.open("rb") as source:
-                if source.read(5) != b"%PDF-":
-                    raise ValueError("arXiv response is not a PDF")
-        except (OSError, ValueError) as exc:
-            print(f"OpenPhysics-Bench: arXiv PDF unavailable ({exc}); thumbnail not generated")
-            return
+    pdf = PDF_DIR / "2612.18501v1.pdf"
+    if not pdf.exists():
+        raise FileNotFoundError(pdf)
     require("pdftotext")
     xml = subprocess.check_output(["pdftotext", "-f", "2", "-l", "2", "-bbox-layout", str(pdf), "-"])
     page = ET.fromstring(xml).find(".//{*}page")
