@@ -14,6 +14,7 @@ redirect_from:
 ## **未经同行评审**
 1. {% include publication-tags.html id="openphysics_bench" lang="zh" %} <span id="openphysics-bench-paper"></span> Yixiong Chen et al. (including **Kangqiao Liu**)<br />
   *OpenPhysics-Bench: Measuring Autonomous AI Research at the Frontier of Physics*<br />
+  [媒体报道](https://scienceunderway.com/articles/gpt-6-2-and-claude-agents-push-past-known-results-on-open-physics-problems)（Science Underway）<br />
   [[arXiv:2612.18501]](https://arxiv.org/abs/2612.18501) (2026.12.11). <a href="https://github.com/OpenRSI-Foundation/openphysics-bench" class="btn btn--small" target="_blank" rel="noopener">code</a> <a href="{{ '/projects_zh/' | relative_url }}#openphysics-bench" class="btn btn--small">项目</a> <a href="{{ '/research_zh/' | relative_url }}#openphysics-bench-research" class="btn btn--small">研究方向</a>{% include publication-feature.html id="openphysics_bench" lang="zh" %}
 2. {% include publication-tags.html id="collective_engine" lang="zh" %} **Kangqiao Liu**, Jie Gu, and Deyou Chen<br />
   *Collective advantage from a minimal record in a quantum information engine*<br />
