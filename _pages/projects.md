@@ -62,7 +62,7 @@ author_profile: true
             <span class="project-card__category">Scientific AI · Benchmark · Reviewing expert · 2026.12</span>
           </div>
           <h3 class="project-card__title">OpenPhysics-Bench</h3>
-          <p class="project-card__lede">An OpenRSI Foundation benchmark for research-level physics AI, using published results, executable checkers, and machine-checked proofs to evaluate scientific reasoning.</p>
+          <p class="project-card__lede">OpenPhysics-Bench evaluates autonomous AI research on 50 tasks across seven physics subdomains, including 41 open problems, using literature-based research milestones and programmatic verification. Across 1,200 runs with 20 agent configurations, agents advanced existing results on 30 open problems and produced 35 independently verified new scientific results.</p>
         </div>
     
         <div class="project-card__content">
@@ -78,6 +78,8 @@ author_profile: true
         </div>
     
         <div class="project-card__actions">
+          <a class="ai-button" href="{{ '/publications/' | relative_url }}#openphysics-bench-paper">Publication <span aria-hidden="true">↗</span></a>
+          <a class="ai-button" href="{{ '/research/' | relative_url }}#openphysics-bench-research">Research <span aria-hidden="true">↗</span></a>
           <a class="ai-button ai-button--primary" href="https://openrsi.foundation/openrsi-physics/" target="_blank" rel="noopener">
             Project website <span aria-hidden="true">↗</span>
           </a>

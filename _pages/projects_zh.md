@@ -62,7 +62,7 @@ author_profile: true
             <span class="project-card__category">科学智能 · 基准评测 · 审核专家 · 2026.12</span>
           </div>
           <h3 class="project-card__title">OpenPhysics-Bench</h3>
-          <p class="project-card__lede">OpenRSI Foundation 的研究级物理 AI 评测基准，使用可执行验证程序、已发表结果和机器验证证明评估智能体的科学推理能力。</p>
+          <p class="project-card__lede">OpenPhysics-Bench 通过基于文献的研究里程碑与程序化验证，评测 AI 智能体在七个物理子领域的 50 项科研任务（含 41 个开放问题）中的自主科研能力。20 种智能体配置的 1,200 次实验在 30 个开放问题上推进了已有成果，并产生 35 项经独立核查的新科学结果。</p>
         </div>
     
         <div class="project-card__content">
@@ -78,6 +78,8 @@ author_profile: true
         </div>
     
         <div class="project-card__actions">
+          <a class="ai-button" href="{{ '/publications_zh/' | relative_url }}#openphysics-bench-paper">论文 <span aria-hidden="true">↗</span></a>
+          <a class="ai-button" href="{{ '/research_zh/' | relative_url }}#openphysics-bench-research">研究方向 <span aria-hidden="true">↗</span></a>
           <a class="ai-button ai-button--primary" href="https://openrsi.foundation/openrsi-physics/" target="_blank" rel="noopener">
             项目官网 <span aria-hidden="true">↗</span>
           </a>

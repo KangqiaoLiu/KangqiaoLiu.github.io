@@ -10,9 +10,10 @@ from __future__ import annotations
 import shutil
 import subprocess
 import tempfile
+import xml.etree.ElementTree as ET
 from pathlib import Path
 
-from PIL import Image
+from PIL import Image, ImageChops
 
 ROOT = Path(__file__).resolve().parents[1]
 PDF_DIR = ROOT / "_publications"
@@ -69,12 +70,50 @@ def crop_box(points: tuple[int, int, int, int]) -> tuple[int, int, int, int]:
     return tuple(round(value * SCALE) for value in (x0, y0, x1, y1))
 
 
+def generate_openphysics_bench(temp_dir: Path) -> None:
+    # Figure 1 is at the top of page 2, immediately above its caption.
+    # The PDF is optional until it is added to the publications collection.
+    pdf = next((PDF_DIR / name for name in ("2612.18501v1.pdf", "2612.18501.pdf") if (PDF_DIR / name).exists()), None)
+    if pdf is None:
+        return
+    require("pdftotext")
+    xml = subprocess.check_output(["pdftotext", "-f", "2", "-l", "2", "-bbox-layout", str(pdf), "-"])
+    page = ET.fromstring(xml).find(".//{*}page")
+    if page is None:
+        print("OpenPhysics-Bench: could not locate page 2; thumbnail not generated")
+        return
+    caption = None
+    for line in page.findall(".//{*}line"):
+        words = " ".join((word.text or "") for word in line.findall("{*}word"))
+        if words.startswith(("Figure 1 ", "Figure 1.", "Figure 1:")):
+            caption = float(line.attrib["yMin"])
+            break
+    if caption is None or caption <= 0:
+        print("OpenPhysics-Bench: Figure 1 caption not found; thumbnail not generated")
+        return
+    page_png = render_page(pdf, 2, temp_dir / "openphysics-bench")
+    with Image.open(page_png) as page_image:
+        # Exclude the caption and all following article text; trim paper margins.
+        figure = page_image.convert("RGB").crop((0, 0, page_image.width, max(1, round((caption - 3) * SCALE))))
+        diff = ImageChops.difference(figure, Image.new("RGB", figure.size, "white"))
+        bounds = diff.point(lambda x: 255 if x > 18 else 0).getbbox()
+        if bounds:
+            x0, y0, x1, y1 = bounds
+            pad = 8
+            figure = figure.crop((max(0, x0-pad), max(0, y0-pad), min(figure.width, x1+pad), min(figure.height, y1+pad)))
+        figure.thumbnail((900, 600), Image.Resampling.LANCZOS)
+        output = OUTPUT_DIR / "openphysics-bench.jpg"
+        figure.save(output, "JPEG", quality=84, optimize=True, progressive=True, subsampling="4:2:0")
+        print(f"generated {output.relative_to(ROOT)} ({figure.width}x{figure.height})")
+
+
 def main() -> None:
     require("pdftoppm")
     OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
 
     with tempfile.TemporaryDirectory(prefix="publication-thumbnails-") as temp:
         temp_dir = Path(temp)
+        generate_openphysics_bench(temp_dir)
         for slug, (filename, page, points) in FIGURES.items():
             pdf = PDF_DIR / filename
             if not pdf.exists():

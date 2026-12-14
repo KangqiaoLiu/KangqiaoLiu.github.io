@@ -12,13 +12,16 @@ redirect_from:
 [Google Scholar](https://scholar.google.com/citations?user=utIJkHcAAAAJ&hl=en) · [ResearchGate](https://www.researchgate.net/profile/Kangqiao-Liu) · \* 共同贡献
 
 ## **未经同行评审**
-1. {% include publication-tags.html id="collective_engine" lang="zh" %} **Kangqiao Liu**, Jie Gu, and Deyou Chen<br />
+1. {% include publication-tags.html id="openphysics_bench" lang="zh" %} <span id="openphysics-bench-paper"></span> Yixiong Chen et al. (including **Kangqiao Liu**)<br />
+  *OpenPhysics-Bench: Measuring Autonomous AI Research at the Frontier of Physics*<br />
+  [[arXiv:2612.18501]](https://arxiv.org/abs/2612.18501) (2026.12.11). <a href="https://github.com/OpenRSI-Foundation/openphysics-bench" class="btn btn--small" target="_blank" rel="noopener">code</a> <a href="{{ '/projects_zh/' | relative_url }}#openphysics-bench" class="btn btn--small">项目</a> <a href="{{ '/research_zh/' | relative_url }}#openphysics-bench-research" class="btn btn--small">研究方向</a>{% include publication-feature.html id="openphysics_bench" lang="zh" %}
+2. {% include publication-tags.html id="collective_engine" lang="zh" %} **Kangqiao Liu**, Jie Gu, and Deyou Chen<br />
   *Collective advantage from a minimal record in a quantum information engine*<br />
   [[arXiv:2609.24558]](https://arxiv.org/abs/2609.24558) (2026.09.21). <a href="{{ '/publications/2609.24558v1.pdf' | relative_url }}" class="btn btn--small" target="_blank" rel="noopener">PDF</a>{% include publication-feature.html id="collective_engine" lang="zh" %}
-2. {% include publication-tags.html id="gravity_blackbounce" lang="zh" %} Deyou Chen, Lifang Li, Chuang Yang, and **Kangqiao Liu**<br />
+3. {% include publication-tags.html id="gravity_blackbounce" lang="zh" %} Deyou Chen, Lifang Li, Chuang Yang, and **Kangqiao Liu**<br />
   *Horizon–orbit scale competition underlying chaos bound violation for spinning particles*<br />
   [[arXiv:2609.18143]](https://arxiv.org/abs/2609.18143) (2026.09.16). <a href="{{ '/publications/2609.18143v3.pdf' | relative_url }}" class="btn btn--small" target="_blank" rel="noopener">PDF</a>{% include publication-feature.html id="gravity_blackbounce" lang="zh" %}
-3. {% include publication-tags.html id="qrac" lang="zh" %} **Kangqiao Liu**<br />
+4. {% include publication-tags.html id="qrac" lang="zh" %} **Kangqiao Liu**<br />
   *Classical codes violate the conjectured square-root bound for quantum random access codes*<br />
   [[arXiv:2607.15617]](https://arxiv.org/abs/2607.15617) (2026.07.20). <a href="{{ '/publications/qrac_counterexample.pdf' | relative_url }}" class="btn btn--small" target="_blank" rel="noopener">PDF</a>{% include publication-feature.html id="qrac" lang="zh" %}
 

@@ -70,7 +70,7 @@ redirect_from:
   * **Conference**: NeurIPS, ICLR, ICML, AISTATS
 
 * [OpenRSI-Physics](https://openrsi.foundation/openrsi-physics/) (2026)
-  * Reviewing expert, [OpenPhysics-Bench](https://openrsi.foundation/openrsi-physics/) (2026)
+  * Reviewing expert, [OpenPhysics-Bench](https://openrsi.foundation/openrsi-physics/) (2026) [[arXiv:2612.18501]](https://arxiv.org/abs/2612.18501)
     * Public setup reviews: [quantum adiabatic theorem](https://openrsi.foundation/openrsi-physics/#task-lean-adiabatic-theorem) and [steady-state thermodynamic uncertainty relation](https://openrsi.foundation/openrsi-physics/#task-lean-tur-steady-state).
 
   * Problem proposer and solver, [Physics Commons](https://openrsi.foundation/openrsi-physics/#commons) (2026.12)

@@ -10,6 +10,7 @@ redirect_from:
 {% include base_path %}
 
 * <strong id="artificial-intelligence">人工智能</strong>
+  * <span id="openphysics-bench-research"></span> 我们提出了面向物理前沿问题的**自主 AI 科研评测基准（OpenPhysics-Bench）**，通过文献参照、分级研究里程碑和程序化验证评估科研进展。在 50 项任务、1,200 次自主科研实验中，AI 智能体在 41 个开放问题中的 30 个上超越已有成果，并产生 35 项经独立核查的新科学结果。作为审核专家，我参与了量子绝热定理与稳态热力学不确定性关系的 Lean 4 任务审核。[[arXiv:2612.18501]](https://arxiv.org/abs/2612.18501) [[论文]]({{ '/publications_zh/' | relative_url }}#openphysics-bench-paper) [[项目]]({{ '/projects_zh/' | relative_url }}#openphysics-bench)
   * 我建立了有限步长 SGD 的精确**单步对称性缺陷（one-step symmetry defect）**，统一对称性漂移中的噪声项与平方梯度项，并证明了多时刻 Markov 响应关系。在两项近抵消区域，仅考虑噪声的扩散近似会误判漂移和轨道控制效果；基于观测漂移的反馈则能抑制神经网络训练中的对称轨道偏移。[[AAAI-27]](https://arxiv.org/abs/2612.06810)
   * 对局部极小值附近的 minibatch SGD，我们推导了**稳态分布**并发现了**幂律逃逸率**。[[ICML 2022 Spotlight]](https://proceedings.mlr.press/v162/mori22a.html)
   * 我们解析研究了离散时间 SGD 中**小批量噪声（minibatch noise）的基本性质**。[[ICLR 2022 Spotlight]](https://openreview.net/forum?id=uorVGbWV5sw)

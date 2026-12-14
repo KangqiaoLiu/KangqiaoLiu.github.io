@@ -45,6 +45,11 @@ Takashi Mori, Liu Ziyin, **Kangqiao Liu**, and Masahito Ueda
 Derived the stationary distribution around local minima and identified power-law escape dynamics for minibatch SGD, linking optimization escape to the loss-dependent structure of stochastic noise.  
 [[paper]](https://proceedings.mlr.press/v162/mori22a.html) [[arXiv]](https://arxiv.org/abs/2105.09557)
 
+**OpenPhysics-Bench: Measuring Autonomous AI Research at the Frontier of Physics** · **2026 preprint**  
+Yixiong Chen et al. (including **Kangqiao Liu**, expert reviewer)  
+OpenPhysics-Bench evaluates autonomous AI research on 50 tasks across seven physics subdomains, including 41 open problems, using literature-based research milestones and programmatic verification. Across 1,200 runs with 20 agent configurations, agents advanced existing results on 30 open problems and produced 35 independently verified new scientific results.  
+[[arXiv]](https://arxiv.org/abs/2612.18501) [[code]](https://github.com/OpenRSI-Foundation/openphysics-bench) [[project]]({{ '/projects/' | relative_url }}#openphysics-bench)
+
 ## Scientific AI and open data projects
 
 - **[OpenRSI-Physics](https://openrsi.foundation/openrsi-physics/) (2026)**

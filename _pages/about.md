@@ -153,13 +153,12 @@ redirect_from:
               <span class="ai-card__index">SCIENTIFIC AI · REVIEWING EXPERT</span>
               <h4>OpenPhysics-Bench</h4>
               <p>
-                A benchmark for AI agents on research-level physics problems, with executable checkers
-                and formal proofs. Reviewed the quantum adiabatic theorem and steady-state
-                thermodynamic uncertainty relation tasks; both signed reports are public.
+                A benchmark of 50 physics research tasks, including 41 open problems. Across 1,200 autonomous runs, agents advanced existing results on 30 open problems and produced 35 independently verified new scientific results. Reviewed two Lean 4 tasks; both signed reports are public.
               </p>
     
               <div class="ai-project-feature__actions">
                 <a class="ai-button ai-button--primary" href="{{ '/projects/' | relative_url }}#openphysics-bench">Project and contributions →</a>
+                <a class="ai-button" href="{{ '/publications/' | relative_url }}#openphysics-bench-paper">Publication →</a>
                 <a class="ai-button" href="https://openrsi.foundation/openrsi-physics/" target="_blank" rel="noopener">Project website ↗</a>
               </div>
             </section>

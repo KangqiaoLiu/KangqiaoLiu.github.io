@@ -1,3 +1,14 @@
+openphysics_bench:
+  tags: ["ai"]
+  image: "/assets/images/publications/openphysics-bench.jpg"
+  optional_image: true
+  alt_en: "OpenPhysics-Bench overview: research landscape, evaluation protocol, and graded research milestones (Figure 1)"
+  alt_zh: "OpenPhysics-Bench 概览：科研任务分布、评测流程与分级研究里程碑（图 1）"
+  summary_en: >-
+    OpenPhysics-Bench evaluates autonomous AI research on 50 tasks across seven physics subdomains, including 41 open problems, using literature-based research milestones and programmatic verification. Across 1,200 runs with 20 agent configurations, agents advanced existing results on 30 open problems and produced 35 independently verified new scientific results.
+  summary_zh: >-
+    OpenPhysics-Bench 通过基于文献的研究里程碑与程序化验证，评测 AI 智能体在七个物理子领域的 50 项科研任务（含 41 个开放问题）中的自主科研能力。20 种智能体配置的 1,200 次实验在 30 个开放问题上推进了已有成果，并产生 35 项经独立核查的新科学结果。
+
 oscillation_relaxation:
   tags: ["stoch.therm"]
   image: "/assets/images/publications/oscillation-relaxation.jpg"

@@ -69,7 +69,7 @@ redirect_from:
   * **会议**: NeurIPS, ICLR, ICML, AISTATS
 
 * [OpenRSI-Physics](https://openrsi.foundation/openrsi-physics/) (2026)
-  * [OpenPhysics-Bench](https://openrsi.foundation/openrsi-physics/) 审核专家（2026 年）
+  * [OpenPhysics-Bench](https://openrsi.foundation/openrsi-physics/) 审核专家（2026 年） [[arXiv:2612.18501]](https://arxiv.org/abs/2612.18501)
     * 公开审核：[量子绝热定理](https://openrsi.foundation/openrsi-physics/#task-lean-adiabatic-theorem)、[稳态热力学不确定性关系](https://openrsi.foundation/openrsi-physics/#task-lean-tur-steady-state)的形式化任务设定。
 
   * [Physics Commons](https://openrsi.foundation/openrsi-physics/#commons) 问题提出者与解答者（2026.12）
