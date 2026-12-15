@@ -24,7 +24,7 @@ author_profile: true
     
         <div class="project-card__content">
           <p class="project-card__scope">
-            <strong>My contribution (problem proposer):</strong> Proposed ten original open physics problems, all formally accepted on December 7, 11, and 15, 2026 (10/10), with permanent IDs PC-90007 through PC-90012, PC-90022, PC-90062, PC-90063, and PC-90064 and confirmed proposer credit.
+            <strong>My contribution (problem proposer):</strong> Proposed eleven original open physics problems, all formally accepted on December 7, 11, and 15, 2026 (11/11), with permanent IDs PC-90007 through PC-90012, PC-90022, PC-90062, PC-90063, PC-90064, and PC-90065 and confirmed proposer credit.
           </p>
           <ul class="project-card__features physics-commons-problems">
             <li><a href="https://openrsi.foundation/openrsi-physics/#commons/p/PC-090007" target="_blank" rel="noopener"><strong>PC-90007</strong></a> · Separation of purification and charge-sharpening time scales in monitored fermions <a class="pc-decision" href="https://github.com/OpenRSI-Foundation/physics-commons/issues/296#issuecomment-7477903486" target="_blank" rel="noopener">Accepted ↗</a></li>
@@ -37,6 +37,7 @@ author_profile: true
             <li><a href="https://openrsi.foundation/openrsi-physics/#commons/p/PC-090062" target="_blank" rel="noopener"><strong>PC-90062</strong></a> · Does the soft edge of the entanglement spectrum equilibrate at linear circuit depth? <a class="pc-decision" href="https://github.com/OpenRSI-Foundation/physics-commons/issues/996#issuecomment-7719830222" target="_blank" rel="noopener">Accepted ↗</a></li>
             <li><a href="https://openrsi.foundation/openrsi-physics/#commons/p/PC-090063" target="_blank" rel="noopener"><strong>PC-90063</strong></a> · Can measurement feedback preserve an unknown Gibbs state beyond the heating time? <a class="pc-decision" href="https://github.com/OpenRSI-Foundation/physics-commons/issues/1004#issuecomment-7720540138" target="_blank" rel="noopener">Accepted ↗</a></li>
             <li><a href="https://openrsi.foundation/openrsi-physics/#commons/p/PC-090064" target="_blank" rel="noopener"><strong>PC-90064</strong></a> · Can finite snapshots detect unavoidable hidden dissipation? <a class="pc-decision" href="https://github.com/OpenRSI-Foundation/physics-commons/issues/1009#issuecomment-7721244979" target="_blank" rel="noopener">Accepted ↗</a></li>
+            <li><a href="https://openrsi.foundation/openrsi-physics/#commons/p/PC-090065" target="_blank" rel="noopener"><strong>PC-90065</strong></a> · How long must a growing population remember a Markov environment? <a class="pc-decision" href="https://github.com/OpenRSI-Foundation/physics-commons/issues/1013#issuecomment-7722608584" target="_blank" rel="noopener">Accepted ↗</a></li>
           </ul>
           <p class="project-card__scope" id="physics-commons-solutions">
             <strong>My contribution (solver):</strong> Developed analytical results, numerical verification, and formal proofs for open physics problems. Accepted solutions: 7.
