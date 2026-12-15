@@ -24,7 +24,7 @@ author_profile: true
     
         <div class="project-card__content">
           <p class="project-card__scope">
-            <strong>My contribution (problem proposer):</strong> Proposed seven original open physics problems, all formally accepted on December 7 and 11, 2026 (7/7), following literature and reproduction checks, with permanent IDs PC-90007 through PC-90012 and PC-90022 and confirmed proposer credit.
+            <strong>My contribution (problem proposer):</strong> Proposed eight original open physics problems, all formally accepted on December 7, 11, and 15, 2026 (8/8), with permanent IDs PC-90007 through PC-90012, PC-90022, and PC-90062 and confirmed proposer credit.
           </p>
           <ul class="project-card__features physics-commons-problems">
             <li><a href="https://openrsi.foundation/openrsi-physics/#commons/p/PC-090007" target="_blank" rel="noopener"><strong>PC-90007</strong></a> · Separation of purification and charge-sharpening time scales in monitored fermions <a class="pc-decision" href="https://github.com/OpenRSI-Foundation/physics-commons/issues/296#issuecomment-7477903486" target="_blank" rel="noopener">Accepted ↗</a></li>
@@ -34,6 +34,7 @@ author_profile: true
             <li><a href="https://openrsi.foundation/openrsi-physics/#commons/p/PC-090011" target="_blank" rel="noopener"><strong>PC-90011</strong></a> · Postselection cost of extensive entanglement in monitored random quantum circuits <a class="pc-decision" href="https://github.com/OpenRSI-Foundation/physics-commons/issues/300#issuecomment-7477922299" target="_blank" rel="noopener">Accepted ↗</a></li>
             <li><a href="https://openrsi.foundation/openrsi-physics/#commons/p/PC-090012" target="_blank" rel="noopener"><strong>PC-90012</strong></a> · Weak-pump photon generation with homodyne feedback in a degenerate parametric oscillator <a class="pc-decision" href="https://github.com/OpenRSI-Foundation/physics-commons/issues/301#issuecomment-7479505003" target="_blank" rel="noopener">Accepted ↗</a></li>
             <li><a href="https://openrsi.foundation/openrsi-physics/#commons/p/PC-090022" target="_blank" rel="noopener"><strong>PC-90022</strong></a> · Can a finite thermal inclusion erase bulk spin memory in a quasiperiodic Heisenberg chain? <a class="pc-decision" href="https://github.com/OpenRSI-Foundation/physics-commons/issues/506#issuecomment-7617718946" target="_blank" rel="noopener">Accepted ↗</a></li>
+            <li><a href="https://openrsi.foundation/openrsi-physics/#commons/p/PC-090062" target="_blank" rel="noopener"><strong>PC-90062</strong></a> · Does the soft edge of the entanglement spectrum equilibrate at linear circuit depth? <a class="pc-decision" href="https://github.com/OpenRSI-Foundation/physics-commons/issues/996#issuecomment-7719830222" target="_blank" rel="noopener">Accepted ↗</a></li>
           </ul>
           <p class="project-card__scope" id="physics-commons-solutions">
             <strong>My contribution (solver):</strong> Developed analytical results, numerical verification, and formal proofs for open physics problems. Accepted solutions: 7.
