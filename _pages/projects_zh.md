@@ -24,7 +24,7 @@ author_profile: true
     
         <div class="project-card__content">
           <p class="project-card__scope">
-            <strong>我的贡献（问题提出者）：</strong> 提出九项原创物理学开放问题，于 2026 年 12 月 7 日、11 日及 15 日全部正式接收（9/9），获永久编号 PC-90007 至 PC-90012、PC-90022、PC-90062、PC-90063 及问题提出者署名确认。
+            <strong>我的贡献（问题提出者）：</strong> 提出十项原创物理学开放问题，于 2026 年 12 月 7 日、11 日及 15 日全部正式接收（10/10），获永久编号 PC-90007 至 PC-90012、PC-90022、PC-90062、PC-90063、PC-90064 及问题提出者署名确认。
           </p>
           <ul class="project-card__features physics-commons-problems">
             <li><a href="https://openrsi.foundation/openrsi-physics/#commons/p/PC-090007" target="_blank" rel="noopener"><strong>PC-90007</strong></a> · 受监测费米子系统中纯化与电荷锐化时间尺度的分离 <a class="pc-decision" href="https://github.com/OpenRSI-Foundation/physics-commons/issues/296#issuecomment-7477903486" target="_blank" rel="noopener">接收 ↗</a></li>
@@ -36,6 +36,7 @@ author_profile: true
             <li><a href="https://openrsi.foundation/openrsi-physics/#commons/p/PC-090022" target="_blank" rel="noopener"><strong>PC-90022</strong></a> · 准周期 Heisenberg 链中有限热化区域能否消除体区自旋记忆 <a class="pc-decision" href="https://github.com/OpenRSI-Foundation/physics-commons/issues/506#issuecomment-7617718946" target="_blank" rel="noopener">接收 ↗</a></li>
             <li><a href="https://openrsi.foundation/openrsi-physics/#commons/p/PC-090062" target="_blank" rel="noopener"><strong>PC-90062</strong></a> · 纠缠谱的软边缘能否在线性量子线路深度下达到平衡？ <a class="pc-decision" href="https://github.com/OpenRSI-Foundation/physics-commons/issues/996#issuecomment-7719830222" target="_blank" rel="noopener">接收 ↗</a></li>
             <li><a href="https://openrsi.foundation/openrsi-physics/#commons/p/PC-090063" target="_blank" rel="noopener"><strong>PC-90063</strong></a> · 测量反馈能否使未知 Gibbs 态的保持时间超过加热时间？ <a class="pc-decision" href="https://github.com/OpenRSI-Foundation/physics-commons/issues/1004#issuecomment-7720540138" target="_blank" rel="noopener">接收 ↗</a></li>
+            <li><a href="https://openrsi.foundation/openrsi-physics/#commons/p/PC-090064" target="_blank" rel="noopener"><strong>PC-90064</strong></a> · 有限次快照观测能否检测不可避免的隐藏耗散？ <a class="pc-decision" href="https://github.com/OpenRSI-Foundation/physics-commons/issues/1009#issuecomment-7721244979" target="_blank" rel="noopener">接收 ↗</a></li>
           </ul>
           <p class="project-card__scope" id="physics-commons-solutions">
             <strong>我的贡献（解答者）：</strong> 为开放物理学问题提供解析推导、数值验证与形式化证明。已接收解答：7 项。
