@@ -27,12 +27,12 @@ redirect_from:
   [[arXiv:2607.15617]](https://arxiv.org/abs/2607.15617) (2026.07.20). <a href="{{ '/publications/qrac_counterexample.pdf' | relative_url }}" class="btn btn--small" target="_blank" rel="noopener">PDF</a>{% include publication-feature.html id="qrac" lang="zh" %}
 
 ## **已发表及已接收（经同行评审）**
-1. {% include publication-tags.html id="ml_symmetry_defect" lang="zh" %} <span id="aaai-27-sgd" class="entry-year">2027</span> **Kangqiao Liu**<br />
+1. <span id="aaai-27-sgd" class="entry-year">2027</span> {% include publication-tags.html id="ml_symmetry_defect" lang="zh" %} **Kangqiao Liu**<br />
   *The One-Step Symmetry Defect of Stochastic Gradient Descent: Where Noise-Only Diffusion Misleads*<br />
   To be presented at **The 41st Annual AAAI Conference on Artificial Intelligence (AAAI-27)**<br />
   （已接收，接收率 = 13.2%，CCF A类，人工智能顶会）<br />
   [[arXiv:2612.06810]](https://arxiv.org/abs/2612.06810). <a href="{{ '/publications/2612.06810v1.pdf' | relative_url }}" class="btn btn--small" target="_blank" rel="noopener">PDF (extended)</a> <a href="https://github.com/KangqiaoLiu/aaai27-sgd-symmetry-defect" class="btn btn--small" target="_blank" rel="noopener">code</a>{% include publication-feature.html id="ml_symmetry_defect" lang="zh" %}
-2. {% include publication-tags.html id="oscillation_relaxation" lang="zh" %} <span class="entry-year">2026</span> **Kangqiao Liu** and Zongping Gong<br />
+2. <span class="entry-year">2026</span> {% include publication-tags.html id="oscillation_relaxation" lang="zh" %} **Kangqiao Liu** and Zongping Gong<br />
   *Oscillation-relaxation bounds for Markov jump processes*<br />
   [Scientific Reports (2026)](https://www.nature.com/articles/s41598-026-84159-x)（Early access；[DOI](https://doi.org/10.1038/s41598-026-84159-x)）<br />
   (IF = 4.9，中科院3区)<br />
