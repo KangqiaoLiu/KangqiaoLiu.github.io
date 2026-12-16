@@ -12,6 +12,7 @@ openphysics_bench:
 oscillation_relaxation:
   tags: ["stoch.therm"]
   image: "/assets/images/publications/oscillation-relaxation.jpg"
+  pdf: "/publications/s41598-026-84159-x_reference.pdf"
   alt_en: "Mode-resolved oscillation-relaxation bounds and sampled dissipation in a heterogeneous Markov ring"
   alt_zh: "非均匀马尔可夫环中的模式分辨振荡-弛豫界与采样耗散"
   summary_en: >-
