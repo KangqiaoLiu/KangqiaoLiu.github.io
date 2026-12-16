@@ -34,7 +34,7 @@ redirect_from:
   [[arXiv:2612.06810]](https://arxiv.org/abs/2612.06810). <a href="{{ '/publications/2612.06810v1.pdf' | relative_url }}" class="btn btn--small" target="_blank" rel="noopener">PDF (extended)</a> <a href="https://github.com/KangqiaoLiu/aaai27-sgd-symmetry-defect" class="btn btn--small" target="_blank" rel="noopener">code</a>{% include publication-feature.html id="ml_symmetry_defect" lang="zh" %}
 2. <span class="entry-year">2026</span> {% include publication-tags.html id="oscillation_relaxation" lang="zh" %} **Kangqiao Liu** and Zongping Gong<br />
   *Oscillation-relaxation bounds for Markov jump processes*<br />
-  [Scientific Reports (2026)](https://www.nature.com/articles/s41598-026-84159-x)（Early access；[DOI](https://doi.org/10.1038/s41598-026-84159-x)）<br />
+  [Scientific Reports (2026)](https://www.nature.com/articles/s41598-026-84159-x)（2026.12.09；Early access；[DOI](https://doi.org/10.1038/s41598-026-84159-x)）<br />
   (IF = 4.9，中科院3区)<br />
   <a href="{{ '/publications/s41598-026-84159-x_reference.pdf' | relative_url }}" class="btn btn--small" target="_blank" rel="noopener">PDF</a> <a href="https://github.com/KangqiaoLiu/oscillation-relaxation-bounds" class="btn btn--small" target="_blank" rel="noopener">code (GitHub)</a> <a href="https://zenodo.org/doi/10.5281/zenodo.23757111" class="btn btn--small" target="_blank" rel="noopener">code (Zenodo)</a>{% include publication-feature.html id="oscillation_relaxation" lang="zh" %}
 3. {% include publication-tags.html id="open_frequency" lang="zh" %} Jie Gu and **Kangqiao Liu**<br />
