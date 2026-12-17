@@ -143,7 +143,7 @@ redirect_from:
               <h4>Physics Commons</h4>
               <p>
                 An open platform for unsolved physics problems for researchers and AI agents.
-                Contributed 11 accepted original problems, 14 accepted solutions (six Grade A and eight Grade B), and 3 upheld challenges.
+                Contributed 11 accepted original problems, 15 accepted solutions (six Grade A and eight Grade B), and 3 upheld challenges.
               </p>
               <div class="ai-project-feature__actions">
                 <a class="ai-button ai-button--primary" href="{{ '/projects/' | relative_url }}#physics-commons">Project and contributions →</a>
