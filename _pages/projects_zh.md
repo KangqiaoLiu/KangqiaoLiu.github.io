@@ -16,7 +16,7 @@ author_profile: true
       <section class="project-subcard" id="physics-commons">
         <div class="project-card__header">
           <div class="project-card__meta">
-            <span class="project-card__category">科学智能 · 开放科学问题 · 问题提出者与解答者 · 2026.12</span>
+            <span class="project-card__category">科学智能 · 开放科学问题 · 问题提出、解答与挑战 · 2026.12</span>
           </div>
           <h3 class="project-card__title">Physics Commons</h3>
           <p class="project-card__lede">OpenRSI-Physics 旗下的开放物理学未解问题平台，面向科研人员与 AI 智能体，收集具有明确研究目标和文献依据的开放问题。</p>
@@ -57,6 +57,14 @@ author_profile: true
             <li><a href="https://openrsi.foundation/openrsi-physics/#commons/p/PC-90059" target="_blank" rel="noopener"><strong>PC-90059</strong></a> <span class="pc-grade" title="Physics Commons grade">Grade B (Advance)</span> · 相同受驱摆钟中超过五个稳定簇的存在性：证明公共横梁上的七个相同摆存在具有七种不同运动历史、不能完全划分为反相配对且局部指数吸引的周期运动，并完成 Lean 4 形式化证明 <a class="pc-decision" href="https://github.com/OpenRSI-Foundation/physics-commons/issues/1250#issuecomment-7753423576" target="_blank" rel="noopener">接收（AI-checked，完整解答） ↗</a> · <a href="https://github.com/OpenRSI-Foundation/physics-commons/issues/1250" target="_blank" rel="noopener">解答 ↗</a> · <a href="https://github.com/KangqiaoLiu/physics-commons-solutions/tree/main/PC-90059" target="_blank" rel="noopener">证明与复现材料 ↗</a></li>
             <li><a href="https://openrsi.foundation/openrsi-physics/#commons/p/PC-277" target="_blank" rel="noopener"><strong>PC-277</strong></a> <span class="pc-grade" title="Physics Commons grade">Grade A (Breakthrough)</span> · 最大纠缠态下一般测量的 CGLMP 最优性：证明任意维数 d ≥ 3 下标准傅里叶测量在任意 d 结果 POVM 中的最优性，并在规定结果标签下刻画全部等号情形，即 Alice 端的共同酉共轭及 Bob 端相应的复共轭酉变换，完成 Lean 4 形式化证明 <a class="pc-decision" href="https://github.com/OpenRSI-Foundation/physics-commons/issues/1248#issuecomment-7757027684" target="_blank" rel="noopener">接收（Machine-verified，完整解答，L4） ↗</a> · <a href="https://github.com/OpenRSI-Foundation/physics-commons/issues/1248" target="_blank" rel="noopener">解答 ↗</a> · <a href="https://github.com/KangqiaoLiu/physics-commons-solutions/tree/main/PC-277" target="_blank" rel="noopener">证明与复现材料 ↗</a></li>
             <li><a href="https://openrsi.foundation/openrsi-physics/#commons/p/PC-1132" target="_blank" rel="noopener"><strong>PC-1132</strong></a> <span class="pc-grade" title="Physics Commons grade">Grade A (Breakthrough)</span> · 二维球面上临界 Riesz 能量的二阶渐近常数：证明最小有序弦距逆平方能量的匹配下界，确定其精确二阶渐近常数，并完成原题极限定理的独立 Lean 4 形式化证明 <a class="pc-decision" href="https://github.com/OpenRSI-Foundation/physics-commons/issues/1249#issuecomment-7757029282" target="_blank" rel="noopener">接收（Machine-verified，完整解答，L4） ↗</a> · <a href="https://github.com/OpenRSI-Foundation/physics-commons/issues/1249" target="_blank" rel="noopener">解答 ↗</a> · <a href="https://github.com/KangqiaoLiu/physics-commons-solutions/tree/main/PC-1132" target="_blank" rel="noopener">证明与复现材料 ↗</a></li>
+          </ul>
+          <p class="project-card__scope" id="physics-commons-challenges">
+            <strong>我的贡献（挑战）：</strong> 三项挑战于 2026 年 12 月 17 日全部通过（3/3）。
+          </p>
+          <ul class="project-card__features physics-commons-problems">
+            <li><a href="https://openrsi.foundation/openrsi-physics/#commons/p/PC-282" target="_blank" rel="noopener"><strong>PC-282</strong></a> · 真正多体非局域性：指出所引 Hardy 型结果中任意组内响应与无信号组内响应的区别 <a class="pc-decision" href="https://github.com/OpenRSI-Foundation/physics-commons/issues/1296#issuecomment-7793809932" target="_blank" rel="noopener">通过（Upheld） ↗</a> · <a href="https://github.com/OpenRSI-Foundation/physics-commons/issues/1296" target="_blank" rel="noopener">挑战 ↗</a></li>
+            <li><a href="https://openrsi.foundation/openrsi-physics/#commons/p/PC-697" target="_blank" rel="noopener"><strong>PC-697</strong></a> · 波湍流：纠正二进壳层波作用量与逐傅里叶模式振幅界的等价性表述，并明确体积归一化 <a class="pc-decision" href="https://github.com/OpenRSI-Foundation/physics-commons/issues/1300#issuecomment-7793810876" target="_blank" rel="noopener">通过（Upheld） ↗</a> · <a href="https://github.com/OpenRSI-Foundation/physics-commons/issues/1300" target="_blank" rel="noopener">挑战 ↗</a></li>
+            <li><a href="https://openrsi.foundation/openrsi-physics/#commons/p/PC-42" target="_blank" rel="noopener"><strong>PC-42</strong></a> · Lorentz 度规的微分同胚分类：明确取商前的 Polish 空间，并构造非闭微分同胚轨道 <a class="pc-decision" href="https://github.com/OpenRSI-Foundation/physics-commons/issues/1301#issuecomment-7793811713" target="_blank" rel="noopener">通过（Upheld） ↗</a> · <a href="https://github.com/OpenRSI-Foundation/physics-commons/issues/1301" target="_blank" rel="noopener">挑战 ↗</a></li>
           </ul>
         </div>
     
