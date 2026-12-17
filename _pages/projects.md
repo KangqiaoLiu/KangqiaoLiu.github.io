@@ -176,10 +176,10 @@ author_profile: true
   <li class="project-card">
     <div class="project-card__header">
       <div class="project-card__meta">
-        <span class="project-card__category">Research tool · Scientific workflow · 2026.07</span>
+        <span class="project-card__category">Research tool · Scientific workflow · v2.0</span>
       </div>
       <h2 class="project-card__title">Scientific Manuscript Audit</h2>
-      <p class="project-card__lede">A manuscript-audit workflow for Codex and Claude Code that traces claims to evidence and evaluates technical correctness, novelty, and significance.</p>
+      <p class="project-card__lede">An open-source skill for Codex and Claude Code that checks whether a manuscript’s proofs, data, and references support its main claims before submission or revision.</p>
     </div>
 
     <div class="project-card__content">
@@ -190,7 +190,7 @@ author_profile: true
       </div>
 
       <ul class="project-card__features">
-        <li>Traceable claim-to-evidence analysis</li>
+        <li>Checks theorem assumptions, their application, and the scope of machine verification</li>
         <li>Synthetic evaluation cases and automated validation</li>
         <li>Distribution packages for Codex and Claude Code</li>
         <li>Explicit confidentiality and responsible-use safeguards</li>

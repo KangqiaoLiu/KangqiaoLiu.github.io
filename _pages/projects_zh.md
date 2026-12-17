@@ -176,10 +176,10 @@ author_profile: true
   <li class="project-card">
     <div class="project-card__header">
       <div class="project-card__meta">
-        <span class="project-card__category">科研工具 · 科学工作流 · 2026.07</span>
+        <span class="project-card__category">科研工具 · 科学工作流 · v2.0</span>
       </div>
       <h2 class="project-card__title">Scientific Manuscript Audit</h2>
-      <p class="project-card__lede">面向 Codex 与 Claude Code 的稿件审查工作流，追踪论文主张所需证据，分别评估技术正确性、创新性和科学意义。</p>
+      <p class="project-card__lede">面向 Codex 与 Claude Code 的开源技能，用于在投稿或修订前核查论文的证明、数据和文献是否支持主要结论。</p>
     </div>
 
     <div class="project-card__content">
@@ -190,7 +190,7 @@ author_profile: true
       </div>
 
       <ul class="project-card__features">
-        <li>可追踪的主张—证据分析</li>
+        <li>核查定理假设、具体应用与机器验证的范围</li>
         <li>合成评测案例与自动化校验</li>
         <li>Codex 与 Claude Code 分发包</li>
         <li>明确的保密性与负责任使用保护</li>
