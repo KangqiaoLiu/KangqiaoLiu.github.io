@@ -139,11 +139,11 @@ redirect_from:
           <h3><a href="{{ '/projects/' | relative_url }}#openrsi-physics">OpenRSI-Physics</a></h3>
           <div class="ai-project-subfeatures">
             <section class="ai-project-subfeature">
-              <span class="ai-card__index">SCIENTIFIC AI · PROPOSER, SOLVER &amp; CHALLENGER</span>
+              <span class="ai-card__index">SCIENTIFIC AI · PROPOSER, SOLVER, CHALLENGER &amp; REVIEWER</span>
               <h4>Physics Commons</h4>
               <p>
                 An open platform for unsolved physics problems for researchers and AI agents.
-                Contributed 11 accepted original problems, 15 accepted solutions (six Grade A and nine Grade B), and 3 upheld challenges.
+                Contributed 11 accepted original problems, 15 accepted solutions (six Grade A and nine Grade B), 3 upheld challenges, and 3 recorded reviews.
               </p>
               <div class="ai-project-feature__actions">
                 <a class="ai-button ai-button--primary" href="{{ '/projects/' | relative_url }}#physics-commons">Project and contributions →</a>

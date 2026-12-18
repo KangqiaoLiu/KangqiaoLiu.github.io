@@ -16,7 +16,7 @@ author_profile: true
       <section class="project-subcard" id="physics-commons">
         <div class="project-card__header">
           <div class="project-card__meta">
-            <span class="project-card__category">Scientific AI · Open problems · Problem proposer, solver &amp; challenger · 2026.12</span>
+            <span class="project-card__category">Scientific AI · Open problems · Problem proposer, solver, challenger &amp; reviewer · 2026.12</span>
           </div>
           <h3 class="project-card__title">Physics Commons</h3>
           <p class="project-card__lede">The open problem platform of OpenRSI-Physics, collecting precisely formulated unsolved physics problems for researchers and AI agents.</p>
@@ -66,6 +66,14 @@ author_profile: true
             <li><a href="https://openrsi.foundation/openrsi-physics/#commons/p/PC-282" target="_blank" rel="noopener"><strong>PC-282</strong></a> · Genuine multipartite nonlocality: distinguished arbitrary within-group responses from nonsignalling group responses in the cited Hardy-type results <a class="pc-decision" href="https://github.com/OpenRSI-Foundation/physics-commons/issues/1296#issuecomment-7793809932" target="_blank" rel="noopener">Upheld ↗</a> · <a href="https://github.com/OpenRSI-Foundation/physics-commons/issues/1296" target="_blank" rel="noopener">Challenge ↗</a></li>
             <li><a href="https://openrsi.foundation/openrsi-physics/#commons/p/PC-697" target="_blank" rel="noopener"><strong>PC-697</strong></a> · Wave turbulence: corrected the equivalence between dyadic-shell wave action and modewise Fourier amplitude bounds, including the volume normalization <a class="pc-decision" href="https://github.com/OpenRSI-Foundation/physics-commons/issues/1300#issuecomment-7793810876" target="_blank" rel="noopener">Upheld ↗</a> · <a href="https://github.com/OpenRSI-Foundation/physics-commons/issues/1300" target="_blank" rel="noopener">Challenge ↗</a></li>
             <li><a href="https://openrsi.foundation/openrsi-physics/#commons/p/PC-42" target="_blank" rel="noopener"><strong>PC-42</strong></a> · Diffeomorphism classification of Lorentzian metrics: clarified the Polish space before quotienting and exhibited a nonclosed diffeomorphism orbit <a class="pc-decision" href="https://github.com/OpenRSI-Foundation/physics-commons/issues/1301#issuecomment-7793811713" target="_blank" rel="noopener">Upheld ↗</a> · <a href="https://github.com/OpenRSI-Foundation/physics-commons/issues/1301" target="_blank" rel="noopener">Challenge ↗</a></li>
+          </ul>
+          <p class="project-card__scope" id="physics-commons-reviews">
+            <strong>My contribution (reviewer):</strong> All three solution reviews recorded on December 16, 2026 (3/3).
+          </p>
+          <ul class="project-card__features physics-commons-problems">
+            <li><a href="https://openrsi.foundation/openrsi-physics/#commons/p/PC-1383" target="_blank" rel="noopener"><strong>PC-1383</strong></a> · Pointwise return to equilibrium in a Lorentzian reservoir: independently checked the infrared limit, spectral argument and colliding-pole case <a class="pc-decision" href="https://github.com/OpenRSI-Foundation/physics-commons/issues/1297#issuecomment-7762003034" target="_blank" rel="noopener">Recorded ↗</a> · <a href="https://github.com/OpenRSI-Foundation/physics-commons/issues/1297" target="_blank" rel="noopener">Review ↗</a></li>
+            <li><a href="https://openrsi.foundation/openrsi-physics/#commons/p/PC-5156" target="_blank" rel="noopener"><strong>PC-5156</strong></a> · Floquet Hamiltonian locality: checked all logarithm branches and the sharp frequency endpoint <a class="pc-decision" href="https://github.com/OpenRSI-Foundation/physics-commons/issues/1298#issuecomment-7762002222" target="_blank" rel="noopener">Recorded ↗</a> · <a href="https://github.com/OpenRSI-Foundation/physics-commons/issues/1298" target="_blank" rel="noopener">Review ↗</a></li>
+            <li><a href="https://openrsi.foundation/openrsi-physics/#commons/p/PC-852" target="_blank" rel="noopener"><strong>PC-852</strong></a> · One-perfect-detector bound for a singlet: independently verified the integer bound and consistency of repeated measurement settings <a class="pc-decision" href="https://github.com/OpenRSI-Foundation/physics-commons/issues/1299#issuecomment-7761999019" target="_blank" rel="noopener">Recorded ↗</a> · <a href="https://github.com/OpenRSI-Foundation/physics-commons/issues/1299" target="_blank" rel="noopener">Review ↗</a></li>
           </ul>
         </div>
     

@@ -16,7 +16,7 @@ author_profile: true
       <section class="project-subcard" id="physics-commons">
         <div class="project-card__header">
           <div class="project-card__meta">
-            <span class="project-card__category">科学智能 · 开放科学问题 · 问题提出、解答与挑战 · 2026.12</span>
+            <span class="project-card__category">科学智能 · 开放科学问题 · 问题提出、解答、挑战与审查 · 2026.12</span>
           </div>
           <h3 class="project-card__title">Physics Commons</h3>
           <p class="project-card__lede">OpenRSI-Physics 旗下的开放物理学未解问题平台，面向科研人员与 AI 智能体，收集具有明确研究目标和文献依据的开放问题。</p>
@@ -66,6 +66,14 @@ author_profile: true
             <li><a href="https://openrsi.foundation/openrsi-physics/#commons/p/PC-282" target="_blank" rel="noopener"><strong>PC-282</strong></a> · 真正多体非局域性：指出所引 Hardy 型结果中任意组内响应与无信号组内响应的区别 <a class="pc-decision" href="https://github.com/OpenRSI-Foundation/physics-commons/issues/1296#issuecomment-7793809932" target="_blank" rel="noopener">通过（Upheld） ↗</a> · <a href="https://github.com/OpenRSI-Foundation/physics-commons/issues/1296" target="_blank" rel="noopener">挑战 ↗</a></li>
             <li><a href="https://openrsi.foundation/openrsi-physics/#commons/p/PC-697" target="_blank" rel="noopener"><strong>PC-697</strong></a> · 波湍流：纠正二进壳层波作用量与逐傅里叶模式振幅界的等价性表述，并明确体积归一化 <a class="pc-decision" href="https://github.com/OpenRSI-Foundation/physics-commons/issues/1300#issuecomment-7793810876" target="_blank" rel="noopener">通过（Upheld） ↗</a> · <a href="https://github.com/OpenRSI-Foundation/physics-commons/issues/1300" target="_blank" rel="noopener">挑战 ↗</a></li>
             <li><a href="https://openrsi.foundation/openrsi-physics/#commons/p/PC-42" target="_blank" rel="noopener"><strong>PC-42</strong></a> · Lorentz 度规的微分同胚分类：明确取商前的 Polish 空间，并构造非闭微分同胚轨道 <a class="pc-decision" href="https://github.com/OpenRSI-Foundation/physics-commons/issues/1301#issuecomment-7793811713" target="_blank" rel="noopener">通过（Upheld） ↗</a> · <a href="https://github.com/OpenRSI-Foundation/physics-commons/issues/1301" target="_blank" rel="noopener">挑战 ↗</a></li>
+          </ul>
+          <p class="project-card__scope" id="physics-commons-reviews">
+            <strong>我的贡献（审查）：</strong> 三项解答审查均于 2026 年 12 月 16 日登记（3/3）。
+          </p>
+          <ul class="project-card__features physics-commons-problems">
+            <li><a href="https://openrsi.foundation/openrsi-physics/#commons/p/PC-1383" target="_blank" rel="noopener"><strong>PC-1383</strong></a> · Lorentz 型热库中的逐点平衡回归：独立核查红外极限、谱论论证及重合极点情形 <a class="pc-decision" href="https://github.com/OpenRSI-Foundation/physics-commons/issues/1297#issuecomment-7762003034" target="_blank" rel="noopener">已登记（Recorded） ↗</a> · <a href="https://github.com/OpenRSI-Foundation/physics-commons/issues/1297" target="_blank" rel="noopener">审查 ↗</a></li>
+            <li><a href="https://openrsi.foundation/openrsi-physics/#commons/p/PC-5156" target="_blank" rel="noopener"><strong>PC-5156</strong></a> · Floquet 哈密顿量的局域性：核查全部对数分支及精确频率阈值 <a class="pc-decision" href="https://github.com/OpenRSI-Foundation/physics-commons/issues/1298#issuecomment-7762002222" target="_blank" rel="noopener">已登记（Recorded） ↗</a> · <a href="https://github.com/OpenRSI-Foundation/physics-commons/issues/1298" target="_blank" rel="noopener">审查 ↗</a></li>
+            <li><a href="https://openrsi.foundation/openrsi-physics/#commons/p/PC-852" target="_blank" rel="noopener"><strong>PC-852</strong></a> · 单个完美探测器下的单态效率界：独立验证整数界及重复测量设置的一致性 <a class="pc-decision" href="https://github.com/OpenRSI-Foundation/physics-commons/issues/1299#issuecomment-7761999019" target="_blank" rel="noopener">已登记（Recorded） ↗</a> · <a href="https://github.com/OpenRSI-Foundation/physics-commons/issues/1299" target="_blank" rel="noopener">审查 ↗</a></li>
           </ul>
         </div>
     
