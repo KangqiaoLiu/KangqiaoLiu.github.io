@@ -28,3 +28,7 @@ The site contains my research overview, publications, projects, academic CV, and
 ## GitHub profile assets
 
 The folder github-profile/ contains the profile README and visual assets prepared for my GitHub profile.
+
+## License
+
+The author's independently created website content, to the extent he is entitled to license it, is available under [MITNC-1.0](LICENSE-MITNC). The upstream website theme and other MIT-licensed components retain their existing [MIT license](LICENSE). Published papers, adapted course material, third-party assets and dependencies are excluded from the MITNC grant and retain their respective rights and licenses. Previously granted rights remain unaffected.
