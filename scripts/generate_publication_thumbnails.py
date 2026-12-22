@@ -120,7 +120,7 @@ def generate_qrac(temp_dir: Path) -> None:
     with Image.open(page_png) as page_image:
         figure = page_image.convert("RGB")
         figure.thumbnail((900, 600), Image.Resampling.LANCZOS)
-        output = OUTPUT_DIR / "qrac.jpg"
+        output = OUTPUT_DIR / "qrac-v2.jpg"
         figure.save(output, "JPEG", quality=84, optimize=True, progressive=True, subsampling="4:2:0")
         print(f"generated {output.relative_to(ROOT)} ({figure.width}x{figure.height})")
 
