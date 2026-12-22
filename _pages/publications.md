@@ -23,8 +23,8 @@ redirect_from:
   *Horizon–orbit scale competition underlying chaos bound violation for spinning particles*<br />
   [[arXiv:2609.18143]](https://arxiv.org/abs/2609.18143) (2026.09.16). <a href="{{ '/publications/2609.18143v3.pdf' | relative_url }}" class="btn btn--small" target="_blank" rel="noopener">PDF</a>{% include publication-feature.html id="gravity_blackbounce" lang="en" %}
 4. {% include publication-tags.html id="qrac" lang="en" %} **Kangqiao Liu**<br />
-  *Classical codes violate the conjectured square-root bound for quantum random access codes*<br />
-  [[arXiv:2607.15617]](https://arxiv.org/abs/2607.15617) (2026.07.20). <a href="{{ '/publications/qrac_counterexample.pdf' | relative_url }}" class="btn btn--small" target="_blank" rel="noopener">PDF</a>{% include publication-feature.html id="qrac" lang="en" %}
+  *Readout locality and storage thresholds for the square-root bound in quantum random access codes*<br />
+  [[arXiv:2607.15617]](https://arxiv.org/abs/2607.15617v2) (2026.07.20). <a href="{{ '/publications/2607.15617v2.pdf' | relative_url }}" class="btn btn--small" target="_blank" rel="noopener">PDF</a>{% include publication-feature.html id="qrac" lang="en" %}
 
 ## **Peer-reviewed**
 1. <span id="aaai-27-sgd" class="entry-year">2027</span> {% include publication-tags.html id="ml_symmetry_defect" lang="en" %} **Kangqiao Liu**<br />

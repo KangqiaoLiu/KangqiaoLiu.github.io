@@ -67,13 +67,13 @@ hardwall_ctqw:
 qrac:
   tags: ["quan.info"]
   image: "/assets/images/publications/qrac.jpg"
-  pdf: "/publications/qrac_counterexample.pdf"
-  alt_en: "Success-probability bounds for random access codes"
-  alt_zh: "随机访问码成功概率边界比较"
+  pdf: "/publications/2607.15617v2.pdf"
+  alt_en: "Readout locality and logarithmic-storage thresholds for random access codes"
+  alt_zh: "随机存取码的读出局域性与对数存储阈值"
   summary_en: >-
-    Classical random-access codes with private randomness already lie inside the unrestricted QRAC model and violate the conjectured square-root bound. The asymptotic worst-case boundary is instead set by Nayak's entropy curve.
+    A single classical read obeys the square-root bound even with shared randomness, whereas two reads suffice to violate it. The exact asymptotic logarithmic-storage threshold and the classical read-budget results are formally verified in Lean 4.
   summary_zh: >-
-    带私有随机性的经典随机访问码本身就是一般 QRAC 模型的子类，并可突破猜想中的平方根界。一般模型的渐近最坏情形边界实际由 Nayak 熵界决定。
+    即使允许共享随机性，单次经典读取仍满足平方根界，而两次读取即可突破该界。精确的渐近对数存储阈值及经典读取次数结果均已完成 Lean 4 形式化证明。
 
 gravity_ads:
   tags: ["gravity"]

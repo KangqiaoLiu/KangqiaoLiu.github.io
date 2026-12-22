@@ -76,10 +76,10 @@ Advisor: Prof. Masahito Ueda. Thesis: *Thermodynamic Uncertainty Relations in Ma
 Established a universal kinetic bound connecting static response precision to dynamical activity in nonequilibrium Markov processes.  
 [[journal]](https://www.nature.com/articles/s42005-025-01982-w) [[arXiv]](https://arxiv.org/abs/2410.20800)
 
-**Classical codes violate the conjectured square-root bound for quantum random access codes** — **2026 preprint**  
+**Readout locality and storage thresholds for the square-root bound in quantum random access codes** — **2026 preprint**  
 **Kangqiao Liu** (sole author)  
-Constructed a family of counterexamples and characterized the asymptotic region between the conjectured square-root curve and Nayak's entropy bound.  
-[[arXiv]](https://arxiv.org/abs/2607.15617)
+Established the classical one-read bound and a two-read violation with shared randomness, and derived the exact asymptotic logarithmic-storage threshold, with key results formalized in Lean 4.  
+[[arXiv]](https://arxiv.org/abs/2607.15617v2)
 
 **Maximal-velocity deficit under a finite-support constraint in a hard-wall half-line continuous-time quantum walk** — **Physical Review A (2026)**  
 **Kangqiao Liu** and Deyou Chen  
