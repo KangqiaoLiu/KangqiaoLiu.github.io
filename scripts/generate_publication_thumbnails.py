@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""Generate publication thumbnails from paper PDFs and original figure sources.
+"""Generate publication thumbnails from the paper PDFs used by the site.
 
-The crop boxes are in PDF points. The QRAC thumbnail is rendered from the
-standalone Figure 1 source of the revised manuscript. Runs before Jekyll builds.
+The crop boxes are in PDF points and select representative figures.
+The script is deterministic and runs before Jekyll builds.
 """
 
 from __future__ import annotations
@@ -25,6 +25,9 @@ SCALE = DPI / 72.0
 FIGURES = {
     "collective-engine": ("2609.24558v1.pdf", 6, (320, 47, 567, 260)),
     "hardwall-ctqw": ("AQ12647.pdf", 8, (318, 40, 575, 190)),
+    # Final arXiv v2 PDF, page 3, Fig. 1: embedded figure bounds
+    # x=59.082..557.026, y=52.075..177.701 (top-left PDF points).
+    "qrac-v2-fig1": ("2607.15617v2.pdf", 3, (57, 50, 559, 180)),
     "gravity-blackbounce": ("2609.18143v3.pdf", 12, (118, 208, 510, 410)),
     "gravity-ads": ("2607.00432v2.pdf", 12, (78, 145, 515, 428)),
     "open-frequency": ("2605.03340v2.pdf", 12, (105, 60, 570, 225)),
@@ -105,26 +108,6 @@ def generate_openphysics_bench(temp_dir: Path) -> None:
         print(f"generated {output.relative_to(ROOT)} ({figure.width}x{figure.height})")
 
 
-def generate_qrac(temp_dir: Path) -> None:
-    # Original standalone Fig. 1 of arXiv:2607.15617v2.
-    require("pdflatex")
-    source = ROOT / "scripts" / "publication_figures" / "qrac-v2.tex"
-    subprocess.run(
-        ["pdflatex", "-interaction=nonstopmode", "-halt-on-error",
-         "-output-directory", str(temp_dir), str(source)],
-        check=True,
-        stdout=subprocess.PIPE,
-        stderr=subprocess.STDOUT,
-    )
-    page_png = render_page(temp_dir / "qrac-v2.pdf", 1, temp_dir / "qrac-v2")
-    with Image.open(page_png) as page_image:
-        figure = page_image.convert("RGB")
-        figure.thumbnail((900, 600), Image.Resampling.LANCZOS)
-        output = OUTPUT_DIR / "qrac-v2.jpg"
-        figure.save(output, "JPEG", quality=84, optimize=True, progressive=True, subsampling="4:2:0")
-        print(f"generated {output.relative_to(ROOT)} ({figure.width}x{figure.height})")
-
-
 def main() -> None:
     require("pdftoppm")
     OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
@@ -132,7 +115,6 @@ def main() -> None:
     with tempfile.TemporaryDirectory(prefix="publication-thumbnails-") as temp:
         temp_dir = Path(temp)
         generate_openphysics_bench(temp_dir)
-        generate_qrac(temp_dir)
         for slug, (filename, page, points) in FIGURES.items():
             pdf = PDF_DIR / filename
             if not pdf.exists():
