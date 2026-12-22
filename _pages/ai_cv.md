@@ -79,7 +79,7 @@ Established a universal kinetic bound connecting static response precision to dy
 **Readout locality and storage thresholds for the square-root bound in quantum random access codes** — **2026 preprint**  
 **Kangqiao Liu** (sole author)  
 Established the classical one-read bound and a two-read violation with shared randomness, and derived the exact asymptotic logarithmic-storage threshold, with key results formalized in Lean 4.  
-[[arXiv]](https://arxiv.org/abs/2607.15617v2)
+[[arXiv]](https://arxiv.org/abs/2607.15617v2) [[code]](https://github.com/KangqiaoLiu/qrac-readout-locality)
 
 **Maximal-velocity deficit under a finite-support constraint in a hard-wall half-line continuous-time quantum walk** — **Physical Review A (2026)**  
 **Kangqiao Liu** and Deyou Chen  
