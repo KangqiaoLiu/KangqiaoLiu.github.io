@@ -192,6 +192,7 @@ redirect_from:
 
           <div class="ai-project-feature__actions">
             <a class="ai-button ai-button--primary" href="{{ '/projects/' | relative_url }}#neuralecho-macs">Project and contributions →</a>
+            <a class="ai-button" href="{{ '/publications/' | relative_url }}#neuralecho-macs-paper">Publication →</a>
             <a class="ai-button" href="https://doi.org/10.18112/openneuro.ds008465.v1.0.0" target="_blank" rel="noopener">Dataset DOI ↗</a>
           </div>
         </article>

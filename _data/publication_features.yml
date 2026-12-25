@@ -1,3 +1,15 @@
+neuralecho_macs:
+  tags: ["ai"]
+  image: "/assets/images/publications/macs-fig1.jpg"
+  pdf: "/publications/2612.40432v1.pdf"
+  optional_image: true
+  alt_en: "NeuralEcho MACS experimental setup, factorial task design, and trial timing (Figure 1)"
+  alt_zh: "NeuralEcho MACS 脑电采集装置、因子实验设计及单次任务流程（图 1）"
+  summary_en: >-
+    NeuralEcho MACS provides open high-density EEG recordings from 30 participants across 32 imagined and executed vocalization and writing conditions involving Chinese strokes and English letters. Three preprocessing pipelines and hierarchical labels support neural decoding; technical validation spans four neural-network baselines and nine task definitions.
+  summary_zh: >-
+    NeuralEcho MACS 提供 30 名受试者在中文笔画与英文字母的想象及执行发声、书写任务中的高密度脑电数据，共 32 种条件。三种预处理方案及层级标签支持神经解码，并通过四种神经网络基线及九类任务进行技术验证。
+
 openphysics_bench:
   tags: ["ai"]
   image: "/assets/images/publications/openphysics-bench.jpg"

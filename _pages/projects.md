@@ -159,7 +159,7 @@ author_profile: true
 
     <div class="project-card__content">
       <p>
-        The dataset contains 127-channel EEG recordings from 30 participants performing tasks involving four Chinese strokes and four English letters (a, b, c, d). Its factorial design spans 32 experimental conditions and 15,360 task events. Raw recordings, source data, and derivatives are organized in the Brain Imaging Data Structure (BIDS). OpenNeuro v1.0.0 was released on August 7, 2026, under CC0.
+        The dataset contains 127-channel recordings (including 122 scalp EEG channels) from 30 participants performing tasks involving four Chinese strokes and four English letters (a, b, c, d). Its factorial design spans 32 experimental conditions and 15,360 task events. Raw recordings, source data, and derivatives are organized in the Brain Imaging Data Structure (BIDS). OpenNeuro v1.0.0 was released on August 7, 2026, under CC0.
       </p>
       <p class="project-card__scope">
         <strong>My contribution (co-author):</strong> Conducted technical validation of the dataset through classification experiments and confusion-matrix analysis to assess the distinguishability of EEG signals across task conditions. The dataset is credited to Huang Jinfeng, Kangqiao Liu, Li Zhongjie, and Jin Yongdong.
@@ -167,6 +167,9 @@ author_profile: true
     </div>
 
     <div class="project-card__actions">
+      <a class="ai-button" href="{{ '/publications/' | relative_url }}#neuralecho-macs-paper">Publication <span aria-hidden="true">↗</span></a>
+      <a class="ai-button" href="{{ '/research/' | relative_url }}#neuralecho-macs-research">Research <span aria-hidden="true">↗</span></a>
+      <a class="ai-button" href="https://openneuro.org/datasets/ds008465/versions/1.0.0" target="_blank" rel="noopener">OpenNeuro dataset <span aria-hidden="true">↗</span></a>
       <a class="ai-button ai-button--primary" href="https://doi.org/10.18112/openneuro.ds008465.v1.0.0" target="_blank" rel="noopener">
         OpenNeuro (DOI) <span aria-hidden="true">↗</span>
       </a>

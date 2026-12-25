@@ -23,6 +23,7 @@ SCALE = DPI / 72.0
 
 # slug: (PDF filename, one-based page number, crop box in PDF points)
 FIGURES = {
+    "macs-fig1": ("2612.40432v1.pdf", 5, (70, 292, 542, 527)),
     "collective-engine": ("2609.24558v1.pdf", 6, (320, 47, 567, 260)),
     "hardwall-ctqw": ("AQ12647.pdf", 8, (318, 40, 575, 190)),
     # Final arXiv v2 PDF, page 3, Fig. 1: embedded figure bounds

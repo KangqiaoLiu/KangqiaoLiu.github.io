@@ -159,7 +159,7 @@ author_profile: true
 
     <div class="project-card__content">
       <p>
-        数据集包含 30 名受试者的 127 导脑电记录，任务涉及中文笔画“横、竖、撇、捺”及英文字母 a、b、c、d，共 32 种实验条件和 15,360 个任务事件。原始记录、源数据和衍生数据按脑成像数据结构（BIDS）组织。OpenNeuro v1.0.0 于 2026 年 8 月 7 日发布，采用 CC0 许可。
+        数据集包含 30 名受试者的 127 个记录通道（含 122 个头皮脑电通道）的数据，任务涉及中文笔画“横、竖、撇、捺”及英文字母 a、b、c、d，共 32 种实验条件和 15,360 个任务事件。原始记录、源数据和衍生数据按脑成像数据结构（BIDS）组织。OpenNeuro v1.0.0 于 2026 年 8 月 7 日发布，采用 CC0 许可。
       </p>
       <p class="project-card__scope">
         <strong>我的贡献（共同作者）：</strong> 负责数据集的技术验证，通过分类实验及混淆矩阵分析评估不同任务条件下脑电信号的可区分性。数据集署名为 Huang Jinfeng、Kangqiao Liu、Li Zhongjie 和 Jin Yongdong。
@@ -167,6 +167,9 @@ author_profile: true
     </div>
 
     <div class="project-card__actions">
+      <a class="ai-button" href="{{ '/publications_zh/' | relative_url }}#neuralecho-macs-paper">论文 <span aria-hidden="true">↗</span></a>
+      <a class="ai-button" href="{{ '/research_zh/' | relative_url }}#neuralecho-macs-research">研究方向 <span aria-hidden="true">↗</span></a>
+      <a class="ai-button" href="https://openneuro.org/datasets/ds008465/versions/1.0.0" target="_blank" rel="noopener">OpenNeuro 数据集 <span aria-hidden="true">↗</span></a>
       <a class="ai-button ai-button--primary" href="https://doi.org/10.18112/openneuro.ds008465.v1.0.0" target="_blank" rel="noopener">
         OpenNeuro（DOI） <span aria-hidden="true">↗</span>
       </a>
